@@ -1,0 +1,98 @@
+{
+  "total_contributors": 9,
+  "total_tokens": 810,
+  "baseline_tokens": 778,
+  "changed_tokens": 32,
+  "users": [
+    {
+      "username": "Schotterebene",
+      "user_id": 4,
+      "tokens_surviving": 17,
+      "tokens_deleted": 7,
+      "tokens_added_total": 24,
+      "survival_rate": 0.7083333333333334,
+      "share_of_current": 0.53125,
+      "deletions_made": 16
+    },
+    {
+      "username": "Candkyb",
+      "user_id": 2,
+      "tokens_surviving": 7,
+      "tokens_deleted": 0,
+      "tokens_added_total": 7,
+      "survival_rate": 1.0,
+      "share_of_current": 0.21875,
+      "deletions_made": 2
+    },
+    {
+      "username": "Menschpædia",
+      "user_id": 7,
+      "tokens_surviving": 6,
+      "tokens_deleted": 1,
+      "tokens_added_total": 7,
+      "survival_rate": 0.8571428571428571,
+      "share_of_current": 0.1875,
+      "deletions_made": 59
+    },
+    {
+      "username": "Innobello",
+      "user_id": 1,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.03125,
+      "deletions_made": 1
+    },
+    {
+      "username": "Dk1909",
+      "user_id": 8,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.03125,
+      "deletions_made": 1
+    },
+    {
+      "username": "2A02:8440:8117:170A:0:32:7F34:A101",
+      "user_id": 3,
+      "tokens_surviving": 0,
+      "tokens_deleted": 1,
+      "tokens_added_total": 1,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 2
+    },
+    {
+      "username": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "user_id": 5,
+      "tokens_surviving": 0,
+      "tokens_deleted": 17,
+      "tokens_added_total": 17,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 8
+    },
+    {
+      "username": "Aka",
+      "user_id": 6,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 1
+    },
+    {
+      "username": "134.155.239.194",
+      "user_id": 9,
+      "tokens_surviving": 0,
+      "tokens_deleted": 6,
+      "tokens_added_total": 6,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 16
+    }
+  ]
+}

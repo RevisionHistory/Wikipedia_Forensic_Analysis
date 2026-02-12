@@ -1,0 +1,9245 @@
+{
+  "total_tokens": 1540,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Samidoun",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "(",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 2,
+      "token": ";",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 3,
+      "token": ")",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 4,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 5,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 6,
+      "token": "2012",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 7,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 8,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 9,
+      "token": "Vereinigten",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 10,
+      "token": "Staaten",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 11,
+      "token": "gegründete",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 12,
+      "token": "Organisation",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 14,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": "selbst",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 17,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 18,
+      "token": "„",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 19,
+      "token": "Solidaritätsnetzwerk",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 20,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 21,
+      "token": "palästinensische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 22,
+      "token": "Gefangene",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 23,
+      "token": "“",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 24,
+      "token": "bezeichnet",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 25,
+      "token": ".",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 26,
+      "token": "Als",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 27,
+      "token": "solches",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 28,
+      "token": "konzentriert",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 29,
+      "token": "es",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 30,
+      "token": "sich",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 31,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 32,
+      "token": "die",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 33,
+      "token": "Forderung",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 34,
+      "token": "nach",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 35,
+      "token": "der",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 36,
+      "token": "Freilassung",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 37,
+      "token": "von",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 38,
+      "token": "Personen",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 39,
+      "token": ",",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 40,
+      "token": "die",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 41,
+      "token": "aufgrund",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 42,
+      "token": "von",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 43,
+      "token": "Verbindungen",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 44,
+      "token": "zu",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 45,
+      "token": "Terrorismus",
+      "author_id": 72,
+      "author": "Horst Gräbner"
+    },
+    {
+      "position": 46,
+      "token": "und",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 47,
+      "token": "insbesondere",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 48,
+      "token": "zur",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 49,
+      "token": "Terrororganisation",
+      "author_id": 72,
+      "author": "Horst Gräbner"
+    },
+    {
+      "position": 50,
+      "token": "Volksfront",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 51,
+      "token": "zur",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 52,
+      "token": "Befreiung",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 53,
+      "token": "Palästinas",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 54,
+      "token": "(",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 55,
+      "token": "PFLP",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 56,
+      "token": ")",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 57,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 58,
+      "token": "Haft",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 59,
+      "token": "sind",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 60,
+      "token": ".",
+      "author_id": 41,
+      "author": "Qaswa"
+    },
+    {
+      "position": 61,
+      "token": "Der",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 62,
+      "token": "Verein",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 63,
+      "token": "wurde",
+      "author_id": 32,
+      "author": "Siesta"
+    },
+    {
+      "position": 64,
+      "token": "am",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 65,
+      "token": "2",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 66,
+      "token": ".",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 67,
+      "token": "November",
+      "author_id": 37,
+      "author": "RoBri"
+    },
+    {
+      "position": 68,
+      "token": "2023",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 69,
+      "token": "in",
+      "author_id": 35,
+      "author": "WA1TF0R"
+    },
+    {
+      "position": 70,
+      "token": "Deutschland",
+      "author_id": 35,
+      "author": "WA1TF0R"
+    },
+    {
+      "position": 71,
+      "token": "verboten",
+      "author_id": 32,
+      "author": "Siesta"
+    },
+    {
+      "position": 72,
+      "token": ",",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 73,
+      "token": "weil",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 74,
+      "token": "er",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 75,
+      "token": "als",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 76,
+      "token": "internationales",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 77,
+      "token": "Netzwerk",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 78,
+      "token": "unter",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 79,
+      "token": "dem",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 80,
+      "token": "Deckmantel",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 81,
+      "token": "einer",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 82,
+      "token": "„",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 83,
+      "token": "Solidaritätsorganisation",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 84,
+      "token": "“",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 85,
+      "token": "für",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 86,
+      "token": "Gefangene",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 87,
+      "token": "in",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 88,
+      "token": "verschiedenen",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 89,
+      "token": "Ländern",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 90,
+      "token": "israel",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 91,
+      "token": "-",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 92,
+      "token": "und",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 93,
+      "token": "judenfeindliche",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 94,
+      "token": "Propaganda",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 95,
+      "token": "verbreitet",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 96,
+      "token": "habe",
+      "author_id": 73,
+      "author": "Caranorn"
+    },
+    {
+      "position": 97,
+      "token": ".",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 98,
+      "token": "Hintergrund",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 99,
+      "token": "Die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 100,
+      "token": "Gruppierung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 101,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 102,
+      "token": "war",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 103,
+      "token": "am",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 104,
+      "token": "28",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 105,
+      "token": ".",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 106,
+      "token": "Februar",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 107,
+      "token": "2021",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 108,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 109,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 110,
+      "token": "israelischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 111,
+      "token": "Regierung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 112,
+      "token": "als",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 113,
+      "token": "Teil",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 114,
+      "token": "der",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 115,
+      "token": "Volksfront",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 116,
+      "token": "zur",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 117,
+      "token": "Befreiung",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 118,
+      "token": "Palästinas",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 119,
+      "token": "(",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 120,
+      "token": "PFLP",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 121,
+      "token": ")",
+      "author_id": 52,
+      "author": "MacCambridge"
+    },
+    {
+      "position": 122,
+      "token": "als",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 123,
+      "token": "Terrororganisation",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 124,
+      "token": "eingestuft",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 125,
+      "token": "worden",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 126,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 127,
+      "token": "Israel",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 128,
+      "token": "Designates",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 129,
+      "token": "“",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 130,
+      "token": "Samidoun",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 131,
+      "token": "”",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 132,
+      "token": "As",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 133,
+      "token": "A",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 134,
+      "token": "Terrorist",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 135,
+      "token": "Organization",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 136,
+      "token": "Sie",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 137,
+      "token": "gilt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 138,
+      "token": "als",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 139,
+      "token": "zentraler",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 140,
+      "token": "Akteur",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 141,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 142,
+      "token": "israelfeindlichen",
+      "author_id": 78,
+      "author": "DaWalda"
+    },
+    {
+      "position": 143,
+      "token": "und",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 144,
+      "token": "antisemitischen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 145,
+      "token": "Proteste",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 146,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 147,
+      "token": "Berlin",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 148,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 149,
+      "token": "den",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 150,
+      "token": "vergangenen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 151,
+      "token": "Jahren",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 152,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 153,
+      "token": "Samidoun",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 154,
+      "token": "forderte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 155,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 156,
+      "token": "Kundgebungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 157,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 158,
+      "token": "Freilassung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 159,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 160,
+      "token": "Gefangenen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 161,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 162,
+      "token": "Die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 163,
+      "token": "Organisation",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 164,
+      "token": "forderte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 165,
+      "token": "auch",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 166,
+      "token": "Freiheit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 167,
+      "token": "für",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 168,
+      "token": "inhaftierte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 169,
+      "token": "palästinensische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 170,
+      "token": "Terroristen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 171,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 172,
+      "token": "setzte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 173,
+      "token": "Israel",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 174,
+      "token": "mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 175,
+      "token": "einem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 176,
+      "token": "Kolonial",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 177,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 178,
+      "token": "bzw",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 179,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 180,
+      "token": "Apartheidsstaat",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 181,
+      "token": "gleich",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 182,
+      "token": "oder",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 183,
+      "token": "propagiert",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 184,
+      "token": "antizionistische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 185,
+      "token": "Slogans",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 186,
+      "token": "wie",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 187,
+      "token": "From",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 188,
+      "token": "the",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 189,
+      "token": "River",
+      "author_id": 68,
+      "author": "213.55.226.160"
+    },
+    {
+      "position": 190,
+      "token": "to",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 191,
+      "token": "the",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 192,
+      "token": "Sea",
+      "author_id": 68,
+      "author": "213.55.226.160"
+    },
+    {
+      "position": 193,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 194,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 195,
+      "token": "laut",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 196,
+      "token": "dem",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 197,
+      "token": "Bundesamt",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 198,
+      "token": "für",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 199,
+      "token": "Verfassungsschutz",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 200,
+      "token": "das",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 201,
+      "token": "Existenzrecht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 202,
+      "token": "Israels",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 203,
+      "token": "negieren",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 204,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 205,
+      "token": "„",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 206,
+      "token": "Samidoun",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 207,
+      "token": "–",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 208,
+      "token": "Palästinensisches",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 209,
+      "token": "Gefangenensolidaritätsnetzwerk",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 210,
+      "token": "“",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 211,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 212,
+      "token": "Bundesamt",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 213,
+      "token": "für",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 214,
+      "token": "Verfassungsschutz",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 215,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 216,
+      "token": "Dezember",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 217,
+      "token": "2023",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 218,
+      "token": "Als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": "Kopf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 220,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 221,
+      "token": "Samidoun",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 222,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 223,
+      "token": "Netzwerks",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 224,
+      "token": "gilt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 225,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 226,
+      "token": "Angaben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 228,
+      "token": "Jüdischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 229,
+      "token": "Forums",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 230,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 231,
+      "token": "Demokratie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 232,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 233,
+      "token": "gegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 234,
+      "token": "Antisemitismus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 235,
+      "token": "(",
+      "author_id": 5,
+      "author": "Jaleks"
+    },
+    {
+      "position": 236,
+      "token": "JFDA",
+      "author_id": 5,
+      "author": "Jaleks"
+    },
+    {
+      "position": 237,
+      "token": ")",
+      "author_id": 5,
+      "author": "Jaleks"
+    },
+    {
+      "position": 238,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 239,
+      "token": "Palästinenser",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 240,
+      "token": "Khaled",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 241,
+      "token": "Barakat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 242,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 243,
+      "token": "Khaled",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 244,
+      "token": "Barakat",
+      "author_id": 14,
+      "author": "Klaus Piotrik Qais Felli-Littmann"
+    },
+    {
+      "position": 245,
+      "token": "Laut",
+      "author_id": 34,
+      "author": "88.65.139.45"
+    },
+    {
+      "position": 246,
+      "token": "JFDA",
+      "author_id": 34,
+      "author": "88.65.139.45"
+    },
+    {
+      "position": 247,
+      "token": "versucht",
+      "author_id": 62,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 248,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 249,
+      "token": "durch",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 250,
+      "token": "sein",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 251,
+      "token": "Auftreten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 252,
+      "token": "Anschluss",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 253,
+      "token": "an",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 254,
+      "token": "andere",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 255,
+      "token": "antiimperialistische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 256,
+      "token": "Linke",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 257,
+      "token": "zu",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 258,
+      "token": "bekommen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 259,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 260,
+      "token": "Im",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 261,
+      "token": "Januar",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 262,
+      "token": "2022",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 263,
+      "token": "war",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 264,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 265,
+      "token": "Organisation",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 266,
+      "token": "bei",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 267,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 268,
+      "token": "jährlich",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 269,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 270,
+      "token": "Berlin",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 271,
+      "token": "stattfindenden",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 272,
+      "token": "Liebknecht",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 273,
+      "token": "-",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 274,
+      "token": "Luxemburg",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 275,
+      "token": "-",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 276,
+      "token": "Demonstration",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 277,
+      "token": "vertreten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 278,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 279,
+      "token": "Aktivitäten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 280,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 281,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 282,
+      "token": "weltweit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 283,
+      "token": "Im",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 284,
+      "token": "Oktober",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 285,
+      "token": "2022",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 286,
+      "token": "veranstaltete",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 287,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 288,
+      "token": "eine",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 289,
+      "token": "Kundgebung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 290,
+      "token": "vor",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 291,
+      "token": "dem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 292,
+      "token": "Europäischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 293,
+      "token": "Parlament",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 294,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 295,
+      "token": "Brüssel",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 296,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 297,
+      "token": "Der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 298,
+      "token": "Anführer",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 299,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 300,
+      "token": "Kundgebung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 301,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 302,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 303,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 304,
+      "token": "Belgien",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 305,
+      "token": "lebende",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 306,
+      "token": "Koordinator",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 307,
+      "token": "für",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 308,
+      "token": "Europa",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 309,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 310,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 311,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 312,
+      "token": "Mohammed",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 313,
+      "token": "Khatib",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 314,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 315,
+      "token": "forderte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 316,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 317,
+      "token": "Niederlage",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 318,
+      "token": "Israels",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 319,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 320,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 321,
+      "token": "Europäischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 322,
+      "token": "Union",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 323,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 324,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 325,
+      "token": "Vereinigten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 326,
+      "token": "Staaten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 327,
+      "token": "„",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 328,
+      "token": "mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 329,
+      "token": "allen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 330,
+      "token": "notwendigen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 331,
+      "token": "Mitteln",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 332,
+      "token": "“",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 333,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 334,
+      "token": "Er",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 335,
+      "token": "sagte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 336,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 337,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 338,
+      "token": "israelische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 339,
+      "token": "Botschafter",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 340,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 341,
+      "token": "Belgien",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 342,
+      "token": "müsse",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 343,
+      "token": "Angst",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 344,
+      "token": "haben",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 345,
+      "token": ",",
+      "author_id": 62,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 346,
+      "token": "ebenso",
+      "author_id": 62,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 347,
+      "token": "alle",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 348,
+      "token": "Zionisten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 349,
+      "token": "und",
+      "author_id": 62,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 350,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 351,
+      "token": "Europäische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 352,
+      "token": "Union",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 353,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 354,
+      "token": "Im",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 355,
+      "token": "März",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 356,
+      "token": "2023",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 357,
+      "token": "hielt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 358,
+      "token": "das",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 359,
+      "token": "Europäische",
+      "author_id": 62,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 360,
+      "token": "Parlament",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 361,
+      "token": "ein",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 362,
+      "token": "Symposium",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 363,
+      "token": "über",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 364,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 365,
+      "token": "Bekämpfung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 366,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 367,
+      "token": "Radikalisierung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 368,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 369,
+      "token": "Extremismus",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 370,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 371,
+      "token": "Terrorismus",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 372,
+      "token": "ab",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 373,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 374,
+      "token": "Abgeordnete",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 375,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 376,
+      "token": "internationale",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 377,
+      "token": "Rechtsexperten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 378,
+      "token": "erörterten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 379,
+      "token": "den",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 380,
+      "token": "Bedarf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 381,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 382,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 383,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 384,
+      "token": "Europäischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 385,
+      "token": "Union",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 386,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 387,
+      "token": "Gruppe",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 388,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 389,
+      "token": "zu",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 390,
+      "token": "verbieten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 391,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 392,
+      "token": "Das",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 393,
+      "token": "International",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 394,
+      "token": "Legal",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 395,
+      "token": "Forum",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 396,
+      "token": "(",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 397,
+      "token": "ILF",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 398,
+      "token": ")",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 399,
+      "token": "hatte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 400,
+      "token": "zuvor",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 401,
+      "token": "einen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 402,
+      "token": "22",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 403,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 404,
+      "token": "seitigen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 405,
+      "token": "Bericht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 406,
+      "token": "veröffentlicht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 407,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 408,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 409,
+      "token": "dem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 410,
+      "token": "Europa",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 411,
+      "token": "aufgefordert",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 412,
+      "token": "worden",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 413,
+      "token": "war",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 414,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 415,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 416,
+      "token": "als",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 417,
+      "token": "Terrorgruppe",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 418,
+      "token": "einzustufen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 419,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 420,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 421,
+      "token": "fungiere",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 422,
+      "token": "„",
+      "author_id": 40,
+      "author": "Kalorie"
+    },
+    {
+      "position": 423,
+      "token": "als",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 424,
+      "token": "Tochterorganisation",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 425,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 426,
+      "token": "Terrorgruppe",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 427,
+      "token": "Volksfront",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 428,
+      "token": "zur",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 429,
+      "token": "Befreiung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 430,
+      "token": "Palästinas",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 431,
+      "token": "(",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 432,
+      "token": "PFLP",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 433,
+      "token": ")",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 434,
+      "token": "“",
+      "author_id": 40,
+      "author": "Kalorie"
+    },
+    {
+      "position": 435,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 436,
+      "token": "heißt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 437,
+      "token": "es",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 438,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 439,
+      "token": "dem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 440,
+      "token": "Bericht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 441,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 442,
+      "token": "Laut",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 443,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 444,
+      "token": "israel",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 445,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 446,
+      "token": "freundlichen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 447,
+      "token": "Nachrichtenseite",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 448,
+      "token": "Mena",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 449,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 450,
+      "token": "Watch",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 451,
+      "token": "hatte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 452,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 453,
+      "token": "ILF",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 454,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 455,
+      "token": "Geschäftsführer",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 456,
+      "token": "Ostrovsky",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 457,
+      "token": "erklärt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 458,
+      "token": ":",
+      "author_id": 40,
+      "author": "Kalorie"
+    },
+    {
+      "position": 459,
+      "token": "Im",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 460,
+      "token": "Vereinigten",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 461,
+      "token": "Königreich",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 462,
+      "token": "ist",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 463,
+      "token": "das",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 464,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 465,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 466,
+      "token": "Netzwerk",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 467,
+      "token": "seit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 468,
+      "token": "dem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 469,
+      "token": "Jahr",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 470,
+      "token": "2022",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 471,
+      "token": "als",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 472,
+      "token": "Firma",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 473,
+      "token": "angemeldet",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 474,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 475,
+      "token": "Die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 476,
+      "token": "Rechtsform",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 477,
+      "token": "ist",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 478,
+      "token": "eine",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 479,
+      "token": "Limited",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 480,
+      "token": "(",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 481,
+      "token": "Ltd",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 482,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 483,
+      "token": ")",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 484,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 485,
+      "token": "hat",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 486,
+      "token": "ihren",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 487,
+      "token": "Sitz",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 488,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 489,
+      "token": "London",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 490,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 491,
+      "token": "Geschäftsführerin",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 492,
+      "token": "ist",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 493,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 494,
+      "token": "Kanadierin",
+      "author_id": 50,
+      "author": "Giebenrath"
+    },
+    {
+      "position": 495,
+      "token": "Charlotte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 496,
+      "token": "Kates",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 497,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 498,
+      "token": "Laut",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 499,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 500,
+      "token": "Amadeu",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 501,
+      "token": "Antonio",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 502,
+      "token": "Stiftung",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 503,
+      "token": "ist",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 504,
+      "token": "das",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 505,
+      "token": "Netzwerk",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 506,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 507,
+      "token": "mindestens",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 508,
+      "token": "zehn",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 509,
+      "token": "Ländern",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 510,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 511,
+      "token": "Nordamerika",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 512,
+      "token": "und",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 513,
+      "token": "Europa",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 514,
+      "token": "aktiv",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 515,
+      "token": "und",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 516,
+      "token": "mobilisiert",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 517,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 518,
+      "token": "den",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 519,
+      "token": "Sozialen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 520,
+      "token": "Medien",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 521,
+      "token": "Menschen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 522,
+      "token": "„",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 523,
+      "token": "von",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 524,
+      "token": "Neukölln",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 525,
+      "token": "bis",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 526,
+      "token": "Vancouver",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 527,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 528,
+      "token": "vereint",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 529,
+      "token": "im",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 530,
+      "token": "Israelhass",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 531,
+      "token": "“",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 532,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 533,
+      "token": "Nicholas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 534,
+      "token": "Potter",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 535,
+      "token": ":",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 536,
+      "token": "Samidoun",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 537,
+      "token": ":",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 538,
+      "token": "Tarnung",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 539,
+      "token": "für",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 540,
+      "token": "Terror",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 541,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 542,
+      "token": "Amadeu",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 543,
+      "token": "Antonio",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 544,
+      "token": "Stiftung",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 545,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 546,
+      "token": "12",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 547,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 548,
+      "token": "Oktober",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 549,
+      "token": "2023",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 550,
+      "token": "2025",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 551,
+      "token": "führte",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 552,
+      "token": "die",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 553,
+      "token": "Gruppe",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 554,
+      "token": "während",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 555,
+      "token": "des",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 556,
+      "token": "jährlichen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 557,
+      "token": "Resistance",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 558,
+      "token": "Festivals",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 559,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 560,
+      "token": "Brüssel",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 561,
+      "token": "eine",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 562,
+      "token": "Performance",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 563,
+      "token": "auf",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 564,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 565,
+      "token": "welche",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 566,
+      "token": "stark",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 567,
+      "token": "an",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 568,
+      "token": "das",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 569,
+      "token": "Massaker",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 570,
+      "token": "vom",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 571,
+      "token": "7",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 572,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 573,
+      "token": "Oktober",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 574,
+      "token": "2023",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 575,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 576,
+      "token": "Israel",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 577,
+      "token": "erinnerte",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 578,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 579,
+      "token": "Pro",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 580,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 581,
+      "token": "Palestinian",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 582,
+      "token": "activists",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 583,
+      "token": "reenact",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 584,
+      "token": "October",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 585,
+      "token": "7",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 586,
+      "token": "massacre",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 587,
+      "token": "at",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 588,
+      "token": "Brussels",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 589,
+      "token": "Festival",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 590,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 591,
+      "token": "Ynet",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 592,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 593,
+      "token": "11",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 594,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 595,
+      "token": "Juni",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 596,
+      "token": "2025",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 597,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 598,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 599,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 600,
+      "token": "Deutschland",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 601,
+      "token": "Deutsche",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 602,
+      "token": "Sicherheitsbehörden",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 603,
+      "token": "sehen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 604,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 605,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 606,
+      "token": "eine",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 607,
+      "token": "Vorfeldorganisation",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 608,
+      "token": "der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 609,
+      "token": "Volksfront",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 610,
+      "token": "zur",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 611,
+      "token": "Befreiung",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 612,
+      "token": "Palästinas",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 613,
+      "token": "(",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 614,
+      "token": "PFLP",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 615,
+      "token": ")",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 616,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 617,
+      "token": "welche",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 618,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 619,
+      "token": "Israel",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 620,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 621,
+      "token": "den",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 622,
+      "token": "Vereinigten",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 623,
+      "token": "Staaten",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 624,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 625,
+      "token": "seit",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 626,
+      "token": "2002",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 627,
+      "token": "von",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 628,
+      "token": "der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 629,
+      "token": "Europäischen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 630,
+      "token": "Union",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 631,
+      "token": "als",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 632,
+      "token": "Terrororganisation",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 633,
+      "token": "eingestuft",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 634,
+      "token": "wird",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 635,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 636,
+      "token": "Samidoun",
+      "author_id": 69,
+      "author": "36.226.99.175"
+    },
+    {
+      "position": 637,
+      "token": "bestreitet",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 638,
+      "token": "das",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 639,
+      "token": "Existenzrecht",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 640,
+      "token": "Israels",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 641,
+      "token": "und",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 642,
+      "token": "propagiert",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 643,
+      "token": "offen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 644,
+      "token": "den",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 645,
+      "token": "bewaffneten",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 646,
+      "token": "Kampf",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 647,
+      "token": "gegen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 648,
+      "token": "Israel",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 649,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 650,
+      "token": "ist",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 651,
+      "token": "aber",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 652,
+      "token": "im",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 653,
+      "token": "Gegensatz",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 654,
+      "token": "zur",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 655,
+      "token": "Hamas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 656,
+      "token": "nicht",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 657,
+      "token": "religiös",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 658,
+      "token": "geprägt",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 659,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 660,
+      "token": "Der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 661,
+      "token": "Verfassungsschutz",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 662,
+      "token": "geht",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 663,
+      "token": "von",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 664,
+      "token": "etwa",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 665,
+      "token": "450",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 666,
+      "token": "Anhängern",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 667,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 668,
+      "token": "Hamas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 669,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 670,
+      "token": "Deutschland",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 671,
+      "token": "aus",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 672,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 673,
+      "token": "nach",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 674,
+      "token": "Schätzungen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 675,
+      "token": "liege",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 676,
+      "token": "die",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 677,
+      "token": "Zahl",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 678,
+      "token": "von",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 679,
+      "token": "Samidoun",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 680,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 681,
+      "token": "Angehörigen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 682,
+      "token": "deutlich",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 683,
+      "token": "niedriger",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 684,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 685,
+      "token": "Kampf",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 686,
+      "token": "gegen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 687,
+      "token": "Antisemitismus",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 688,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 689,
+      "token": "Zentralrat",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 690,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 691,
+      "token": "Juden",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 692,
+      "token": "lobt",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 693,
+      "token": "Verbot",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 694,
+      "token": "von",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 695,
+      "token": "Hamas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 696,
+      "token": "und",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 697,
+      "token": "Samidoun",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 698,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 699,
+      "token": "Deutschland",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 700,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 701,
+      "token": "Zeit",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 702,
+      "token": "Online",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 703,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 704,
+      "token": "2",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 705,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 706,
+      "token": "November",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 707,
+      "token": "2023",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 708,
+      "token": "Nach",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 709,
+      "token": "dem",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 710,
+      "token": "Terrorangriff",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 711,
+      "token": "der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 712,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 713,
+      "token": "auf",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 714,
+      "token": "Israel",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 715,
+      "token": "am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 716,
+      "token": "7",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 717,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 718,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 719,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 720,
+      "token": "stellte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 721,
+      "token": "sich",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 722,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 723,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 724,
+      "token": "Deutschland",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 725,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 726,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 727,
+      "token": "anderen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 728,
+      "token": "Staaten",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 729,
+      "token": "auf",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 730,
+      "token": "die",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 731,
+      "token": "Seite",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 732,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 733,
+      "token": "Hamas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 734,
+      "token": "mit",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 735,
+      "token": "öffentlichen",
+      "author_id": 59,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 736,
+      "token": "Sympathiekundgebungen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 737,
+      "token": "und",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 738,
+      "token": "Demonstrationen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 739,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 740,
+      "token": "So",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 741,
+      "token": "hatten",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 742,
+      "token": "Mitglieder",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 743,
+      "token": "des",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 744,
+      "token": "Samidoun",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 745,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 746,
+      "token": "Netzwerks",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 747,
+      "token": "auf",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 748,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 749,
+      "token": "Sonnenallee",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 750,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 751,
+      "token": "Berlin",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 752,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 753,
+      "token": "Neukölln",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 754,
+      "token": "Süßigkeiten",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 755,
+      "token": "verteilt",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 756,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 757,
+      "token": "um",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 758,
+      "token": "die",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 759,
+      "token": "Terror",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 760,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 761,
+      "token": "Angriffe",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 762,
+      "token": "auf",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 763,
+      "token": "Israel",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 764,
+      "token": "zu",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 765,
+      "token": "feiern",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 766,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 767,
+      "token": "Berlin",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 768,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 769,
+      "token": "Neukölln",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 770,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 771,
+      "token": "Palästinenser",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 772,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 773,
+      "token": "Netzwerk",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 774,
+      "token": "feiert",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 775,
+      "token": "Hamas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 776,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 777,
+      "token": "Angriff",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 778,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 779,
+      "token": "ZDF",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 780,
+      "token": "heute",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 781,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 782,
+      "token": "7",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 783,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 784,
+      "token": "Oktober",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 785,
+      "token": "2023Hannes",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 786,
+      "token": "Schrader",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 787,
+      "token": ":",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 788,
+      "token": "Wo",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 789,
+      "token": "manche",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 790,
+      "token": "den",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 791,
+      "token": "Hamas",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 792,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 793,
+      "token": "Terror",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 794,
+      "token": "mit",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 795,
+      "token": "Süßigkeiten",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 796,
+      "token": "feiern",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 797,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 798,
+      "token": "Spiegel",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 799,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 800,
+      "token": "8",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 801,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 802,
+      "token": "Oktober",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 803,
+      "token": "2023",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 804,
+      "token": "Verbot",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 805,
+      "token": "Der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 806,
+      "token": "Präsident",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 807,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 808,
+      "token": "Deutsch",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 809,
+      "token": "-",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 810,
+      "token": "Israelischen",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 811,
+      "token": "Gesellschaft",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 812,
+      "token": "e",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 813,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 814,
+      "token": "V",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 815,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 816,
+      "token": "(",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 817,
+      "token": "DIG",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 818,
+      "token": ")",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 819,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 820,
+      "token": "Volker",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 821,
+      "token": "Beck",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 822,
+      "token": "(",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 823,
+      "token": "Grüne",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 824,
+      "token": ")",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 825,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 826,
+      "token": "forderte",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 827,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 828,
+      "token": "einer",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 829,
+      "token": "Erklärung",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 830,
+      "token": "am",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 831,
+      "token": "8",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 832,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 833,
+      "token": "Oktober",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 834,
+      "token": "2023",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 835,
+      "token": "von",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 836,
+      "token": "der",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 837,
+      "token": "Bundesinnenministerin",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 838,
+      "token": "Nancy",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 839,
+      "token": "Faeser",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 840,
+      "token": "(",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 841,
+      "token": "SPD",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 842,
+      "token": ")",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 843,
+      "token": ",",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 844,
+      "token": "dass",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 845,
+      "token": "das",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 846,
+      "token": "Netzwerk",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 847,
+      "token": "Samidoun",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 848,
+      "token": "in",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 849,
+      "token": "Deutschland",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 850,
+      "token": "„",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 851,
+      "token": "endlich",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 852,
+      "token": "verboten",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 853,
+      "token": "werden",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 854,
+      "token": "“",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 855,
+      "token": "müsse",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 856,
+      "token": ".",
+      "author_id": 55,
+      "author": "Fiona B."
+    },
+    {
+      "position": 857,
+      "token": "In",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 858,
+      "token": "seiner",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 859,
+      "token": "Regierungserklärung",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 860,
+      "token": "am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 861,
+      "token": "12",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 862,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 863,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 864,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 865,
+      "token": "kündigte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 866,
+      "token": "Bundeskanzler",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 867,
+      "token": "Olaf",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 868,
+      "token": "Scholz",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 869,
+      "token": "(",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 870,
+      "token": "SPD",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 871,
+      "token": ")",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 872,
+      "token": "das",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 873,
+      "token": "Verbot",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 874,
+      "token": "der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 875,
+      "token": "Organisation",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 876,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 877,
+      "token": "Deutschland",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 878,
+      "token": "an",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 879,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 880,
+      "token": "Zuvor",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 881,
+      "token": "hatten",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 882,
+      "token": "sich",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 883,
+      "token": "die",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 884,
+      "token": "Fraktionen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 885,
+      "token": "im",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 886,
+      "token": "Deutschen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 887,
+      "token": "Bundestag",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 888,
+      "token": "von",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 889,
+      "token": "SPD",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 890,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 891,
+      "token": "CDU",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 892,
+      "token": "/",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 893,
+      "token": "CSU",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 894,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 895,
+      "token": "Grünen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 896,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 897,
+      "token": "FDP",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 898,
+      "token": "am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 899,
+      "token": "10",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 900,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 901,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 902,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 903,
+      "token": "auf",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 904,
+      "token": "einen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 905,
+      "token": "gemeinsamen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 906,
+      "token": "Entschließungsantrag",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 907,
+      "token": "geeinigt",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 908,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 909,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 910,
+      "token": "dem",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 911,
+      "token": "ein",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 912,
+      "token": "„",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 913,
+      "token": "Betätigungs",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 914,
+      "token": "-",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 915,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 916,
+      "token": "gegebenenfalls",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 917,
+      "token": "ein",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 918,
+      "token": "Organisationsverbot",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 919,
+      "token": "für",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 920,
+      "token": "die",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 921,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 922,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 923,
+      "token": "ihre",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 924,
+      "token": "Unterstützer",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 925,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 926,
+      "token": "Vorfeld",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 927,
+      "token": "-",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 928,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 929,
+      "token": "Tarnorganisationen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 930,
+      "token": "“",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 931,
+      "token": "gefordert",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 932,
+      "token": "worden",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 933,
+      "token": "waren",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 934,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 935,
+      "token": "Auch",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 936,
+      "token": "ein",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 937,
+      "token": "Verbot",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 938,
+      "token": "des",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 939,
+      "token": "Netzwerks",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 940,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 941,
+      "token": "wurde",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 942,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 943,
+      "token": "dem",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 944,
+      "token": "Antrag",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 945,
+      "token": "gefordert",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 946,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 947,
+      "token": "Der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 948,
+      "token": "Antrag",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 949,
+      "token": "sollte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 950,
+      "token": "am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 951,
+      "token": "12",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 952,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 953,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 954,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 955,
+      "token": "im",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 956,
+      "token": "Deutschen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 957,
+      "token": "Bundestag",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 958,
+      "token": "beschlossen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 959,
+      "token": "werden",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 960,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 961,
+      "token": "Das",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 962,
+      "token": "Bundesamt",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 963,
+      "token": "für",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 964,
+      "token": "Verfassungsschutz",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 965,
+      "token": "kündigte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 966,
+      "token": "am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 967,
+      "token": "16",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 968,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 969,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 970,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 971,
+      "token": "an",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 972,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 973,
+      "token": "es",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 974,
+      "token": "werde",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 975,
+      "token": "„",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 976,
+      "token": "zeitnah",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 977,
+      "token": "“",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 978,
+      "token": "das",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 979,
+      "token": "gesetzliche",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 980,
+      "token": "Betätigungsverbot",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 981,
+      "token": "des",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 982,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 983,
+      "token": "-",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 984,
+      "token": "Netzwerks",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 985,
+      "token": "umsetzen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 986,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 987,
+      "token": "Deutschlandfunk",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 988,
+      "token": ":",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 989,
+      "token": "Haldenwang",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 990,
+      "token": ":",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 991,
+      "token": "Verbot",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 992,
+      "token": "von",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 993,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 994,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 995,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 996,
+      "token": "-",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 997,
+      "token": "Netzwerk",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 998,
+      "token": "wird",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 999,
+      "token": "vorbereitet",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1000,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1001,
+      "token": "16",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1002,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1003,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1004,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1005,
+      "token": "Am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1006,
+      "token": "2",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1007,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1008,
+      "token": "November",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1009,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1010,
+      "token": "trat",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1011,
+      "token": "dieses",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1012,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1013,
+      "token": "Kraft",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1014,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1015,
+      "token": "NTV",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1016,
+      "token": ":",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1017,
+      "token": "Faeser",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1018,
+      "token": "verbietet",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1019,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1020,
+      "token": "und",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1021,
+      "token": "Netzwerk",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1022,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1023,
+      "token": "Illegale",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1024,
+      "token": "Weiterbetätigung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1025,
+      "token": "Auch",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1026,
+      "token": "nach",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1027,
+      "token": "dem",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1028,
+      "token": "Verbot",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1029,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1030,
+      "token": "trotz",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1031,
+      "token": "Löschverfügung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1032,
+      "token": "betrieben",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1033,
+      "token": "Facebook",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1034,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1035,
+      "token": "Instagram",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1036,
+      "token": "weiterhin",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1037,
+      "token": "Profile",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1038,
+      "token": "von",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1039,
+      "token": "Samidoun",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1040,
+      "token": "Deutschland",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1041,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1042,
+      "token": "Dort",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1043,
+      "token": "wurde",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1044,
+      "token": "die",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1045,
+      "token": "Bundesinnenministerin",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1046,
+      "token": "von",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1047,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1048,
+      "token": "Vereinigung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1049,
+      "token": "verspottet",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1050,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1051,
+      "token": "Das",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1052,
+      "token": "soziale",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1053,
+      "token": "Netzwerk",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1054,
+      "token": "X",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1055,
+      "token": "(",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1056,
+      "token": "vormals",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1057,
+      "token": "Twitter",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1058,
+      "token": ")",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1059,
+      "token": "kam",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1060,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1061,
+      "token": "sofort",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1062,
+      "token": "vollziehbaren",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1063,
+      "token": "Löschungsanordnung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1064,
+      "token": "hingegen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1065,
+      "token": "umgehend",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1066,
+      "token": "nach",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1067,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1068,
+      "token": "unterband",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1069,
+      "token": "die",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1070,
+      "token": "Weiterbetätigung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1071,
+      "token": "auf",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1072,
+      "token": "seiner",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1073,
+      "token": "Website",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1074,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1075,
+      "token": "Ingo",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1076,
+      "token": "Salmen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1077,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1078,
+      "token": "Anna",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1079,
+      "token": "Thewalt",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1080,
+      "token": ":",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1081,
+      "token": "„",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1082,
+      "token": "Wir",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1083,
+      "token": "sehen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1084,
+      "token": "uns",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1085,
+      "token": "im",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1086,
+      "token": "Gerichtssaal",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1087,
+      "token": "“",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1088,
+      "token": ":",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1089,
+      "token": "Samidoun",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1090,
+      "token": "verspottet",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1091,
+      "token": "Faeser",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1092,
+      "token": "mit",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1093,
+      "token": "Baklava",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1094,
+      "token": "-",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1095,
+      "token": "Foto",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1096,
+      "token": "–",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1097,
+      "token": "zwei",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1098,
+      "token": "Tage",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1099,
+      "token": "nach",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1100,
+      "token": "Verbot",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1101,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1102,
+      "token": "Der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1103,
+      "token": "Tagesspiegel",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1104,
+      "token": ",",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1105,
+      "token": "4",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1106,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1107,
+      "token": "November",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1108,
+      "token": "2023",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1109,
+      "token": ",",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1110,
+      "token": "Abruf",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1111,
+      "token": "am",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1112,
+      "token": "7",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1113,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1114,
+      "token": "Mai",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1115,
+      "token": "2024",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1116,
+      "token": "Am",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1117,
+      "token": "23",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1118,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1119,
+      "token": "November",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1120,
+      "token": "2023",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1121,
+      "token": "fanden",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1122,
+      "token": "Durchsuchungen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1123,
+      "token": "noch",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1124,
+      "token": "bestehender",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1125,
+      "token": "Samidoun",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1126,
+      "token": "-",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1127,
+      "token": "Objekte",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1128,
+      "token": "in",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1129,
+      "token": "Berlin",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1130,
+      "token": "statt",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1131,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1132,
+      "token": "Sie",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1133,
+      "token": "erfolgten",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1134,
+      "token": "auf",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1135,
+      "token": "Anordnungen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1136,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1137,
+      "token": "zuständigen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1138,
+      "token": "Verwaltungsgerichte",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1139,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1140,
+      "token": "dienten",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1141,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1142,
+      "token": "Durchsetzung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1143,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1144,
+      "token": "Verbotsverfügung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1145,
+      "token": "sowie",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1146,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1147,
+      "token": "weiteren",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1148,
+      "token": "Aufklärung",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1149,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1150,
+      "token": "Bundesministerium",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1151,
+      "token": "des",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1152,
+      "token": "Innern",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1153,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1154,
+      "token": "für",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1155,
+      "token": "Heimat",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1156,
+      "token": ":",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1157,
+      "token": "Durchsuchungen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1158,
+      "token": "bei",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1159,
+      "token": "Anhängern",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1160,
+      "token": "der",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1161,
+      "token": "verbotenen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1162,
+      "token": "Vereinigungen",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1163,
+      "token": "HAMAS",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1164,
+      "token": "und",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1165,
+      "token": "Samidoun",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1166,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1167,
+      "token": "24",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1168,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1169,
+      "token": "November",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1170,
+      "token": "2023",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1171,
+      "token": ",",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1172,
+      "token": "Abruf",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1173,
+      "token": "am",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1174,
+      "token": "7",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1175,
+      "token": ".",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1176,
+      "token": "Mai",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1177,
+      "token": "2024",
+      "author_id": 61,
+      "author": "Agathenon"
+    },
+    {
+      "position": 1178,
+      "token": "Rezeption",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1179,
+      "token": "Im",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1180,
+      "token": "Mai",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1181,
+      "token": "2021",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1182,
+      "token": "erstattete",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1183,
+      "token": "Uwe",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1184,
+      "token": "Becker",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1185,
+      "token": "(",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1186,
+      "token": "CDU",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1187,
+      "token": ")",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1188,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1189,
+      "token": "hessischer",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1190,
+      "token": "Antisemitismus",
+      "author_id": 68,
+      "author": "213.55.226.160"
+    },
+    {
+      "position": 1191,
+      "token": "-",
+      "author_id": 68,
+      "author": "213.55.226.160"
+    },
+    {
+      "position": 1192,
+      "token": "Beauftragter",
+      "author_id": 68,
+      "author": "213.55.226.160"
+    },
+    {
+      "position": 1193,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1194,
+      "token": "eine",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1195,
+      "token": "Strafanzeige",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1196,
+      "token": "gegen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1197,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1198,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1199,
+      "token": "das",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1200,
+      "token": "Mitorganisator",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1201,
+      "token": "einer",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1202,
+      "token": "Nakba",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1203,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1204,
+      "token": "Demonstration",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1205,
+      "token": "war",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1206,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1207,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1208,
+      "token": "hatte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1209,
+      "token": "auf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1210,
+      "token": "seiner",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1211,
+      "token": "Internetseite",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1212,
+      "token": "zur",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1213,
+      "token": "„",
+      "author_id": 15,
+      "author": "Urgelein"
+    },
+    {
+      "position": 1214,
+      "token": "Woche",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1215,
+      "token": "des",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1216,
+      "token": "palästinensischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1217,
+      "token": "Kampfes",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1218,
+      "token": "“",
+      "author_id": 15,
+      "author": "Urgelein"
+    },
+    {
+      "position": 1219,
+      "token": "aufgerufen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1220,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1221,
+      "token": "„",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1222,
+      "token": "Wenn",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1223,
+      "token": "Organisationen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1224,
+      "token": "ganz",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1225,
+      "token": "offen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1226,
+      "token": "zum",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1227,
+      "token": "bewaffneten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1228,
+      "token": "Kampf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1229,
+      "token": "gegen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1230,
+      "token": "Israel",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1231,
+      "token": "aufrufen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1232,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1233,
+      "token": "dies",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1234,
+      "token": "auf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1235,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1236,
+      "token": "Straßen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1237,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1238,
+      "token": "Plätze",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1239,
+      "token": "unserer",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1240,
+      "token": "Städte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1241,
+      "token": "tragen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1242,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1243,
+      "token": "ist",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1244,
+      "token": "dies",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1245,
+      "token": "Terrorwerbung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1246,
+      "token": "“",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1247,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1248,
+      "token": "sagte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1249,
+      "token": "Becker",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1250,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1251,
+      "token": "Der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1252,
+      "token": "israelische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1253,
+      "token": "Botschafter",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1254,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1255,
+      "token": "Deutschland",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1256,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1257,
+      "token": "Ron",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1258,
+      "token": "Prosor",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1259,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1260,
+      "token": "erklärte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1261,
+      "token": "bei",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1262,
+      "token": "seinem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1263,
+      "token": "Amtsantritt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1264,
+      "token": "im",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1265,
+      "token": "Juni",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1266,
+      "token": "2022",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1267,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1268,
+      "token": "er",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1269,
+      "token": "habe",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1270,
+      "token": "nicht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1271,
+      "token": "erwartet",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1272,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1273,
+      "token": "„",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1274,
+      "token": "dass",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1275,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1276,
+      "token": "Straßen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1277,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1278,
+      "token": "Neukölln",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1279,
+      "token": "denen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1280,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1281,
+      "token": "Gaza",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1282,
+      "token": "derart",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1283,
+      "token": "ähneln",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1284,
+      "token": "“",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1285,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1286,
+      "token": "Mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1287,
+      "token": "dieser",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1288,
+      "token": "Äußerung",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1289,
+      "token": "reagierte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1290,
+      "token": "er",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1291,
+      "token": "auf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1292,
+      "token": "einen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1293,
+      "token": "Bericht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1294,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1295,
+      "token": "B",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1296,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1297,
+      "token": "Z",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1298,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1299,
+      "token": "über",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1300,
+      "token": "Plakate",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1301,
+      "token": "des",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1302,
+      "token": "Netzwerks",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1303,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1304,
+      "token": "an",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1305,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1306,
+      "token": "Sonnenallee",
+      "author_id": 12,
+      "author": "Z0T4R"
+    },
+    {
+      "position": 1307,
+      "token": "in",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1308,
+      "token": "Neukölln",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1309,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1310,
+      "token": "Auf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1311,
+      "token": "diesen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1312,
+      "token": "Plakaten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1313,
+      "token": "hatte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1314,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1315,
+      "token": "Gruppe",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1316,
+      "token": "Bombenangriffe",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1317,
+      "token": "auf",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1318,
+      "token": "Israel",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1319,
+      "token": "gefeiert",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1320,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1321,
+      "token": "um",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1322,
+      "token": "Spenden",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1323,
+      "token": "für",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1324,
+      "token": "palästinensische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1325,
+      "token": "Terroristen",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1326,
+      "token": "gebeten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1327,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1328,
+      "token": "Er",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1329,
+      "token": "forderte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1330,
+      "token": "von",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1331,
+      "token": "Deutschland",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1332,
+      "token": "am",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1333,
+      "token": "8",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1334,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1335,
+      "token": "Oktober",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1336,
+      "token": "2023",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1337,
+      "token": "ein",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1338,
+      "token": "hartes",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1339,
+      "token": "Vorgehen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1340,
+      "token": "gegen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1341,
+      "token": "das",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1342,
+      "token": "palästinensische",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1343,
+      "token": "Netzwerk",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1344,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1345,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1346,
+      "token": "das",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1347,
+      "token": "den",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1348,
+      "token": "Terrorangriff",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1349,
+      "token": "der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1350,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1351,
+      "token": "auf",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1352,
+      "token": "Israel",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1353,
+      "token": "feierte",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1354,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1355,
+      "token": "Jubel",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1356,
+      "token": "über",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1357,
+      "token": "die",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1358,
+      "token": "Ermordung",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1359,
+      "token": "von",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1360,
+      "token": "Zivilisten",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1361,
+      "token": "habe",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1362,
+      "token": "keinen",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1363,
+      "token": "Platz",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1364,
+      "token": "–",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1365,
+      "token": "„",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1366,
+      "token": "weder",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1367,
+      "token": "in",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1368,
+      "token": "Israel",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1369,
+      "token": "oder",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1370,
+      "token": "Deutschland",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1371,
+      "token": "noch",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1372,
+      "token": "sonst",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1373,
+      "token": "irgendwo",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1374,
+      "token": "auf",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1375,
+      "token": "der",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1376,
+      "token": "Welt",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1377,
+      "token": "“",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1378,
+      "token": ".",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1379,
+      "token": "Samidoun",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1380,
+      "token": "sei",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1381,
+      "token": "„",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1382,
+      "token": "ein",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1383,
+      "token": "trojanisches",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1384,
+      "token": "Pferd",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1385,
+      "token": "“",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1386,
+      "token": ",",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1387,
+      "token": "das",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1388,
+      "token": "die",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1389,
+      "token": "deutsche",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1390,
+      "token": "Demokratie",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1391,
+      "token": "missbrauche",
+      "author_id": 53,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1392,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1393,
+      "token": "Der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1394,
+      "token": "Aktivist",
+      "author_id": 83,
+      "author": "Karlasor"
+    },
+    {
+      "position": 1395,
+      "token": "gegen",
+      "author_id": 83,
+      "author": "Karlasor"
+    },
+    {
+      "position": 1396,
+      "token": "Antisemitismus",
+      "author_id": 83,
+      "author": "Karlasor"
+    },
+    {
+      "position": 1397,
+      "token": "Burak",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1398,
+      "token": "Yılmaz",
+      "author_id": 66,
+      "author": "Kirkurdu"
+    },
+    {
+      "position": 1399,
+      "token": "beklagte",
+      "author_id": 22,
+      "author": "Hausbrucher"
+    },
+    {
+      "position": 1400,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1401,
+      "token": "einem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1402,
+      "token": "Interview",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1403,
+      "token": "mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1404,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1405,
+      "token": "Rheinischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1406,
+      "token": "Post",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1407,
+      "token": "am",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1408,
+      "token": "12",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1409,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1410,
+      "token": "Oktober",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1411,
+      "token": "2023",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1412,
+      "token": "angesichts",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1413,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1414,
+      "token": "Anti",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1415,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1416,
+      "token": "Israel",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1417,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1418,
+      "token": "Demonstrationen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1419,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1420,
+      "token": "dass",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1421,
+      "token": "er",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1422,
+      "token": "mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1423,
+      "token": "muslimischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1424,
+      "token": "Jugendlichen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1425,
+      "token": "nach",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1426,
+      "token": "Auschwitz",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1427,
+      "token": "gefahren",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1428,
+      "token": "sei",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1429,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1430,
+      "token": "„",
+      "author_id": 15,
+      "author": "Urgelein"
+    },
+    {
+      "position": 1431,
+      "token": "jetzt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1432,
+      "token": "solidarisierten",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1433,
+      "token": "sich",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1434,
+      "token": "in",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1435,
+      "token": "seiner",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1436,
+      "token": "Stadt",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1437,
+      "token": "Duisburg",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1438,
+      "token": "viele",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1439,
+      "token": "mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1440,
+      "token": "dem",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1441,
+      "token": "Terror",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1442,
+      "token": "der",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1443,
+      "token": "Hamas",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1444,
+      "token": "“",
+      "author_id": 15,
+      "author": "Urgelein"
+    },
+    {
+      "position": 1445,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1446,
+      "token": "Er",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1447,
+      "token": "forderte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1448,
+      "token": "ein",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1449,
+      "token": "Verbot",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1450,
+      "token": "von",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1451,
+      "token": "anti",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1452,
+      "token": "-",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1453,
+      "token": "israelischen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1454,
+      "token": "Veranstaltungen",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1455,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1456,
+      "token": "Die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1457,
+      "token": "Rheinische",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1458,
+      "token": "Post",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1459,
+      "token": "übertitelte",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1460,
+      "token": ",",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1461,
+      "token": "das",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1462,
+      "token": "Interview",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1463,
+      "token": "mit",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1464,
+      "token": "Yılmaz",
+      "author_id": 66,
+      "author": "Kirkurdu"
+    },
+    {
+      "position": 1465,
+      "token": "sei",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1466,
+      "token": "ein",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1467,
+      "token": "„",
+      "author_id": 15,
+      "author": "Urgelein"
+    },
+    {
+      "position": 1468,
+      "token": "Gespräch",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1469,
+      "token": "über",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1470,
+      "token": "Antisemitismus",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1471,
+      "token": "im",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1472,
+      "token": "Kinderzimmer",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1473,
+      "token": "und",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1474,
+      "token": "die",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1475,
+      "token": "Macht",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1476,
+      "token": "des",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1477,
+      "token": "Netzwerks",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1478,
+      "token": "Samidoun",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1479,
+      "token": "“",
+      "author_id": 15,
+      "author": "Urgelein"
+    },
+    {
+      "position": 1480,
+      "token": ".",
+      "author_id": 4,
+      "author": "NellsPort"
+    },
+    {
+      "position": 1481,
+      "token": "Weblinks",
+      "author_id": 38,
+      "author": "Nuuk"
+    },
+    {
+      "position": 1482,
+      "token": "Bundesinnenministerin",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1483,
+      "token": "Nancy",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1484,
+      "token": "Faeser",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1485,
+      "token": "spricht",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1486,
+      "token": "Verbote",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1487,
+      "token": "gegen",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1488,
+      "token": "die",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1489,
+      "token": "Terrororganisation",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1490,
+      "token": "HAMAS",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1491,
+      "token": "sowie",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1492,
+      "token": "das",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1493,
+      "token": "Netzwerk",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1494,
+      "token": "„",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1495,
+      "token": "Samidoun",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1496,
+      "token": "“",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1497,
+      "token": "aus",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1498,
+      "token": "Einzelnachweise",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1499,
+      "token": "Kategorie",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1500,
+      "token": ":",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1501,
+      "token": "Volksfront",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1502,
+      "token": "zur",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1503,
+      "token": "Befreiung",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1504,
+      "token": "Palästinas",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1505,
+      "token": "Kategorie",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1506,
+      "token": ":",
+      "author_id": 6,
+      "author": "Kurator71"
+    },
+    {
+      "position": 1507,
+      "token": "In",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1508,
+      "token": "Deutschland",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1509,
+      "token": "verbotene",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1510,
+      "token": "islamistische",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1511,
+      "token": "Organisation",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1512,
+      "token": "Kategorie",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1513,
+      "token": ":",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1514,
+      "token": "Islamistischer",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1515,
+      "token": "Terrorismus",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1516,
+      "token": "Kategorie",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1517,
+      "token": ":",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1518,
+      "token": "Antizionismus",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1519,
+      "token": "Kategorie",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1520,
+      "token": ":",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1521,
+      "token": "Organisation",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1522,
+      "token": "(",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1523,
+      "token": "Antisemitismus",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1524,
+      "token": ")",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1525,
+      "token": "Kategorie",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1526,
+      "token": ":",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1527,
+      "token": "Ehemaliger",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1528,
+      "token": "Verein",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1529,
+      "token": "(",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1530,
+      "token": "Berlin",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1531,
+      "token": ")",
+      "author_id": 17,
+      "author": "Tohma"
+    },
+    {
+      "position": 1532,
+      "token": "Kategorie",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1533,
+      "token": ":",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1534,
+      "token": "Vereinsgründung",
+      "author_id": 80,
+      "author": "L. aus W."
+    },
+    {
+      "position": 1535,
+      "token": "2012",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1536,
+      "token": "Kategorie",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1537,
+      "token": ":",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1538,
+      "token": "Aufgelöst",
+      "author_id": 47,
+      "author": "D’Azur"
+    },
+    {
+      "position": 1539,
+      "token": "2023",
+      "author_id": 47,
+      "author": "D’Azur"
+    }
+  ]
+}

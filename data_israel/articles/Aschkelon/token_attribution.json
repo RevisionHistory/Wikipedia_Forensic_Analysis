@@ -1,0 +1,4499 @@
+{
+  "total_tokens": 749,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 2,
+      "token": ";",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 3,
+      "token": "modernhebräische",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 4,
+      "token": "Aussprache",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 5,
+      "token": "sowohl",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 6,
+      "token": "[",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 7,
+      "token": "]",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 8,
+      "token": "als",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 9,
+      "token": "auch",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 10,
+      "token": "[",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 11,
+      "token": "]",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 12,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": "M",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 14,
+      "token": ".",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 15,
+      "token": "J",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 16,
+      "token": ".",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 17,
+      "token": "Chayen",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 18,
+      "token": ":",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 19,
+      "token": "The",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 20,
+      "token": "Phonetics",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 21,
+      "token": "of",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 22,
+      "token": "Modern",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 23,
+      "token": "Hebrew",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 24,
+      "token": ".",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 25,
+      "token": "Den",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 26,
+      "token": "Haag",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 27,
+      "token": "/",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 28,
+      "token": "Paris",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 29,
+      "token": ":",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 30,
+      "token": "Mouton",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 31,
+      "token": ",",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 32,
+      "token": "1973",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 33,
+      "token": ";",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 34,
+      "token": "S",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 35,
+      "token": ".",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 36,
+      "token": "31",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 37,
+      "token": ".",
+      "author_id": 1,
+      "author": "Babel fish"
+    },
+    {
+      "position": 38,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 39,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 40,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 41,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 42,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 43,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 44,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 45,
+      "token": "Südbezirk",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 46,
+      "token": "Israels",
+      "author_id": 13,
+      "author": "Stf"
+    },
+    {
+      "position": 47,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 48,
+      "token": "Sie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "liegt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 50,
+      "token": "nördlich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 51,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 52,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 53,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 54,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 55,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 56,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 57,
+      "token": "südöstlichen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 58,
+      "token": "Mittelmeerküste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 59,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 60,
+      "token": "Geografie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 61,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 62,
+      "token": "Zentrum",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 63,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 64,
+      "token": "heutigen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 65,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 66,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 67,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 68,
+      "token": "Stadtteil",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 69,
+      "token": "Afridar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 70,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 71,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 72,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 73,
+      "token": "besitzt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 74,
+      "token": "einen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 75,
+      "token": "ausgedehnten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 76,
+      "token": "Sandstrand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 77,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 78,
+      "token": "Am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 79,
+      "token": "südlichen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 80,
+      "token": "Stadtrand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 81,
+      "token": "befindet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 82,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 83,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 84,
+      "token": "Meer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 85,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 86,
+      "token": "archäologischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 87,
+      "token": "Park",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 88,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 89,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 90,
+      "token": "Ruinen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 91,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 92,
+      "token": "antiken",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 93,
+      "token": "Siedlungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 94,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 95,
+      "token": "Geschichte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 96,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 97,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 98,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 99,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 100,
+      "token": "mittleren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 101,
+      "token": "Bronzezeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 102,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 103,
+      "token": "ins",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 104,
+      "token": "Mittelalter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 105,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 106,
+      "token": "wichtige",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 107,
+      "token": "Handelsstadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 108,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 109,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 110,
+      "token": "wichtiger",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 111,
+      "token": "befestigter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 112,
+      "token": "Platz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 113,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 114,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 115,
+      "token": "Verkehrswegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 116,
+      "token": "zwischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 117,
+      "token": "Ägypten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 118,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 119,
+      "token": "Palästina",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 120,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 121,
+      "token": "Es",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 122,
+      "token": "gibt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 123,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 124,
+      "token": "Ort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 125,
+      "token": "aber",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 126,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 127,
+      "token": "noch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 128,
+      "token": "ältere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 129,
+      "token": "Funde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 130,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 131,
+      "token": "etwa",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 132,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 133,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 134,
+      "token": "Steinzeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 135,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 136,
+      "token": "Nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 137,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 138,
+      "token": "Kreuzzügen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 139,
+      "token": "versank",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 140,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 141,
+      "token": "Ort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 142,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 143,
+      "token": "Bedeutungslosigkeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 144,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 145,
+      "token": "Am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 146,
+      "token": "Ende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 147,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 148,
+      "token": "Osmanischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 149,
+      "token": "Reichs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 150,
+      "token": "bestand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 151,
+      "token": "hier",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 152,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 153,
+      "token": "kleine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 154,
+      "token": "arabische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 155,
+      "token": "Siedlung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 156,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 157,
+      "token": "Um",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 158,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 159,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 160,
+      "token": "Staat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 161,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 162,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 163,
+      "token": "fördern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 164,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 165,
+      "token": "erhielt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 166,
+      "token": "es",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 167,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 168,
+      "token": "Status",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 169,
+      "token": "einer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 170,
+      "token": "Entwicklungsstadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 171,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 172,
+      "token": "Einwohner",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 173,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 174,
+      "token": "israelische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 175,
+      "token": "Zentralbüro",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 176,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 177,
+      "token": "Statistik",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 178,
+      "token": "gibt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 179,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 180,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 181,
+      "token": "Volkszählungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 182,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 183,
+      "token": "22",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 184,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 185,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 186,
+      "token": "1961",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 187,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 188,
+      "token": "19",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 189,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 190,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 191,
+      "token": "1972",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 192,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 193,
+      "token": "4",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 194,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 195,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 196,
+      "token": "1983",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 197,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 198,
+      "token": "4",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 199,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 200,
+      "token": "November",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 201,
+      "token": "1995",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 202,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 203,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 204,
+      "token": "28",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 205,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 206,
+      "token": "Dezember",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 207,
+      "token": "2008",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 208,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 209,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 210,
+      "token": "folgende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 211,
+      "token": "Einwohnerzahlen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 212,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 213,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 214,
+      "token": "Israelisches",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 215,
+      "token": "Zentralbüro",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 216,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 217,
+      "token": "Statistik",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 218,
+      "token": "Jahr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 220,
+      "token": "Volkszählung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 221,
+      "token": "1961",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 222,
+      "token": "1972",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 223,
+      "token": "1983",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 224,
+      "token": "1995",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 225,
+      "token": "2008",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 226,
+      "token": "2016",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "Anzahl",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 228,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 229,
+      "token": "Einwohner",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 230,
+      "token": "24",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 231,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 232,
+      "token": "310",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 233,
+      "token": "43",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 234,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 235,
+      "token": "000",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 236,
+      "token": "52",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 237,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 238,
+      "token": "894",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 239,
+      "token": "80",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 240,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 241,
+      "token": "938",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 242,
+      "token": "110",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 243,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 244,
+      "token": "416",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 245,
+      "token": "134",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 246,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 247,
+      "token": "454",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 248,
+      "token": "Wirtschaft",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 249,
+      "token": "Die",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 250,
+      "token": "seit",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 251,
+      "token": "2005",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 252,
+      "token": "in",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 253,
+      "token": "Aschkelon",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 254,
+      "token": "betriebene",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 255,
+      "token": "Umkehrosmoseanlage",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 256,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 257,
+      "token": "die",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 258,
+      "token": "erste",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 259,
+      "token": "des",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 260,
+      "token": "Landes",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 261,
+      "token": "und",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 262,
+      "token": "eine",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 263,
+      "token": "der",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 264,
+      "token": "größten",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 265,
+      "token": "der",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 266,
+      "token": "Welt",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 267,
+      "token": ".",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 268,
+      "token": "Pro",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 269,
+      "token": "Tag",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 270,
+      "token": "kann",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 271,
+      "token": "sie",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 272,
+      "token": "390",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 273,
+      "token": ".",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 274,
+      "token": "000",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 275,
+      "token": "Kubikmeter",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 276,
+      "token": "Frischwasser",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 277,
+      "token": "produzieren",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 278,
+      "token": ",",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 279,
+      "token": "womit",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 280,
+      "token": "sie",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 281,
+      "token": "20",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 282,
+      "token": "%",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 283,
+      "token": "des",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 284,
+      "token": "israelischen",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 285,
+      "token": "Trinkwasserbedarfes",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 286,
+      "token": "deckt",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 287,
+      "token": ".",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 288,
+      "token": "Nach",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 289,
+      "token": "einem",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 290,
+      "token": "geplanten",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 291,
+      "token": "Ausbau",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 292,
+      "token": "soll",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 293,
+      "token": "die",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 294,
+      "token": "Trinkwasserproduktion",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 295,
+      "token": "von",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 296,
+      "token": "derzeit",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 297,
+      "token": "(",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 298,
+      "token": "Stand",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 299,
+      "token": "2025",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 300,
+      "token": ")",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 301,
+      "token": "120",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 302,
+      "token": "Millionen",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 303,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 304,
+      "token": "220",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 305,
+      "token": "Millionen",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 306,
+      "token": "Kubikmeter",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 307,
+      "token": "gesteigert",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 308,
+      "token": "werden",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 309,
+      "token": ".",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 310,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 311,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 312,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 313,
+      "token": "stehende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 314,
+      "token": "Kohlekraftwerk",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 315,
+      "token": "Rutenberg",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 316,
+      "token": "versorgt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 317,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 318,
+      "token": "Region",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 319,
+      "token": ",",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 320,
+      "token": "einschließlich",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 321,
+      "token": "des",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 322,
+      "token": "Gazastreifens",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 323,
+      "token": ",",
+      "author_id": 17,
+      "author": "Nadi2018"
+    },
+    {
+      "position": 324,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 325,
+      "token": "Elektrizität",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 326,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 327,
+      "token": "Verkehr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 328,
+      "token": "mini",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 329,
+      "token": "|",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 330,
+      "token": "Grabstätte",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 331,
+      "token": "von",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 332,
+      "token": "Scheich",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 333,
+      "token": "Awad",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 334,
+      "token": ",",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 335,
+      "token": "im",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 336,
+      "token": "Hintergrund",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 337,
+      "token": "das",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 338,
+      "token": "Hotel",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 339,
+      "token": "Harlington",
+      "author_id": 9,
+      "author": "Ziv"
+    },
+    {
+      "position": 340,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 341,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 342,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 343,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 344,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 345,
+      "token": "Netz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 346,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 347,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 348,
+      "token": "Railways",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 349,
+      "token": "angebunden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 350,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 351,
+      "token": "Nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 352,
+      "token": "Norden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 353,
+      "token": "führen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 354,
+      "token": "Verbindungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 355,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 356,
+      "token": "Tel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 357,
+      "token": "Aviv",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 358,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 359,
+      "token": "Lod",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 360,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 361,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 362,
+      "token": "Süden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 363,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 364,
+      "token": "Bahnstrecke",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 365,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 366,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 367,
+      "token": "Be",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 368,
+      "token": "’",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 369,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 370,
+      "token": "Scheva",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 371,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 372,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 373,
+      "token": "nur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 374,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 375,
+      "token": "Güterzügen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 376,
+      "token": "befahrene",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 377,
+      "token": "Strecke",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 378,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 379,
+      "token": "Kirjat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 380,
+      "token": "Gat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 381,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 382,
+      "token": "Bürgermeister",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 383,
+      "token": "Benny",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 384,
+      "token": "Vaknin",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 385,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 386,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 387,
+      "token": "2013",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 388,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 389,
+      "token": "Itamar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 390,
+      "token": "Shimoni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 391,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 392,
+      "token": "2013",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 393,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 394,
+      "token": "2017",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 395,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 396,
+      "token": "Tomer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 397,
+      "token": "Glam",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 398,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 399,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 400,
+      "token": "2017",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 401,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 402,
+      "token": "Sport",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 403,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 404,
+      "token": "Sala",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 405,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 406,
+      "token": "Stadion",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 407,
+      "token": "fasst",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 408,
+      "token": "10",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 409,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 410,
+      "token": "000",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 411,
+      "token": "Zuschauer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 412,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 413,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 414,
+      "token": "Heimat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 415,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 416,
+      "token": "Fußballvereins",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 417,
+      "token": "Hapoel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 418,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 419,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 420,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 421,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 422,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 423,
+      "token": "November",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 424,
+      "token": "1970",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 425,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 426,
+      "token": "Austragungsort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 427,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 428,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 429,
+      "token": "Großen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 430,
+      "token": "Preis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 431,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 432,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 433,
+      "token": "vorgesehen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 434,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 435,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 436,
+      "token": "Automobilsportveranstaltung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 437,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 438,
+      "token": "Formel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 439,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 440,
+      "token": "2",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 441,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 442,
+      "token": "Kriterien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 443,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 444,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 445,
+      "token": "Rennen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 446,
+      "token": "musste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 447,
+      "token": "wegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 448,
+      "token": "schwerer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 449,
+      "token": "Sicherheitsmängel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 450,
+      "token": "abgesagt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 451,
+      "token": "werden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 452,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 453,
+      "token": "Städtepartnerschaften",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 454,
+      "token": "Amerika",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 455,
+      "token": "Europa",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 456,
+      "token": "Afrika",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 457,
+      "token": "Asien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 458,
+      "token": "Côte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 459,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 460,
+      "token": "Saint",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 461,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 462,
+      "token": "Luc",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 463,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 464,
+      "token": "Kanada",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 465,
+      "token": "Portland",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 466,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 467,
+      "token": "Oregon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 468,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 469,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 470,
+      "token": "USA",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 471,
+      "token": "Baltimore",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 472,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 473,
+      "token": "USA",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 474,
+      "token": "Aix",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 475,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 476,
+      "token": "en",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 477,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 478,
+      "token": "Provence",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 479,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 480,
+      "token": "Frankreich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 481,
+      "token": "Sopot",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 482,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 483,
+      "token": "Polen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 484,
+      "token": "Bezirk",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 485,
+      "token": "Pankow",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 486,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 487,
+      "token": "Berlin",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 488,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 489,
+      "token": "Deutschland",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 490,
+      "token": "Entebbe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 491,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 492,
+      "token": "Uganda",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 493,
+      "token": "Kutaissi",
+      "author_id": 8,
+      "author": "Martino vero"
+    },
+    {
+      "position": 494,
+      "token": ",",
+      "author_id": 8,
+      "author": "Martino vero"
+    },
+    {
+      "position": 495,
+      "token": "Georgien",
+      "author_id": 8,
+      "author": "Martino vero"
+    },
+    {
+      "position": 496,
+      "token": "Xinyang",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 497,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 498,
+      "token": "Volksrepublik",
+      "author_id": 8,
+      "author": "Martino vero"
+    },
+    {
+      "position": 499,
+      "token": "China",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 500,
+      "token": "Söhne",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 501,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 502,
+      "token": "Töchter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 503,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 504,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 505,
+      "token": "Antiochos",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 506,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 507,
+      "token": "Askalon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 508,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 509,
+      "token": "140",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 510,
+      "token": "v",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 511,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 512,
+      "token": "Chr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 513,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 514,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 515,
+      "token": "67",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 516,
+      "token": "v",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 517,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 518,
+      "token": "Chr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 519,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 520,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 521,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 522,
+      "token": "griechischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 523,
+      "token": "Philosoph",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 524,
+      "token": "Eutokios",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 525,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 526,
+      "token": "Askalon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 527,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 528,
+      "token": "5",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 529,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 530,
+      "token": "Jahrhundert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 531,
+      "token": "n",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 532,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 533,
+      "token": "Chr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 534,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 535,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 536,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 537,
+      "token": "griechischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 538,
+      "token": "Mathematiker",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 539,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 540,
+      "token": "Philosoph",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 541,
+      "token": "Dorotheos",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 542,
+      "token": "von",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 543,
+      "token": "Gaza",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 544,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 545,
+      "token": "510",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 546,
+      "token": "–",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 547,
+      "token": "580",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 548,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 549,
+      "token": ",",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 550,
+      "token": "christlicher",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 551,
+      "token": "Mönch",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 552,
+      "token": "und",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 553,
+      "token": "Abt",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 554,
+      "token": "Eva",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 555,
+      "token": "Erben",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 556,
+      "token": "(",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 557,
+      "token": "*",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 558,
+      "token": "1930",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 559,
+      "token": ")",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 560,
+      "token": ",",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 561,
+      "token": "Schriftstellerin",
+      "author_id": 4,
+      "author": "Empiricus-sextus"
+    },
+    {
+      "position": 562,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 563,
+      "token": "Katz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 564,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 565,
+      "token": "*",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 566,
+      "token": "1955",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 567,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 568,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 569,
+      "token": "Politiker",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 570,
+      "token": "Ya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 571,
+      "token": "’",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 572,
+      "token": "akov",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 573,
+      "token": "Schabtai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 574,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 575,
+      "token": "*",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 576,
+      "token": "1964",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 577,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 578,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 579,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 580,
+      "token": "19",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 581,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 582,
+      "token": "Polizeikommissar",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 583,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 584,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 585,
+      "token": "Polizei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 586,
+      "token": "Yaël",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 587,
+      "token": "Abecassis",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 588,
+      "token": "(",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 589,
+      "token": "*",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 590,
+      "token": "1967",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 591,
+      "token": ")",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 592,
+      "token": ",",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 593,
+      "token": "Schauspielerin",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 594,
+      "token": "Oriana",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 595,
+      "token": "Schrage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 596,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 597,
+      "token": "*",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 598,
+      "token": "1977",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 599,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 600,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 601,
+      "token": "Schauspielerin",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 602,
+      "token": "Lior",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 603,
+      "token": "Shamriz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 604,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 605,
+      "token": "*",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 606,
+      "token": "1978",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 607,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 608,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 609,
+      "token": "Filmregisseur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 610,
+      "token": "Dikla",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 611,
+      "token": "Hadar",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 612,
+      "token": "(",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 613,
+      "token": "*",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 614,
+      "token": "1981",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 615,
+      "token": ")",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 616,
+      "token": ",",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 617,
+      "token": "Schauspielerin",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 618,
+      "token": "und",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 619,
+      "token": "Synchronsprecherin",
+      "author_id": 16,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 620,
+      "token": "Barak",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 621,
+      "token": "Itzhaki",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 622,
+      "token": "(",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 623,
+      "token": "*",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 624,
+      "token": "1984",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 625,
+      "token": ")",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 626,
+      "token": ",",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 627,
+      "token": "Fußballspieler",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 628,
+      "token": "Hadas",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 629,
+      "token": "Ben",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 630,
+      "token": "Aroya",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 631,
+      "token": "(",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 632,
+      "token": "*",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 633,
+      "token": "1988",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 634,
+      "token": ")",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 635,
+      "token": ",",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 636,
+      "token": "Schauspielerin",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 637,
+      "token": ",",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 638,
+      "token": "Drehbuchautorin",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 639,
+      "token": "und",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 640,
+      "token": "Regisseurin",
+      "author_id": 14,
+      "author": "Dostojewskij"
+    },
+    {
+      "position": 641,
+      "token": "Maor",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 642,
+      "token": "Levi",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 643,
+      "token": "(",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 644,
+      "token": "*",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 645,
+      "token": "1988",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 646,
+      "token": ")",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 647,
+      "token": ",",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 648,
+      "token": "Musikproduzent",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 649,
+      "token": "und",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 650,
+      "token": "DJ",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 651,
+      "token": "Michael",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 652,
+      "token": "Ben",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 653,
+      "token": "David",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 654,
+      "token": "(",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 655,
+      "token": "*",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 656,
+      "token": "1996",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 657,
+      "token": ")",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 658,
+      "token": ",",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 659,
+      "token": "Sänger",
+      "author_id": 7,
+      "author": "Frank Lloyd Wright 2"
+    },
+    {
+      "position": 660,
+      "token": "Weiter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 661,
+      "token": "Wissenswert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 662,
+      "token": "mini",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 663,
+      "token": "|",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 664,
+      "token": "Archäologischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 665,
+      "token": "Park",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 666,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 667,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 668,
+      "token": "In",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 669,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 670,
+      "token": "befindet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 671,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 672,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 673,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 674,
+      "token": "Schikma",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 675,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 676,
+      "token": "Gefängnis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 677,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 678,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 679,
+      "token": "früher",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 680,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 681,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 682,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 683,
+      "token": "benannt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 684,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 685,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 686,
+      "token": "amnesty",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 687,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 688,
+      "token": "de",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 689,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 690,
+      "token": "28",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 691,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 692,
+      "token": "März",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 693,
+      "token": "2002",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 694,
+      "token": ";",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 695,
+      "token": "abgerufen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 696,
+      "token": "am",
+      "author_id": 5,
+      "author": "Aka"
+    },
+    {
+      "position": 697,
+      "token": "29",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 698,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 699,
+      "token": "März",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 700,
+      "token": "2011",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 701,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 702,
+      "token": "Weblinks",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 703,
+      "token": "Website",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 704,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 705,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 706,
+      "token": "Aschkelon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 707,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 708,
+      "token": "schwarzen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 709,
+      "token": "Walfisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 710,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 711,
+      "token": "Askalon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 712,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 713,
+      "token": "deutsches",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 714,
+      "token": "Studentenlied",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 715,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 716,
+      "token": "Wikisource",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 717,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 718,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 719,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 720,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 721,
+      "token": "Ort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 722,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 723,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 724,
+      "token": "Bibel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 725,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 726,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 727,
+      "token": "Archäologischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 728,
+      "token": "Fundplatz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 729,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 730,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 731,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 732,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 733,
+      "token": "Antike",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 734,
+      "token": "israelische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 735,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 736,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 737,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 738,
+      "token": "Philister",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 739,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 740,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 741,
+      "token": "Nakba",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 742,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 743,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 744,
+      "token": "Archäologischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 745,
+      "token": "Fundplatz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 746,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 747,
+      "token": "Bibel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 748,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    }
+  ]
+}

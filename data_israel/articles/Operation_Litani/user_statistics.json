@@ -1,0 +1,78 @@
+{
+  "total_contributors": 7,
+  "total_tokens": 1543,
+  "baseline_tokens": 1441,
+  "changed_tokens": 102,
+  "users": [
+    {
+      "username": "Hüttentom",
+      "user_id": 2,
+      "tokens_surviving": 70,
+      "tokens_deleted": 0,
+      "tokens_added_total": 70,
+      "survival_rate": 1.0,
+      "share_of_current": 0.6862745098039216,
+      "deletions_made": 59
+    },
+    {
+      "username": "M Huhn",
+      "user_id": 1,
+      "tokens_surviving": 17,
+      "tokens_deleted": 0,
+      "tokens_added_total": 17,
+      "survival_rate": 1.0,
+      "share_of_current": 0.16666666666666666,
+      "deletions_made": 16
+    },
+    {
+      "username": "Arabsalam",
+      "user_id": 6,
+      "tokens_surviving": 13,
+      "tokens_deleted": 0,
+      "tokens_added_total": 13,
+      "survival_rate": 1.0,
+      "share_of_current": 0.12745098039215685,
+      "deletions_made": 0
+    },
+    {
+      "username": "Altsprachenfreund",
+      "user_id": 5,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.00980392156862745,
+      "deletions_made": 1
+    },
+    {
+      "username": "SchlurcherBot",
+      "user_id": 7,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.00980392156862745,
+      "deletions_made": 1
+    },
+    {
+      "username": "2A01:C22:A49A:6300:3117:3BA7:105E:1949",
+      "user_id": 3,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "WAH",
+      "user_id": 4,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    }
+  ]
+}

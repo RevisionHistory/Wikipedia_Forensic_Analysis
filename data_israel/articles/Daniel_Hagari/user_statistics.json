@@ -1,0 +1,488 @@
+{
+  "total_contributors": 48,
+  "total_tokens": 834,
+  "baseline_tokens": 65,
+  "changed_tokens": 769,
+  "users": [
+    {
+      "username": "LevHalumni",
+      "user_id": 18,
+      "tokens_surviving": 127,
+      "tokens_deleted": 168,
+      "tokens_added_total": 295,
+      "survival_rate": 0.43050847457627117,
+      "share_of_current": 0.16514954486345904,
+      "deletions_made": 50
+    },
+    {
+      "username": "Fiona B.",
+      "user_id": 34,
+      "tokens_surviving": 111,
+      "tokens_deleted": 136,
+      "tokens_added_total": 247,
+      "survival_rate": 0.4493927125506073,
+      "share_of_current": 0.14434330299089726,
+      "deletions_made": 367
+    },
+    {
+      "username": "Anidaat",
+      "user_id": 41,
+      "tokens_surviving": 102,
+      "tokens_deleted": 145,
+      "tokens_added_total": 247,
+      "survival_rate": 0.41295546558704455,
+      "share_of_current": 0.13263979193758127,
+      "deletions_made": 214
+    },
+    {
+      "username": "Nikolai Maria Jakobi",
+      "user_id": 31,
+      "tokens_surviving": 99,
+      "tokens_deleted": 49,
+      "tokens_added_total": 148,
+      "survival_rate": 0.668918918918919,
+      "share_of_current": 0.12873862158647595,
+      "deletions_made": 418
+    },
+    {
+      "username": "Jayen466",
+      "user_id": 42,
+      "tokens_surviving": 80,
+      "tokens_deleted": 2,
+      "tokens_added_total": 82,
+      "survival_rate": 0.975609756097561,
+      "share_of_current": 0.10403120936280884,
+      "deletions_made": 4
+    },
+    {
+      "username": "Eddy 97",
+      "user_id": 38,
+      "tokens_surviving": 59,
+      "tokens_deleted": 132,
+      "tokens_added_total": 191,
+      "survival_rate": 0.3089005235602094,
+      "share_of_current": 0.07672301690507152,
+      "deletions_made": 10
+    },
+    {
+      "username": "Lukati",
+      "user_id": 40,
+      "tokens_surviving": 44,
+      "tokens_deleted": 10,
+      "tokens_added_total": 54,
+      "survival_rate": 0.8148148148148148,
+      "share_of_current": 0.05721716514954486,
+      "deletions_made": 80
+    },
+    {
+      "username": "MBq",
+      "user_id": 47,
+      "tokens_surviving": 38,
+      "tokens_deleted": 1,
+      "tokens_added_total": 39,
+      "survival_rate": 0.9743589743589743,
+      "share_of_current": 0.0494148244473342,
+      "deletions_made": 126
+    },
+    {
+      "username": "178.203.113.60",
+      "user_id": 27,
+      "tokens_surviving": 33,
+      "tokens_deleted": 32,
+      "tokens_added_total": 65,
+      "survival_rate": 0.5076923076923077,
+      "share_of_current": 0.04291287386215865,
+      "deletions_made": 30
+    },
+    {
+      "username": "Habakus",
+      "user_id": 1,
+      "tokens_surviving": 11,
+      "tokens_deleted": 1,
+      "tokens_added_total": 12,
+      "survival_rate": 0.9166666666666666,
+      "share_of_current": 0.014304291287386216,
+      "deletions_made": 24
+    },
+    {
+      "username": "M2k~dewiki",
+      "user_id": 3,
+      "tokens_surviving": 11,
+      "tokens_deleted": 6,
+      "tokens_added_total": 17,
+      "survival_rate": 0.6470588235294118,
+      "share_of_current": 0.014304291287386216,
+      "deletions_made": 0
+    },
+    {
+      "username": "Prüm",
+      "user_id": 26,
+      "tokens_surviving": 11,
+      "tokens_deleted": 0,
+      "tokens_added_total": 11,
+      "survival_rate": 1.0,
+      "share_of_current": 0.014304291287386216,
+      "deletions_made": 0
+    },
+    {
+      "username": "Onkelkoeln",
+      "user_id": 11,
+      "tokens_surviving": 9,
+      "tokens_deleted": 0,
+      "tokens_added_total": 9,
+      "survival_rate": 1.0,
+      "share_of_current": 0.011703511053315995,
+      "deletions_made": 9
+    },
+    {
+      "username": "GT1976",
+      "user_id": 15,
+      "tokens_surviving": 7,
+      "tokens_deleted": 0,
+      "tokens_added_total": 7,
+      "survival_rate": 1.0,
+      "share_of_current": 0.009102730819245773,
+      "deletions_made": 0
+    },
+    {
+      "username": "DerwahreStinkstiefel",
+      "user_id": 9,
+      "tokens_surviving": 5,
+      "tokens_deleted": 9,
+      "tokens_added_total": 14,
+      "survival_rate": 0.35714285714285715,
+      "share_of_current": 0.006501950585175552,
+      "deletions_made": 2
+    },
+    {
+      "username": "Mondra Diamond",
+      "user_id": 19,
+      "tokens_surviving": 3,
+      "tokens_deleted": 4,
+      "tokens_added_total": 7,
+      "survival_rate": 0.42857142857142855,
+      "share_of_current": 0.0039011703511053317,
+      "deletions_made": 47
+    },
+    {
+      "username": "Aka",
+      "user_id": 20,
+      "tokens_surviving": 3,
+      "tokens_deleted": 0,
+      "tokens_added_total": 3,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0039011703511053317,
+      "deletions_made": 1
+    },
+    {
+      "username": "2A03:7845:362:101:4565:BFD:D912:9CB9",
+      "user_id": 23,
+      "tokens_surviving": 3,
+      "tokens_deleted": 0,
+      "tokens_added_total": 3,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0039011703511053317,
+      "deletions_made": 5
+    },
+    {
+      "username": "Pusepimm",
+      "user_id": 39,
+      "tokens_surviving": 3,
+      "tokens_deleted": 2,
+      "tokens_added_total": 5,
+      "survival_rate": 0.6,
+      "share_of_current": 0.0039011703511053317,
+      "deletions_made": 4
+    },
+    {
+      "username": "Haver12",
+      "user_id": 14,
+      "tokens_surviving": 2,
+      "tokens_deleted": 32,
+      "tokens_added_total": 34,
+      "survival_rate": 0.058823529411764705,
+      "share_of_current": 0.002600780234070221,
+      "deletions_made": 6
+    },
+    {
+      "username": "Bahnmoeller",
+      "user_id": 5,
+      "tokens_surviving": 1,
+      "tokens_deleted": 1,
+      "tokens_added_total": 2,
+      "survival_rate": 0.5,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 0
+    },
+    {
+      "username": "Brettchenweber",
+      "user_id": 10,
+      "tokens_surviving": 1,
+      "tokens_deleted": 2,
+      "tokens_added_total": 3,
+      "survival_rate": 0.3333333333333333,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 4
+    },
+    {
+      "username": "2A01:CB11:64E:AA00:14E1:9552:2C3D:CD1E",
+      "user_id": 13,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 1
+    },
+    {
+      "username": "RoBri",
+      "user_id": 17,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 1
+    },
+    {
+      "username": "X-angel",
+      "user_id": 25,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 0
+    },
+    {
+      "username": "At40mha",
+      "user_id": 28,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 14
+    },
+    {
+      "username": "AFBorchert",
+      "user_id": 36,
+      "tokens_surviving": 1,
+      "tokens_deleted": 1,
+      "tokens_added_total": 2,
+      "survival_rate": 0.5,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 0
+    },
+    {
+      "username": "DaWalda",
+      "user_id": 48,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.0013003901170351106,
+      "deletions_made": 3
+    },
+    {
+      "username": "Lutheraner",
+      "user_id": 2,
+      "tokens_surviving": 0,
+      "tokens_deleted": 178,
+      "tokens_added_total": 178,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Doc.Heintz",
+      "user_id": 4,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "APPERbot",
+      "user_id": 6,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Scholless",
+      "user_id": 7,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Thomas Dresler",
+      "user_id": 8,
+      "tokens_surviving": 0,
+      "tokens_deleted": 1,
+      "tokens_added_total": 1,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Squasher",
+      "user_id": 12,
+      "tokens_surviving": 0,
+      "tokens_deleted": 1,
+      "tokens_added_total": 1,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 8
+    },
+    {
+      "username": "2A02:8108:3FBF:FBC8:1009:D03A:1EF8:92FB",
+      "user_id": 16,
+      "tokens_surviving": 0,
+      "tokens_deleted": 1,
+      "tokens_added_total": 1,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 1
+    },
+    {
+      "username": "2001:9E8:F78D:E800:7D5D:967F:5C1A:2D3D",
+      "user_id": 21,
+      "tokens_surviving": 0,
+      "tokens_deleted": 1,
+      "tokens_added_total": 1,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "2003:CE:E745:E501:7583:B38E:96D0:A9F6",
+      "user_id": 22,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Coffins",
+      "user_id": 24,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Babel fish",
+      "user_id": 29,
+      "tokens_surviving": 0,
+      "tokens_deleted": 175,
+      "tokens_added_total": 175,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Chraschi",
+      "user_id": 30,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 175
+    },
+    {
+      "username": "Auf Maloche",
+      "user_id": 32,
+      "tokens_surviving": 0,
+      "tokens_deleted": 175,
+      "tokens_added_total": 175,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Gardini",
+      "user_id": 33,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Achetringele",
+      "user_id": 35,
+      "tokens_surviving": 0,
+      "tokens_deleted": 118,
+      "tokens_added_total": 118,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 13
+    },
+    {
+      "username": "Hans Koberger",
+      "user_id": 37,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "ZingiberIngwer",
+      "user_id": 43,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "~2025-44170-2",
+      "user_id": 44,
+      "tokens_surviving": 0,
+      "tokens_deleted": 183,
+      "tokens_added_total": 183,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "Invisigoth67",
+      "user_id": 45,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    },
+    {
+      "username": "El Cazangero",
+      "user_id": 46,
+      "tokens_surviving": 0,
+      "tokens_deleted": 5,
+      "tokens_added_total": 5,
+      "survival_rate": 0.0,
+      "share_of_current": 0.0,
+      "deletions_made": 45
+    }
+  ]
+}

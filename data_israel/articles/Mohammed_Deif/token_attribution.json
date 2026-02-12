@@ -1,0 +1,5243 @@
+{
+  "total_tokens": 873,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Mohammed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "Deif",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 2,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 3,
+      "token": ";",
+      "author_id": 91,
+      "author": "89.1.215.232"
+    },
+    {
+      "position": 4,
+      "token": "geboren",
+      "author_id": 91,
+      "author": "89.1.215.232"
+    },
+    {
+      "position": 5,
+      "token": "am",
+      "author_id": 91,
+      "author": "89.1.215.232"
+    },
+    {
+      "position": 6,
+      "token": "12",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 7,
+      "token": ".",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 8,
+      "token": "August",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 9,
+      "token": "1965",
+      "author_id": 51,
+      "author": "Eandré"
+    },
+    {
+      "position": 10,
+      "token": "als",
+      "author_id": 51,
+      "author": "Eandré"
+    },
+    {
+      "position": 11,
+      "token": "im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 12,
+      "token": "Chan",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 13,
+      "token": "-",
+      "author_id": 6,
+      "author": "Aka"
+    },
+    {
+      "position": 14,
+      "token": "Yunis",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 15,
+      "token": "-",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 16,
+      "token": "Flüchtlingslager",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 17,
+      "token": ",",
+      "author_id": 73,
+      "author": "2001:4DD7:9A25:0:45A8:A507:81A:224E"
+    },
+    {
+      "position": 18,
+      "token": "Gazastreifen",
+      "author_id": 73,
+      "author": "2001:4DD7:9A25:0:45A8:A507:81A:224E"
+    },
+    {
+      "position": 19,
+      "token": ";",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 20,
+      "token": "getötet",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 21,
+      "token": "am",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 22,
+      "token": "13",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 23,
+      "token": ".",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 24,
+      "token": "Juli",
+      "author_id": 61,
+      "author": "Rita2008"
+    },
+    {
+      "position": 25,
+      "token": "2024",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 26,
+      "token": "in",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 27,
+      "token": "Chan",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 28,
+      "token": "Yunis",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 29,
+      "token": ")",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 30,
+      "token": "war",
+      "author_id": 52,
+      "author": "2003:F2:FF28:6600:40CA:D1D1:A33A:C18"
+    },
+    {
+      "position": 31,
+      "token": "der",
+      "author_id": 51,
+      "author": "Eandré"
+    },
+    {
+      "position": 32,
+      "token": "oberste",
+      "author_id": 56,
+      "author": "JKowar"
+    },
+    {
+      "position": 33,
+      "token": "Befehlshaber",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 34,
+      "token": "der",
+      "author_id": 88,
+      "author": "2001:4DD3:6D2E:0:79FE:F82F:9FC2:F178"
+    },
+    {
+      "position": 35,
+      "token": "Qassam",
+      "author_id": 88,
+      "author": "2001:4DD3:6D2E:0:79FE:F82F:9FC2:F178"
+    },
+    {
+      "position": 36,
+      "token": "-",
+      "author_id": 88,
+      "author": "2001:4DD3:6D2E:0:79FE:F82F:9FC2:F178"
+    },
+    {
+      "position": 37,
+      "token": "Brigaden",
+      "author_id": 88,
+      "author": "2001:4DD3:6D2E:0:79FE:F82F:9FC2:F178"
+    },
+    {
+      "position": 38,
+      "token": ",",
+      "author_id": 88,
+      "author": "2001:4DD3:6D2E:0:79FE:F82F:9FC2:F178"
+    },
+    {
+      "position": 39,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 40,
+      "token": "militärischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 41,
+      "token": "Flügels",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 42,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 43,
+      "token": "palästinensischen",
+      "author_id": 51,
+      "author": "Eandré"
+    },
+    {
+      "position": 44,
+      "token": "Terrororganisation",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 45,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 46,
+      "token": ".",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 47,
+      "token": "Leben",
+      "author_id": 23,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 48,
+      "token": "Mohammad",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "Masri",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 50,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 51,
+      "token": "1965",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 52,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 53,
+      "token": "Flüchtlingslager",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 54,
+      "token": "Chan",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 55,
+      "token": "Yunis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 56,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 57,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 58,
+      "token": "geboren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 59,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 60,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 61,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 62,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 63,
+      "token": "Palästinakrieg",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 64,
+      "token": "errichtet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 65,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 66,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 67,
+      "token": "Nachdem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 68,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 69,
+      "token": "1990",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 70,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 71,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 72,
+      "token": "beigetreten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 73,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 74,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 75,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 76,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 77,
+      "token": "aufgrund",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 78,
+      "token": "seines",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 79,
+      "token": "nomadischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 80,
+      "token": "Lebensstils",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 81,
+      "token": "unter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 82,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 83,
+      "token": "Namen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 84,
+      "token": "Mohammed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 85,
+      "token": "Deif",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 86,
+      "token": "bekannt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 87,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 88,
+      "token": "deif",
+      "author_id": 91,
+      "author": "89.1.215.232"
+    },
+    {
+      "position": 89,
+      "token": "bedeutet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 90,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 91,
+      "token": "Arabisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 92,
+      "token": "„",
+      "author_id": 91,
+      "author": "89.1.215.232"
+    },
+    {
+      "position": 93,
+      "token": "Gast",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 94,
+      "token": "“",
+      "author_id": 91,
+      "author": "89.1.215.232"
+    },
+    {
+      "position": 95,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 96,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 97,
+      "token": "Dieser",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 98,
+      "token": "Kampfname",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 99,
+      "token": "soll",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 100,
+      "token": "sich",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 101,
+      "token": "darauf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 102,
+      "token": "beziehen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 103,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 104,
+      "token": "dass",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 105,
+      "token": "er",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 106,
+      "token": "jede",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 107,
+      "token": "Nacht",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 108,
+      "token": "in",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 109,
+      "token": "einem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 110,
+      "token": "anderen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 111,
+      "token": "Haus",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 112,
+      "token": "übernachtet",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 113,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 114,
+      "token": "um",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 115,
+      "token": "sich",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 116,
+      "token": "vor",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 117,
+      "token": "israelischen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 118,
+      "token": "Angriffen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 119,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 120,
+      "token": "schützen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 121,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 122,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 123,
+      "token": "wurde",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 124,
+      "token": "oberster",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 125,
+      "token": "militärischer",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 126,
+      "token": "Befehlshaber",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 127,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 128,
+      "token": "Kassam",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 129,
+      "token": "-",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 130,
+      "token": "Brigaden",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 131,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 132,
+      "token": "nachdem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 133,
+      "token": "israelische",
+      "author_id": 86,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 134,
+      "token": "Verteidigungsstreitkräfte",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 135,
+      "token": "im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 136,
+      "token": "Juli",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 137,
+      "token": "2002",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 138,
+      "token": "Salah",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 139,
+      "token": "Shehade",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 140,
+      "token": "getötet",
+      "author_id": 15,
+      "author": "Fritzober"
+    },
+    {
+      "position": 141,
+      "token": "hatten",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 142,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 143,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 144,
+      "token": "machte",
+      "author_id": 15,
+      "author": "Fritzober"
+    },
+    {
+      "position": 145,
+      "token": "ihn",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 146,
+      "token": "schon",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 147,
+      "token": "vorher",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 148,
+      "token": "persönlich",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 149,
+      "token": "für",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 150,
+      "token": "den",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 151,
+      "token": "Tod",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 152,
+      "token": "von",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 153,
+      "token": "Dutzenden",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 154,
+      "token": "von",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 155,
+      "token": "Menschen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 156,
+      "token": "bei",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 157,
+      "token": "Selbstmordattentaten",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 158,
+      "token": "seit",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 159,
+      "token": "1996",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 160,
+      "token": "verantwortlich",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 161,
+      "token": ".",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 162,
+      "token": "Israel",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 163,
+      "token": "bezeichnete",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 164,
+      "token": "ihn",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 165,
+      "token": "schon",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 166,
+      "token": "2002",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 167,
+      "token": "als",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 168,
+      "token": "Drahtzieher",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 169,
+      "token": "des",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 170,
+      "token": "Terrors",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 171,
+      "token": ",",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 172,
+      "token": "als",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 173,
+      "token": "den",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 174,
+      "token": "Mann",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 175,
+      "token": ",",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 176,
+      "token": "der",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 177,
+      "token": "entscheidet",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 178,
+      "token": ",",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 179,
+      "token": "wann",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 180,
+      "token": "und",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 181,
+      "token": "wo",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 182,
+      "token": "Selbstmordattentate",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 183,
+      "token": "stattfinden",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 184,
+      "token": ",",
+      "author_id": 86,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 185,
+      "token": "und",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 186,
+      "token": "der",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 187,
+      "token": "die",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 188,
+      "token": "Attentäter",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 189,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 190,
+      "token": "den",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 191,
+      "token": "Weg",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 192,
+      "token": "schickt",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 193,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 194,
+      "token": "Obwohl",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 195,
+      "token": "er",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 196,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 197,
+      "token": "1995",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 198,
+      "token": "von",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 199,
+      "token": "den",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 200,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 201,
+      "token": "Sicherheitskräften",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 202,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 203,
+      "token": "meistgesuchter",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 204,
+      "token": "Mann",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 205,
+      "token": "geführt",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 206,
+      "token": "wird",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 207,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 208,
+      "token": "weil",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 209,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 210,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 211,
+      "token": "Tötung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 212,
+      "token": "israelischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 213,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 214,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 215,
+      "token": "Zivilisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 216,
+      "token": "organisiert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 217,
+      "token": "hat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 218,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": "überlebte",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 220,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 221,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 222,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 223,
+      "token": "letzten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 224,
+      "token": "zwei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 225,
+      "token": "Jahrzehnten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 226,
+      "token": "sieben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "Attentatsversuche",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 228,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 229,
+      "token": "Deifs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 230,
+      "token": "Frau",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 231,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 232,
+      "token": "sein",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 233,
+      "token": "sieben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 234,
+      "token": "Monate",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 235,
+      "token": "alter",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 236,
+      "token": "Sohn",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 237,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 238,
+      "token": "seine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 239,
+      "token": "dreijährige",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 240,
+      "token": "Tochter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 241,
+      "token": "wurden",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 242,
+      "token": "2014",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 243,
+      "token": "bei",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 244,
+      "token": "einem",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 245,
+      "token": "israelischen",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 246,
+      "token": "Luftangriff",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 247,
+      "token": "getötet",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 248,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 249,
+      "token": "Body",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 250,
+      "token": "of",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 251,
+      "token": "Hamas",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 252,
+      "token": "Chief",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 253,
+      "token": "'",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 254,
+      "token": "s",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 255,
+      "token": "Daughter",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 256,
+      "token": ",",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 257,
+      "token": "Three",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 258,
+      "token": ",",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 259,
+      "token": "Pulled",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 260,
+      "token": "From",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 261,
+      "token": "Gaza",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 262,
+      "token": "Rubble",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 263,
+      "token": ":",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 264,
+      "token": "Medic",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 265,
+      "token": "NDTV",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 266,
+      "token": "World",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 267,
+      "token": ",",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 268,
+      "token": "retrieved",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 269,
+      "token": "19",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 270,
+      "token": "October",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 271,
+      "token": "2023",
+      "author_id": 13,
+      "author": "79.116.192.12"
+    },
+    {
+      "position": 272,
+      "token": ".",
+      "author_id": 89,
+      "author": "Phzh"
+    },
+    {
+      "position": 273,
+      "token": "Auch",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 274,
+      "token": "während",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 275,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 276,
+      "token": "Operation",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 277,
+      "token": "Guardian",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 278,
+      "token": "of",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 279,
+      "token": "the",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 280,
+      "token": "Walls",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 281,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 282,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 283,
+      "token": "2021",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 284,
+      "token": "versuchte",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 285,
+      "token": "Israel",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 286,
+      "token": "ihn",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 287,
+      "token": "zu",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 288,
+      "token": "töten",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 289,
+      "token": ".",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 290,
+      "token": "Im",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 291,
+      "token": "Rahmen",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 292,
+      "token": "des",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 293,
+      "token": "Kriegs",
+      "author_id": 29,
+      "author": "Nuuk"
+    },
+    {
+      "position": 294,
+      "token": "in",
+      "author_id": 29,
+      "author": "Nuuk"
+    },
+    {
+      "position": 295,
+      "token": "Israel",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 296,
+      "token": "und",
+      "author_id": 29,
+      "author": "Nuuk"
+    },
+    {
+      "position": 297,
+      "token": "Gaza",
+      "author_id": 29,
+      "author": "Nuuk"
+    },
+    {
+      "position": 298,
+      "token": "2023",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 299,
+      "token": "wurde",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 300,
+      "token": "das",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 301,
+      "token": "Haus",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 302,
+      "token": "der",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 303,
+      "token": "Familie",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 304,
+      "token": "im",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 305,
+      "token": "Gazastreifen",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 306,
+      "token": "bombardiert",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 307,
+      "token": "und",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 308,
+      "token": "Vater",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 309,
+      "token": ",",
+      "author_id": 56,
+      "author": "JKowar"
+    },
+    {
+      "position": 310,
+      "token": "Bruder",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 311,
+      "token": "sowie",
+      "author_id": 40,
+      "author": "AxelHH"
+    },
+    {
+      "position": 312,
+      "token": "weitere",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 313,
+      "token": "Verwandte",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 314,
+      "token": "von",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 315,
+      "token": "Mohammed",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 316,
+      "token": "Deif",
+      "author_id": 14,
+      "author": "Schrauber5"
+    },
+    {
+      "position": 317,
+      "token": "getötet",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 318,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 319,
+      "token": "Mohammed",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 320,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 321,
+      "token": "schrieb",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 322,
+      "token": "2011",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 323,
+      "token": ":",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 324,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 325,
+      "token": "Oktober",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 326,
+      "token": "2023",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 327,
+      "token": "kommandierte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 328,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 329,
+      "token": "den",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 330,
+      "token": "Terrorangriff",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 331,
+      "token": "der",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 332,
+      "token": "Hamas",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 333,
+      "token": "auf",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 334,
+      "token": "Israel",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 335,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 336,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 337,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 338,
+      "token": "palästinensische",
+      "author_id": 5,
+      "author": "Werner Hintze"
+    },
+    {
+      "position": 339,
+      "token": "Terroristen",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 340,
+      "token": "weit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 341,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 342,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 343,
+      "token": "eindrangen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 344,
+      "token": "und",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 345,
+      "token": "etwa",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 346,
+      "token": "1200",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 347,
+      "token": "Menschen",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 348,
+      "token": "ermordeten",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 349,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 350,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 351,
+      "token": "stellte",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 352,
+      "token": "in",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 353,
+      "token": "einer",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 354,
+      "token": "Audiobotschaft",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 355,
+      "token": "den",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 356,
+      "token": "Angriff",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 357,
+      "token": "als",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 358,
+      "token": "Reaktion",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 359,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 360,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 361,
+      "token": "seit",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 362,
+      "token": "16",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 363,
+      "token": "Jahren",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 364,
+      "token": "andauernde",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 365,
+      "token": "Blockade",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 366,
+      "token": "des",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 367,
+      "token": "Gazastreifens",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 368,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 369,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 370,
+      "token": "israelischen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 371,
+      "token": "Razzien",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 372,
+      "token": "in",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 373,
+      "token": "den",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 374,
+      "token": "Städten",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 375,
+      "token": "des",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 376,
+      "token": "Westjordanlands",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 377,
+      "token": "im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 378,
+      "token": "vergangenen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 379,
+      "token": "Jahr",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 380,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 381,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 382,
+      "token": "Al",
+      "author_id": 12,
+      "author": "91.54.28.110"
+    },
+    {
+      "position": 383,
+      "token": "-",
+      "author_id": 12,
+      "author": "91.54.28.110"
+    },
+    {
+      "position": 384,
+      "token": "Aqsa",
+      "author_id": 12,
+      "author": "91.54.28.110"
+    },
+    {
+      "position": 385,
+      "token": "-",
+      "author_id": 12,
+      "author": "91.54.28.110"
+    },
+    {
+      "position": 386,
+      "token": "Konfrontationen",
+      "author_id": 12,
+      "author": "91.54.28.110"
+    },
+    {
+      "position": 387,
+      "token": "2023",
+      "author_id": 12,
+      "author": "91.54.28.110"
+    },
+    {
+      "position": 388,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 389,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 390,
+      "token": "zunehmenden",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 391,
+      "token": "Angriffe",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 392,
+      "token": "von",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 393,
+      "token": "Siedlern",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 394,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 395,
+      "token": "Palästinenser",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 396,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 397,
+      "token": "das",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 398,
+      "token": "Wachstum",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 399,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 400,
+      "token": "Siedlungen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 401,
+      "token": "dar",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 402,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 403,
+      "token": "Er",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 404,
+      "token": "rief",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 405,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 406,
+      "token": "Palästinenser",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 407,
+      "token": "von",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 408,
+      "token": "Ostjerusalem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 409,
+      "token": "bis",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 410,
+      "token": "Nordisrael",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 411,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 412,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 413,
+      "token": "sich",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 414,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 415,
+      "token": "Kampf",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 416,
+      "token": "anzuschließen",
+      "author_id": 24,
+      "author": "Phi"
+    },
+    {
+      "position": 417,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 418,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 419,
+      "token": "13",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 420,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 421,
+      "token": "Juli",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 422,
+      "token": "2024",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 423,
+      "token": "führte",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 424,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 425,
+      "token": "israelische",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 426,
+      "token": "Luftwaffe",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 427,
+      "token": "im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 428,
+      "token": "Flüchtlingslager",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 429,
+      "token": "Al",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 430,
+      "token": "-",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 431,
+      "token": "Mawasi",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 432,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 433,
+      "token": "einem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 434,
+      "token": "als",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 435,
+      "token": "humanitäre",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 436,
+      "token": "Zone",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 437,
+      "token": "ausgewiesenen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 438,
+      "token": "Gebiet",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 439,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 440,
+      "token": "einen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 441,
+      "token": "Luftangriff",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 442,
+      "token": "aus",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 443,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 444,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 445,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 446,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 447,
+      "token": "Rafa",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 448,
+      "token": "Salama",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 449,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 450,
+      "token": "dem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 451,
+      "token": "Kommandeur",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 452,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 453,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 454,
+      "token": "-",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 455,
+      "token": "Brigade",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 456,
+      "token": "in",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 457,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 458,
+      "token": "Stadt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 459,
+      "token": "Chan",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 460,
+      "token": "Yunis",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 461,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 462,
+      "token": "gegolten",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 463,
+      "token": "haben",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 464,
+      "token": "soll",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 465,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 466,
+      "token": "Nach",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 467,
+      "token": "Angaben",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 468,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 469,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 470,
+      "token": "wurden",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 471,
+      "token": "beim",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 472,
+      "token": "Luftangriff",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 473,
+      "token": "90",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 474,
+      "token": "Menschen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 475,
+      "token": "getötet",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 476,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 477,
+      "token": "etwa",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 478,
+      "token": "300",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 479,
+      "token": "Menschen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 480,
+      "token": "verletzt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 481,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 482,
+      "token": "Rafa",
+      "author_id": 46,
+      "author": "81.223.91.242"
+    },
+    {
+      "position": 483,
+      "token": "Salama",
+      "author_id": 46,
+      "author": "81.223.91.242"
+    },
+    {
+      "position": 484,
+      "token": "wurde",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 485,
+      "token": "bei",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 486,
+      "token": "dem",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 487,
+      "token": "Angriff",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 488,
+      "token": "getötet",
+      "author_id": 46,
+      "author": "81.223.91.242"
+    },
+    {
+      "position": 489,
+      "token": ".",
+      "author_id": 46,
+      "author": "81.223.91.242"
+    },
+    {
+      "position": 490,
+      "token": "Ob",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 491,
+      "token": "Deif",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 492,
+      "token": "getroffen",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 493,
+      "token": "wurde",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 494,
+      "token": ",",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 495,
+      "token": "war",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 496,
+      "token": "zunächst",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 497,
+      "token": "unklar",
+      "author_id": 19,
+      "author": "Tohma"
+    },
+    {
+      "position": 498,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 499,
+      "token": "Die",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 500,
+      "token": "Hamas",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 501,
+      "token": "behauptete",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 502,
+      "token": "spätestens",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 503,
+      "token": "einen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 504,
+      "token": "Tag",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 505,
+      "token": "nach",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 506,
+      "token": "dem",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 507,
+      "token": "Angriff",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 508,
+      "token": ",",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 509,
+      "token": "Deif",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 510,
+      "token": "sei",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 511,
+      "token": "unversehrt",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 512,
+      "token": ".",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 513,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 514,
+      "token": "1",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 515,
+      "token": ".",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 516,
+      "token": "August",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 517,
+      "token": "2024",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 518,
+      "token": "ließ",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 519,
+      "token": "das",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 520,
+      "token": "israelische",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 521,
+      "token": "Militär",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 522,
+      "token": "verlauten",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 523,
+      "token": ",",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 524,
+      "token": "dass",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 525,
+      "token": "Deif",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 526,
+      "token": "durch",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 527,
+      "token": "den",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 528,
+      "token": "Luftangriff",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 529,
+      "token": "getötet",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 530,
+      "token": "wurde",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 531,
+      "token": ".",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 532,
+      "token": "IDF",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 533,
+      "token": "confirms",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 534,
+      "token": "Muhammad",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 535,
+      "token": "Deif",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 536,
+      "token": ",",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 537,
+      "token": "commander",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 538,
+      "token": "of",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 539,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 540,
+      "token": "’",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 541,
+      "token": "s",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 542,
+      "token": "military",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 543,
+      "token": "wing",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 544,
+      "token": ",",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 545,
+      "token": "was",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 546,
+      "token": "killed",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 547,
+      "token": "in",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 548,
+      "token": "Gaza",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 549,
+      "token": "strike",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 550,
+      "token": "last",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 551,
+      "token": "month",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 552,
+      "token": ",",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 553,
+      "token": "The",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 554,
+      "token": "Times",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 555,
+      "token": "of",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 556,
+      "token": "Israel",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 557,
+      "token": "Am",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 558,
+      "token": "2",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 559,
+      "token": ".",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 560,
+      "token": "November",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 561,
+      "token": "2024",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 562,
+      "token": "bestätigten",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 563,
+      "token": "laut",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 564,
+      "token": "einer",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 565,
+      "token": "Meldung",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 566,
+      "token": "der",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 567,
+      "token": "Zeitung",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 568,
+      "token": "Asharq",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 569,
+      "token": "al",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 570,
+      "token": "-",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 571,
+      "token": "Awsat",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 572,
+      "token": "Hamas",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 573,
+      "token": "-",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 574,
+      "token": "Kreise",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 575,
+      "token": "den",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 576,
+      "token": "Tod",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 577,
+      "token": "Deifs",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 578,
+      "token": ".",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 579,
+      "token": "Die",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 580,
+      "token": "Hamas",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 581,
+      "token": "bestätigte",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 582,
+      "token": "durch",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 583,
+      "token": "ihren",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 584,
+      "token": "Sprecher",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 585,
+      "token": "Abu",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 586,
+      "token": "Obaida",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 587,
+      "token": "erst",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 588,
+      "token": "am",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 589,
+      "token": "30",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 590,
+      "token": ".",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 591,
+      "token": "Januar",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 592,
+      "token": "2025",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 593,
+      "token": "den",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 594,
+      "token": "Tod",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 595,
+      "token": "von",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 596,
+      "token": "Deif",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 597,
+      "token": ".",
+      "author_id": 53,
+      "author": "MoserB"
+    },
+    {
+      "position": 598,
+      "token": "Sonstiges",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 599,
+      "token": "Das",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 600,
+      "token": "Außenministerium",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 601,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 602,
+      "token": "Vereinigten",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 603,
+      "token": "Staaten",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 604,
+      "token": "nahm",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 605,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 606,
+      "token": "am",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 607,
+      "token": "8",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 608,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 609,
+      "token": "September",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 610,
+      "token": "2015",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 611,
+      "token": "in",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 612,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 613,
+      "token": "Liste",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 614,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 615,
+      "token": "Specially",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 616,
+      "token": "Designated",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 617,
+      "token": "Global",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 618,
+      "token": "Terrorists",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 619,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 620,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 621,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 622,
+      "token": "trat",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 623,
+      "token": "nie",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 624,
+      "token": "in",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 625,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 626,
+      "token": "Öffentlichkeit",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 627,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 628,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 629,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 630,
+      "token": "das",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 631,
+      "token": "einzige",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 632,
+      "token": "bekannte",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 633,
+      "token": "Foto",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 634,
+      "token": "von",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 635,
+      "token": "ihm",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 636,
+      "token": "stammte",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 637,
+      "token": "aus",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 638,
+      "token": "dem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 639,
+      "token": "Jahr",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 640,
+      "token": "2000",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 641,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 642,
+      "token": "Trotzdem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 643,
+      "token": "ist",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 644,
+      "token": "er",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 645,
+      "token": "unter",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 646,
+      "token": "den",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 647,
+      "token": "Palästinensern",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 648,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 649,
+      "token": "einem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 650,
+      "token": "„",
+      "author_id": 27,
+      "author": "Paintdog"
+    },
+    {
+      "position": 651,
+      "token": "Volkshelden",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 652,
+      "token": "“",
+      "author_id": 27,
+      "author": "Paintdog"
+    },
+    {
+      "position": 653,
+      "token": "geworden",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 654,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 655,
+      "token": "weil",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 656,
+      "token": "er",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 657,
+      "token": "zahlreiche",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 658,
+      "token": "Attentatsversuche",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 659,
+      "token": "überlebt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 660,
+      "token": "hatte",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 661,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 662,
+      "token": "Seine",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 663,
+      "token": "Position",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 664,
+      "token": "als",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 665,
+      "token": "militärischer",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 666,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 667,
+      "token": "nicht",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 668,
+      "token": "als",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 669,
+      "token": "politischer",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 670,
+      "token": "Führer",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 671,
+      "token": "hatte",
+      "author_id": 38,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 672,
+      "token": "ihn",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 673,
+      "token": "vor",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 674,
+      "token": "Kritik",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 675,
+      "token": "an",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 676,
+      "token": "der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 677,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 678,
+      "token": "-",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 679,
+      "token": "Verwaltung",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 680,
+      "token": "des",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 681,
+      "token": "Gazastreifens",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 682,
+      "token": "geschützt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 683,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 684,
+      "token": "Im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 685,
+      "token": "Dezember",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 686,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 687,
+      "token": "setzte",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 688,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 689,
+      "token": "EU",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 690,
+      "token": "ihn",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 691,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 692,
+      "token": "Marwan",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 693,
+      "token": "Issa",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 694,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 695,
+      "token": "ihre",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 696,
+      "token": "Terrorliste",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 697,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 698,
+      "token": "Man",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 699,
+      "token": "ging",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 700,
+      "token": "davon",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 701,
+      "token": "aus",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 702,
+      "token": ",",
+      "author_id": 31,
+      "author": "Neurophon"
+    },
+    {
+      "position": 703,
+      "token": "dass",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 704,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 705,
+      "token": "bei",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 706,
+      "token": "israelischen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 707,
+      "token": "Angriffen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 708,
+      "token": "beide",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 709,
+      "token": "Beine",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 710,
+      "token": "sowie",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 711,
+      "token": "einen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 712,
+      "token": "Arm",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 713,
+      "token": "verlor",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 714,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 715,
+      "token": "teilweise",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 716,
+      "token": "gelähmt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 717,
+      "token": "im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 718,
+      "token": "Rollstuhl",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 719,
+      "token": "saß",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 720,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 721,
+      "token": "Nach",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 722,
+      "token": "israelischen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 723,
+      "token": "Medienberichten",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 724,
+      "token": "im",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 725,
+      "token": "Dezember",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 726,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 727,
+      "token": "soll",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 728,
+      "token": "es",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 729,
+      "token": "ein",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 730,
+      "token": "Video",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 731,
+      "token": "geben",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 732,
+      "token": ",",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 733,
+      "token": "das",
+      "author_id": 31,
+      "author": "Neurophon"
+    },
+    {
+      "position": 734,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 735,
+      "token": "humpelnd",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 736,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 737,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 738,
+      "token": "allen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 739,
+      "token": "Beinen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 740,
+      "token": "und",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 741,
+      "token": "Armen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 742,
+      "token": "zeigt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 743,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 744,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 745,
+      "token": "setzte",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 746,
+      "token": "100",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 747,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 748,
+      "token": "000",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 749,
+      "token": "US",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 750,
+      "token": "-",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 751,
+      "token": "Dollar",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 752,
+      "token": "für",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 753,
+      "token": "Informationen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 754,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 755,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 756,
+      "token": "aus",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 757,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 758,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 759,
+      "token": "6",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 760,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 761,
+      "token": "Januar",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 762,
+      "token": "2024",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 763,
+      "token": "veröffentlichte",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 764,
+      "token": "die",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 765,
+      "token": "israelische",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 766,
+      "token": "Armee",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 767,
+      "token": "ein",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 768,
+      "token": "Foto",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 769,
+      "token": "von",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 770,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 771,
+      "token": ",",
+      "author_id": 31,
+      "author": "Neurophon"
+    },
+    {
+      "position": 772,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 773,
+      "token": "dem",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 774,
+      "token": "beide",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 775,
+      "token": "Hände",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 776,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 777,
+      "token": "sehen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 778,
+      "token": "sind",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 779,
+      "token": ".",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 780,
+      "token": "Im",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 781,
+      "token": "Mai",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 782,
+      "token": "2024",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 783,
+      "token": "beantragte",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 784,
+      "token": "der",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 785,
+      "token": "Chefankläger",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 786,
+      "token": "des",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 787,
+      "token": "Internationalen",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 788,
+      "token": "Strafgerichtshofs",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 789,
+      "token": "(",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 790,
+      "token": "IStGH",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 791,
+      "token": ")",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 792,
+      "token": ",",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 793,
+      "token": "Karim",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 794,
+      "token": "Khan",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 795,
+      "token": ",",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 796,
+      "token": "einen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 797,
+      "token": "Haftbefehl",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 798,
+      "token": "gegen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 799,
+      "token": "Deif",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 800,
+      "token": "wegen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 801,
+      "token": "Kriegsverbrechen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 802,
+      "token": "und",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 803,
+      "token": "Verbrechen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 804,
+      "token": "gegen",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 805,
+      "token": "die",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 806,
+      "token": "Menschlichkeit",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 807,
+      "token": ".",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 808,
+      "token": "Der",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 809,
+      "token": "IStGH",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 810,
+      "token": "erließ",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 811,
+      "token": "am",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 812,
+      "token": "21",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 813,
+      "token": ".",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 814,
+      "token": "November",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 815,
+      "token": "2024",
+      "author_id": 57,
+      "author": "LennBr"
+    },
+    {
+      "position": 816,
+      "token": "einen",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 817,
+      "token": "Haftbefehl",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 818,
+      "token": "gegen",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 819,
+      "token": "Deif",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 820,
+      "token": ".",
+      "author_id": 33,
+      "author": "Jayen466"
+    },
+    {
+      "position": 821,
+      "token": "Er",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 822,
+      "token": "gab",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 823,
+      "token": "an",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 824,
+      "token": ",",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 825,
+      "token": "weiterhin",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 826,
+      "token": "Informationen",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 827,
+      "token": "über",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 828,
+      "token": "den",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 829,
+      "token": "gemeldeten",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 830,
+      "token": "Tod",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 831,
+      "token": "zu",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 832,
+      "token": "sammeln",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 833,
+      "token": ".",
+      "author_id": 81,
+      "author": "109.43.179.46"
+    },
+    {
+      "position": 834,
+      "token": "Weblinks",
+      "author_id": 66,
+      "author": "Thomas Dresler"
+    },
+    {
+      "position": 835,
+      "token": "Einzelnachweise",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 836,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 837,
+      "token": ":",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 838,
+      "token": "Hamas",
+      "author_id": 23,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 839,
+      "token": "-",
+      "author_id": 25,
+      "author": "TaxonKatBot"
+    },
+    {
+      "position": 840,
+      "token": "Mitglied",
+      "author_id": 25,
+      "author": "TaxonKatBot"
+    },
+    {
+      "position": 841,
+      "token": "Kategorie",
+      "author_id": 23,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 842,
+      "token": ":",
+      "author_id": 23,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 843,
+      "token": "Konflikt",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 844,
+      "token": "um",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 845,
+      "token": "den",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 846,
+      "token": "Gazastreifen",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 847,
+      "token": "Kategorie",
+      "author_id": 68,
+      "author": "Coffins"
+    },
+    {
+      "position": 848,
+      "token": ":",
+      "author_id": 68,
+      "author": "Coffins"
+    },
+    {
+      "position": 849,
+      "token": "Gesuchter",
+      "author_id": 59,
+      "author": "Willicher"
+    },
+    {
+      "position": 850,
+      "token": "des",
+      "author_id": 59,
+      "author": "Willicher"
+    },
+    {
+      "position": 851,
+      "token": "Internationalen",
+      "author_id": 59,
+      "author": "Willicher"
+    },
+    {
+      "position": 852,
+      "token": "Strafgerichtshofs",
+      "author_id": 59,
+      "author": "Willicher"
+    },
+    {
+      "position": 853,
+      "token": "Kategorie",
+      "author_id": 59,
+      "author": "Willicher"
+    },
+    {
+      "position": 854,
+      "token": ":",
+      "author_id": 59,
+      "author": "Willicher"
+    },
+    {
+      "position": 855,
+      "token": "Palästinenser",
+      "author_id": 68,
+      "author": "Coffins"
+    },
+    {
+      "position": 856,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 857,
+      "token": ":",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 858,
+      "token": "Person",
+      "author_id": 96,
+      "author": "Warburg1866"
+    },
+    {
+      "position": 859,
+      "token": "(",
+      "author_id": 96,
+      "author": "Warburg1866"
+    },
+    {
+      "position": 860,
+      "token": "Gazastreifen",
+      "author_id": 96,
+      "author": "Warburg1866"
+    },
+    {
+      "position": 861,
+      "token": ")",
+      "author_id": 96,
+      "author": "Warburg1866"
+    },
+    {
+      "position": 862,
+      "token": "Kategorie",
+      "author_id": 96,
+      "author": "Warburg1866"
+    },
+    {
+      "position": 863,
+      "token": ":",
+      "author_id": 96,
+      "author": "Warburg1866"
+    },
+    {
+      "position": 864,
+      "token": "Geboren",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 865,
+      "token": "1965",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 866,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 867,
+      "token": ":",
+      "author_id": 1,
+      "author": "Falkmart"
+    },
+    {
+      "position": 868,
+      "token": "Gestorben",
+      "author_id": 60,
+      "author": "Jamiri"
+    },
+    {
+      "position": 869,
+      "token": "2024",
+      "author_id": 60,
+      "author": "Jamiri"
+    },
+    {
+      "position": 870,
+      "token": "Kategorie",
+      "author_id": 60,
+      "author": "Jamiri"
+    },
+    {
+      "position": 871,
+      "token": ":",
+      "author_id": 60,
+      "author": "Jamiri"
+    },
+    {
+      "position": 872,
+      "token": "Mann",
+      "author_id": 1,
+      "author": "Falkmart"
+    }
+  ]
+}

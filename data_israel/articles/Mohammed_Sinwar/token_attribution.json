@@ -1,0 +1,2537 @@
+{
+  "total_tokens": 422,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Mohammed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "Ibrahim",
+      "author_id": 46,
+      "author": "Phoen.un"
+    },
+    {
+      "position": 2,
+      "token": "Hassan",
+      "author_id": 46,
+      "author": "Phoen.un"
+    },
+    {
+      "position": 3,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 4,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 5,
+      "token": ",",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 6,
+      "token": "geboren",
+      "author_id": 61,
+      "author": "80.147.47.180"
+    },
+    {
+      "position": 7,
+      "token": "16",
+      "author_id": 29,
+      "author": "en>EpicAdventurer"
+    },
+    {
+      "position": 8,
+      "token": ".",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 9,
+      "token": "September",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 10,
+      "token": "1975",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 11,
+      "token": "in",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 12,
+      "token": "Chan",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 13,
+      "token": "Yunis",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 14,
+      "token": ",",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 15,
+      "token": "Gaza",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 16,
+      "token": ";",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 17,
+      "token": "gestorben",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 18,
+      "token": "13",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 19,
+      "token": ".",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 20,
+      "token": "Mai",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 21,
+      "token": "2025",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 22,
+      "token": "ebenda",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 23,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 24,
+      "token": "war",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 25,
+      "token": "Mitglied",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 26,
+      "token": "der",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 27,
+      "token": "islamistischen",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 28,
+      "token": "Terrororganisation",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 29,
+      "token": "Hamas",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 30,
+      "token": "und",
+      "author_id": 50,
+      "author": "2001:4DD3:BFFC:0:98AD:55C6:8042:A89C"
+    },
+    {
+      "position": 31,
+      "token": "Anführer",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 32,
+      "token": "ihrer",
+      "author_id": 60,
+      "author": "Tohma"
+    },
+    {
+      "position": 33,
+      "token": "Qassam",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 34,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 35,
+      "token": "Brigaden",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 36,
+      "token": ".",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 37,
+      "token": "Nach",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 38,
+      "token": "Erkenntnissen",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 39,
+      "token": "israelischer",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 40,
+      "token": "Behörden",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 41,
+      "token": "war",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 42,
+      "token": "er",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 43,
+      "token": "ein",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 44,
+      "token": "Hauptplaner",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 45,
+      "token": "des",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 46,
+      "token": "Terrorangriffs",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 47,
+      "token": "der",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 48,
+      "token": "Hamas",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 49,
+      "token": "auf",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 50,
+      "token": "Israel",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 51,
+      "token": "am",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 52,
+      "token": "7",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 53,
+      "token": ".",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 54,
+      "token": "Oktober",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 55,
+      "token": "2023",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 56,
+      "token": ".",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 57,
+      "token": "Sinwar",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 58,
+      "token": "wurde",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 59,
+      "token": "am",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 60,
+      "token": "13",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 61,
+      "token": ".",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 62,
+      "token": "Mai",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 63,
+      "token": "2025",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 64,
+      "token": "bei",
+      "author_id": 65,
+      "author": "Ot"
+    },
+    {
+      "position": 65,
+      "token": "einem",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 66,
+      "token": "israelischen",
+      "author_id": 59,
+      "author": "Bernhard Diener"
+    },
+    {
+      "position": 67,
+      "token": "Luftangriff",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 68,
+      "token": "getötet",
+      "author_id": 57,
+      "author": "Samispandau"
+    },
+    {
+      "position": 69,
+      "token": ".",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 70,
+      "token": "Sein",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 71,
+      "token": "Nachfolger",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 72,
+      "token": "im",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 73,
+      "token": "Gazastreifen",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 74,
+      "token": "für",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 75,
+      "token": "die",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 76,
+      "token": "Hamas",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 77,
+      "token": "wurde",
+      "author_id": 63,
+      "author": "Manu.Shareghi"
+    },
+    {
+      "position": 78,
+      "token": "Izz",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 79,
+      "token": "al",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 80,
+      "token": "-",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 81,
+      "token": "Din",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 82,
+      "token": "al",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 83,
+      "token": "-",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 84,
+      "token": "Haddad",
+      "author_id": 62,
+      "author": "~2025-27629-8"
+    },
+    {
+      "position": 85,
+      "token": ".",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 86,
+      "token": "Herkunft",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 87,
+      "token": "Mohammed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 88,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 89,
+      "token": "wurde",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 90,
+      "token": "1975",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 91,
+      "token": "im",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 92,
+      "token": "Flüchtlingslager",
+      "author_id": 49,
+      "author": "Graph Pixel"
+    },
+    {
+      "position": 93,
+      "token": "von",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 94,
+      "token": "Chan",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 95,
+      "token": "Yunis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 96,
+      "token": "geboren",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 97,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 98,
+      "token": "Sinwars",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 99,
+      "token": "Großeltern",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 100,
+      "token": "sind",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 101,
+      "token": "im",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 102,
+      "token": "Arabisch",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 103,
+      "token": "-",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 104,
+      "token": "Israelischen",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 105,
+      "token": "Krieg",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 106,
+      "token": "1948",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 107,
+      "token": "nach",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 108,
+      "token": "Aschkelon",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 109,
+      "token": "geflohen",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 110,
+      "token": ".",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 111,
+      "token": "1991",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 112,
+      "token": "trat",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 113,
+      "token": "er",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 114,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 115,
+      "token": "Hamas",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 116,
+      "token": "bei",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 117,
+      "token": ".",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 118,
+      "token": "Militärische",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 119,
+      "token": "Karriere",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 120,
+      "token": "2005",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 121,
+      "token": "wurde",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 122,
+      "token": "Mohammed",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 123,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 124,
+      "token": "Hamas",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 125,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 126,
+      "token": "Kommandeur",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 127,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 128,
+      "token": "Chan",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 129,
+      "token": "-",
+      "author_id": 54,
+      "author": "2A02:8071:71C0:A980:7070:81A7:CF55:B2ED"
+    },
+    {
+      "position": 130,
+      "token": "Yunis",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 131,
+      "token": "-",
+      "author_id": 54,
+      "author": "2A02:8071:71C0:A980:7070:81A7:CF55:B2ED"
+    },
+    {
+      "position": 132,
+      "token": "Brigade",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 133,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 134,
+      "token": "2006",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 135,
+      "token": "war",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 136,
+      "token": "er",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 137,
+      "token": "an",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 138,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 139,
+      "token": "Entführung",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 140,
+      "token": "des",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 141,
+      "token": "israelischen",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 142,
+      "token": "Soldaten",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 143,
+      "token": "Gilad",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 144,
+      "token": "Schalit",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 145,
+      "token": "beteiligt",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 146,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 147,
+      "token": "Schalit",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 148,
+      "token": "wurde",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 149,
+      "token": "2011",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 150,
+      "token": "freigelassen",
+      "author_id": 54,
+      "author": "2A02:8071:71C0:A980:7070:81A7:CF55:B2ED"
+    },
+    {
+      "position": 151,
+      "token": ";",
+      "author_id": 50,
+      "author": "2001:4DD3:BFFC:0:98AD:55C6:8042:A89C"
+    },
+    {
+      "position": 152,
+      "token": "im",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 153,
+      "token": "Gegenzug",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 154,
+      "token": "musste",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 155,
+      "token": "Israel",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 156,
+      "token": "1027",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 157,
+      "token": "palästinensische",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 158,
+      "token": "Häftlinge",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 159,
+      "token": "entlassen",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 160,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 161,
+      "token": "Einer",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 162,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 163,
+      "token": "Häftlinge",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 164,
+      "token": "war",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 165,
+      "token": "sein",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 166,
+      "token": "Bruder",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 167,
+      "token": "Yahya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 168,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 169,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 170,
+      "token": "Mohammed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 171,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 172,
+      "token": "war",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 173,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 174,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 175,
+      "token": "Vergangenheit",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 176,
+      "token": "angeblich",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 177,
+      "token": "sechs",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 178,
+      "token": "israelischen",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 179,
+      "token": "Anschlägen",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 180,
+      "token": "ausgesetzt",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 181,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 182,
+      "token": "die",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 183,
+      "token": "meisten",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 184,
+      "token": "davon",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 185,
+      "token": "im",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 186,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 187,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 188,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 189,
+      "token": "-",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 190,
+      "token": "Konflikt",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 191,
+      "token": "2021",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 192,
+      "token": ".",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 193,
+      "token": "Die",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 194,
+      "token": "Hamas",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 195,
+      "token": "gab",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 196,
+      "token": "2014",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 197,
+      "token": "bekannt",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 198,
+      "token": ",",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 199,
+      "token": "dass",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 200,
+      "token": "er",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 201,
+      "token": "im",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 202,
+      "token": "Israel",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 203,
+      "token": "-",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 204,
+      "token": "Gaza",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 205,
+      "token": "-",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 206,
+      "token": "Konflikt",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 207,
+      "token": "von",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 208,
+      "token": "2014",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 209,
+      "token": "gestorben",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 210,
+      "token": "sei",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 211,
+      "token": ",",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 212,
+      "token": "was",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 213,
+      "token": "sich",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 214,
+      "token": "später",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 215,
+      "token": "als",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 216,
+      "token": "falsch",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 217,
+      "token": "herausstellte",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 218,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 220,
+      "token": "versteckte",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 221,
+      "token": "sich",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 222,
+      "token": "die",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 223,
+      "token": "ganze",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 224,
+      "token": "Zeit",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 225,
+      "token": "über",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 226,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "den",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 228,
+      "token": "Tunneln",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 229,
+      "token": "des",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 230,
+      "token": "Gazastreifens",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 231,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 232,
+      "token": "Terrorangriff",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 233,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 234,
+      "token": "Hamas",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 235,
+      "token": "auf",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 236,
+      "token": "Israel",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 237,
+      "token": "2023",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 238,
+      "token": "Laut",
+      "author_id": 52,
+      "author": "Aalesser"
+    },
+    {
+      "position": 239,
+      "token": "den",
+      "author_id": 52,
+      "author": "Aalesser"
+    },
+    {
+      "position": 240,
+      "token": "israelischen",
+      "author_id": 52,
+      "author": "Aalesser"
+    },
+    {
+      "position": 241,
+      "token": "Geheimdiensten",
+      "author_id": 52,
+      "author": "Aalesser"
+    },
+    {
+      "position": 242,
+      "token": "war",
+      "author_id": 52,
+      "author": "Aalesser"
+    },
+    {
+      "position": 243,
+      "token": "Mohammed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 244,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 245,
+      "token": "einer",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 246,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 247,
+      "token": "Drahtzieher",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 248,
+      "token": "des",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 249,
+      "token": "Überfalls",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 250,
+      "token": "auf",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 251,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 252,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 253,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 254,
+      "token": "erklärte",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 255,
+      "token": "ihn",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 256,
+      "token": "zu",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 257,
+      "token": "einem",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 258,
+      "token": "der",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 259,
+      "token": "am",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 260,
+      "token": "meisten",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 261,
+      "token": "gesuchten",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 262,
+      "token": "Männer",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 263,
+      "token": "im",
+      "author_id": 52,
+      "author": "Aalesser"
+    },
+    {
+      "position": 264,
+      "token": "Krieg",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 265,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 266,
+      "token": "Israel",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 267,
+      "token": "und",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 268,
+      "token": "Gaza",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 269,
+      "token": "von",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 270,
+      "token": "2023",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 271,
+      "token": "und",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 272,
+      "token": "setzte",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 273,
+      "token": "ein",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 274,
+      "token": "Kopfgeld",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 275,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 276,
+      "token": "Höhe",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 277,
+      "token": "von",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 278,
+      "token": "300",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 279,
+      "token": ".",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 280,
+      "token": "000",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 281,
+      "token": "$",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 282,
+      "token": "aus",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 283,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 284,
+      "token": "um",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 285,
+      "token": "seinen",
+      "author_id": 47,
+      "author": "Siesta"
+    },
+    {
+      "position": 286,
+      "token": "Aufenthaltsort",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 287,
+      "token": "herauszufinden",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 288,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 289,
+      "token": "Er",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 290,
+      "token": "war",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 291,
+      "token": "Berichten",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 292,
+      "token": "zufolge",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 293,
+      "token": "ein",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 294,
+      "token": "enger",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 295,
+      "token": "Vertrauter",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 296,
+      "token": "seines",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 297,
+      "token": "Bruders",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 298,
+      "token": "Yahya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 299,
+      "token": "Sinwar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 300,
+      "token": "während",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 301,
+      "token": "des",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 302,
+      "token": "Krieges",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 303,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 304,
+      "token": "Nach",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 305,
+      "token": "Berichten",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 306,
+      "token": "des",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 307,
+      "token": "Wall",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 308,
+      "token": "Street",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 309,
+      "token": "Journal",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 310,
+      "token": "vom",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 311,
+      "token": "22",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 312,
+      "token": ".",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 313,
+      "token": "Mai",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 314,
+      "token": "2025",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 315,
+      "token": "wurde",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 316,
+      "token": "Sinwar",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 317,
+      "token": "am",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 318,
+      "token": "13",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 319,
+      "token": ".",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 320,
+      "token": "Mai",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 321,
+      "token": "2025",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 322,
+      "token": "bei",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 323,
+      "token": "einem",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 324,
+      "token": "Treffen",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 325,
+      "token": "von",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 326,
+      "token": "Hamas",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 327,
+      "token": "-",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 328,
+      "token": "Kommandeuren",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 329,
+      "token": "durch",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 330,
+      "token": "einen",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 331,
+      "token": "Luftschlag",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 332,
+      "token": "der",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 333,
+      "token": "israelischen",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 334,
+      "token": "Streitkräfte",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 335,
+      "token": "getötet",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 336,
+      "token": ".",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 337,
+      "token": "Sinwar",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 338,
+      "token": "hatte",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 339,
+      "token": "sich",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 340,
+      "token": "in",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 341,
+      "token": "einem",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 342,
+      "token": "Tunnel",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 343,
+      "token": "in",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 344,
+      "token": "der",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 345,
+      "token": "Nähe",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 346,
+      "token": "des",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 347,
+      "token": "Europäischen",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 348,
+      "token": "Krankenhauses",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 349,
+      "token": "in",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 350,
+      "token": "Chan",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 351,
+      "token": "Yunis",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 352,
+      "token": "verschanzt",
+      "author_id": 58,
+      "author": "VivVerceau"
+    },
+    {
+      "position": 353,
+      "token": ".",
+      "author_id": 58,
+      "author": "VivVerceau"
+    },
+    {
+      "position": 354,
+      "token": "WSJ",
+      "author_id": 58,
+      "author": "VivVerceau"
+    },
+    {
+      "position": 355,
+      "token": ":",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 356,
+      "token": "IDF",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 357,
+      "token": "targeted",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 358,
+      "token": "meeting",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 359,
+      "token": "of",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 360,
+      "token": "Hamas",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 361,
+      "token": "´",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 362,
+      "token": "s",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 363,
+      "token": "highest",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 364,
+      "token": "ranking",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 365,
+      "token": "operatives",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 366,
+      "token": "in",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 367,
+      "token": "strike",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 368,
+      "token": "that",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 369,
+      "token": "killed",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 370,
+      "token": "Muhammad",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 371,
+      "token": "Sinwar",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 372,
+      "token": "www",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 373,
+      "token": ".",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 374,
+      "token": "timesofisrael",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 375,
+      "token": ".",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 376,
+      "token": "com",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 377,
+      "token": ",",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 378,
+      "token": "22",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 379,
+      "token": ".",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 380,
+      "token": "Mai",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 381,
+      "token": "2025",
+      "author_id": 56,
+      "author": "Schilderwaldmeister"
+    },
+    {
+      "position": 382,
+      "token": "Einzelnachweise",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 383,
+      "token": "Kategorie",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 384,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 385,
+      "token": "Hamas",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 386,
+      "token": "-",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 387,
+      "token": "Mitglied",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 388,
+      "token": "Kategorie",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 389,
+      "token": ":",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 390,
+      "token": "Person",
+      "author_id": 43,
+      "author": "Prüm"
+    },
+    {
+      "position": 391,
+      "token": "im",
+      "author_id": 43,
+      "author": "Prüm"
+    },
+    {
+      "position": 392,
+      "token": "Krieg",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 393,
+      "token": "in",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 394,
+      "token": "Israel",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 395,
+      "token": "und",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 396,
+      "token": "Gaza",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 397,
+      "token": "seit",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 398,
+      "token": "2023",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 399,
+      "token": "Kategorie",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 400,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 401,
+      "token": "Person",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 402,
+      "token": "(",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 403,
+      "token": "Gazastreifen",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 404,
+      "token": ")",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 405,
+      "token": "Kategorie",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 406,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 407,
+      "token": "Palästinenser",
+      "author_id": 66,
+      "author": "Goesseln"
+    },
+    {
+      "position": 408,
+      "token": "Kategorie",
+      "author_id": 60,
+      "author": "Tohma"
+    },
+    {
+      "position": 409,
+      "token": ":",
+      "author_id": 60,
+      "author": "Tohma"
+    },
+    {
+      "position": 410,
+      "token": "Entführer",
+      "author_id": 60,
+      "author": "Tohma"
+    },
+    {
+      "position": 411,
+      "token": "Kategorie",
+      "author_id": 60,
+      "author": "Tohma"
+    },
+    {
+      "position": 412,
+      "token": ":",
+      "author_id": 60,
+      "author": "Tohma"
+    },
+    {
+      "position": 413,
+      "token": "Geboren",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 414,
+      "token": "1975",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 415,
+      "token": "Kategorie",
+      "author_id": 41,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 416,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 417,
+      "token": "Gestorben",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 418,
+      "token": "2025",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 419,
+      "token": "Kategorie",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 420,
+      "token": ":",
+      "author_id": 42,
+      "author": "Atirador"
+    },
+    {
+      "position": 421,
+      "token": "Mann",
+      "author_id": 41,
+      "author": "Mobby 12"
+    }
+  ]
+}

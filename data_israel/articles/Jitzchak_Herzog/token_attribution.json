@@ -1,0 +1,8963 @@
+{
+  "total_tokens": 1493,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "mini",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1,
+      "token": "|",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 2,
+      "token": "Jitzchak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 3,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 4,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 5,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 6,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 7,
+      "token": "rahmenlos",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 8,
+      "token": "|",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 9,
+      "token": "zentriert",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 10,
+      "token": "|",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 11,
+      "token": "hochkant",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 12,
+      "token": "|",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 13,
+      "token": "klasse",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 14,
+      "token": "=",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 15,
+      "token": "skin",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 16,
+      "token": "-",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 17,
+      "token": "invert",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 18,
+      "token": "-",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 19,
+      "token": "image",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 20,
+      "token": "|",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 21,
+      "token": "Unterschrift",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 22,
+      "token": "von",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 23,
+      "token": "Jitzchak",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 24,
+      "token": "Herzog",
+      "author_id": 24,
+      "author": "Ziv"
+    },
+    {
+      "position": 25,
+      "token": "Jitzchak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 26,
+      "token": "„",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 27,
+      "token": "Bougie",
+      "author_id": 13,
+      "author": "Digamma"
+    },
+    {
+      "position": 28,
+      "token": "“",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 29,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 30,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 31,
+      "token": ";",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 32,
+      "token": "englisch",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 33,
+      "token": "Isaac",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 34,
+      "token": "HerzogIsaac",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 35,
+      "token": "Herzog",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 36,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 37,
+      "token": "Members",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 38,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 39,
+      "token": "Knesset",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 40,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 41,
+      "token": "President",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 42,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 43,
+      "token": "the",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 44,
+      "token": "State",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 45,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 46,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 47,
+      "token": "–",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 48,
+      "token": "Isaac",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 49,
+      "token": "Herzog",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 50,
+      "token": ";",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 51,
+      "token": "deutsch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 52,
+      "token": "auch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 53,
+      "token": "Isaak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 54,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 55,
+      "token": ";",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 56,
+      "token": "*",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 57,
+      "token": "22",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 58,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 59,
+      "token": "September",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 60,
+      "token": "1960",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 61,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 62,
+      "token": "Tel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 63,
+      "token": "Aviv",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 64,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 65,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 66,
+      "token": "ein",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 67,
+      "token": "israelischer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 68,
+      "token": "Rechtsanwalt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 69,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 70,
+      "token": "Politiker",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 71,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 72,
+      "token": "Seit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 73,
+      "token": "dem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 74,
+      "token": "9",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 75,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 76,
+      "token": "Juli",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 77,
+      "token": "2021",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 78,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 79,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 80,
+      "token": "Staatspräsident",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 81,
+      "token": "Israels",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 82,
+      "token": ";",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 83,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 84,
+      "token": "erste",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 85,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 86,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 87,
+      "token": "nach",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 88,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 89,
+      "token": "Gründung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 90,
+      "token": "Israels",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 91,
+      "token": "1948",
+      "author_id": 29,
+      "author": "~2025-33184-73"
+    },
+    {
+      "position": 92,
+      "token": "geboren",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 93,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 94,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 95,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 96,
+      "token": "war",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 97,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 98,
+      "token": "2013",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 99,
+      "token": "bis",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 100,
+      "token": "2017",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 101,
+      "token": "Parteivorsitzender",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 102,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 103,
+      "token": "Awoda",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 104,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 105,
+      "token": "trat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 106,
+      "token": "als",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 107,
+      "token": "Spitzenkandidat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 108,
+      "token": "des",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 109,
+      "token": "Mitte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 110,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 111,
+      "token": "links",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 112,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 113,
+      "token": "Oppositionsbündnisses",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 114,
+      "token": "Zionistische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 115,
+      "token": "Union",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 116,
+      "token": "bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 117,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 118,
+      "token": "Knessetwahl",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 119,
+      "token": "im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 120,
+      "token": "März",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 121,
+      "token": "2015",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 122,
+      "token": "gegen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 123,
+      "token": "Premier",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 124,
+      "token": "Benjamin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 125,
+      "token": "Netanjahu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 126,
+      "token": "an",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 127,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 128,
+      "token": "Leben",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 129,
+      "token": "Jitzchak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 130,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 131,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 132,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 133,
+      "token": "Sohn",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 134,
+      "token": "des",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 135,
+      "token": "aus",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 136,
+      "token": "Irland",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 137,
+      "token": "nach",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 138,
+      "token": "Palästina",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 139,
+      "token": "immigrierten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 140,
+      "token": "Juristen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 141,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 142,
+      "token": "Offiziers",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 143,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 144,
+      "token": "Politikers",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 145,
+      "token": "Chaim",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 146,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 147,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 148,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 149,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 150,
+      "token": "1983",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 151,
+      "token": "bis",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 152,
+      "token": "1993",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 153,
+      "token": "Staatspräsident",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 154,
+      "token": "Israels",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 155,
+      "token": "war",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 156,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 157,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 158,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 159,
+      "token": "Aura",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 160,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 161,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 162,
+      "token": "geborene",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 163,
+      "token": "Ambache",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 164,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 165,
+      "token": "1924",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 166,
+      "token": "–",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 167,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 168,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 169,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 170,
+      "token": "Sein",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 171,
+      "token": "Großvater",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 172,
+      "token": "war",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 173,
+      "token": "Isaak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 174,
+      "token": "HaLevy",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 175,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 176,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 177,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 178,
+      "token": "erste",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 179,
+      "token": "irische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 180,
+      "token": "Großrabbiner",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 181,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 182,
+      "token": "spätere",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 183,
+      "token": "aschkenasische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 184,
+      "token": "Oberrabbiner",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 185,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 186,
+      "token": "Palästina",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 187,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 188,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 189,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 190,
+      "token": "Zu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 191,
+      "token": "seiner",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 192,
+      "token": "politisch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 193,
+      "token": "aktiven",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 194,
+      "token": "Verwandtschaft",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 195,
+      "token": "zählten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 196,
+      "token": "auch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 197,
+      "token": "seine",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 198,
+      "token": "Onkel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 199,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 200,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 201,
+      "token": "israelische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 202,
+      "token": "Außenminister",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 203,
+      "token": "Abba",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 204,
+      "token": "Eban",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 205,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 206,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 207,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 208,
+      "token": "Suzy",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 209,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 210,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 211,
+      "token": "Schwester",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 212,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 213,
+      "token": "Aura",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 214,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 215,
+      "token": "verheiratet",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 216,
+      "token": "war",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 217,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 218,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 219,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 220,
+      "token": "Diplomat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 221,
+      "token": "Ja",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 222,
+      "token": "’",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 223,
+      "token": "akov",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 224,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 225,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 226,
+      "token": "Sein",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 227,
+      "token": "Bruder",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 228,
+      "token": "Michael",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 229,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 230,
+      "token": "*",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 231,
+      "token": "1952",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 232,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 233,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 234,
+      "token": "seit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 235,
+      "token": "November",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 236,
+      "token": "2021",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 237,
+      "token": "israelischer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 238,
+      "token": "Botschafter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 239,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 240,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 241,
+      "token": "Vereinigten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 242,
+      "token": "Staaten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 243,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 244,
+      "token": "Sein",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 245,
+      "token": "zweiter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 246,
+      "token": "Bruder",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 247,
+      "token": "Yoel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 248,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 249,
+      "token": "Staatsanwalt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 250,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 251,
+      "token": "war",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 252,
+      "token": "Brigadegeneral",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 253,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 254,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 255,
+      "token": "israelischen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 256,
+      "token": "Armee",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 257,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 258,
+      "token": "Seine",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 259,
+      "token": "Schwester",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 260,
+      "token": "Ronit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 261,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 262,
+      "token": "klinische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 263,
+      "token": "Psychologin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 264,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 265,
+      "token": "Herzogs",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 266,
+      "token": "Spitznamen",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 267,
+      "token": "Bougie",
+      "author_id": 12,
+      "author": "RoBri"
+    },
+    {
+      "position": 268,
+      "token": "soll",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 269,
+      "token": "seine",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 270,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 271,
+      "token": "Ägypten",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 272,
+      "token": "aufgewachsene",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 273,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 274,
+      "token": "an",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 275,
+      "token": "französischen",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 276,
+      "token": "Schulen",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 277,
+      "token": "ausgebildete",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 278,
+      "token": "Mutter",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 279,
+      "token": "Aura",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 280,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 281,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 282,
+      "token": "hebräischen",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 283,
+      "token": "Wort",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 284,
+      "token": "für",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 285,
+      "token": "„",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 286,
+      "token": "Puppe",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 287,
+      "token": "“",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 288,
+      "token": "–",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 289,
+      "token": "buba",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 290,
+      "token": "–",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 291,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 292,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 293,
+      "token": "französischen",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 294,
+      "token": "Kosewort",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 295,
+      "token": "joujou",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 296,
+      "token": "geprägt",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 297,
+      "token": "haben",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 298,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 299,
+      "token": "Aron",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 300,
+      "token": "Heller",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 301,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 302,
+      "token": "Colorful",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 303,
+      "token": "kid",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 304,
+      "token": "nicknames",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 305,
+      "token": "dominate",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 306,
+      "token": "Israeli",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 307,
+      "token": "politics",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 308,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 309,
+      "token": "In",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 310,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 311,
+      "token": "The",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 312,
+      "token": "Times",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 313,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 314,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 315,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 316,
+      "token": "3",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 317,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 318,
+      "token": "Dezember",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 319,
+      "token": "2013",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 320,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 321,
+      "token": "Als",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 322,
+      "token": "sein",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 323,
+      "token": "Vater",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 324,
+      "token": "Ständiger",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 325,
+      "token": "Vertreter",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 326,
+      "token": "Israels",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 327,
+      "token": "bei",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 328,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 329,
+      "token": "Vereinten",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 330,
+      "token": "Nationen",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 331,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 332,
+      "token": "(",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 333,
+      "token": "1975",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 334,
+      "token": "–",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 335,
+      "token": "1978",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 336,
+      "token": ")",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 337,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 338,
+      "token": "besuchte",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 339,
+      "token": "Herzog",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 340,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 341,
+      "token": "orthodox",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 342,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 343,
+      "token": "jüdische",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 344,
+      "token": "Ramaz",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 345,
+      "token": "School",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 346,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 347,
+      "token": "New",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 348,
+      "token": "York",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 349,
+      "token": "City",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 350,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 351,
+      "token": "wo",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 352,
+      "token": "er",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 353,
+      "token": "Vizepräsident",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 354,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 355,
+      "token": "Schülervertretung",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 356,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 357,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 358,
+      "token": "Philissa",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 359,
+      "token": "Cramer",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 360,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 361,
+      "token": "Isaac",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 362,
+      "token": "Herzog",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 363,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 364,
+      "token": "alum",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 365,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 366,
+      "token": "New",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 367,
+      "token": "York",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 368,
+      "token": "’",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 369,
+      "token": "s",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 370,
+      "token": "Ramaz",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 371,
+      "token": "School",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 372,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 373,
+      "token": "Named",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 374,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 375,
+      "token": "’",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 376,
+      "token": "s",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 377,
+      "token": "Next",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 378,
+      "token": "President",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 379,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 380,
+      "token": "In",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 381,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 382,
+      "token": "NY",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 383,
+      "token": "Jewish",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 384,
+      "token": "Week",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 385,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 386,
+      "token": "Jewish",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 387,
+      "token": "Telegraphic",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 388,
+      "token": "Agency",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 389,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 390,
+      "token": "3",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 391,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 392,
+      "token": "Juni",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 393,
+      "token": "2021",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 394,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 395,
+      "token": "Aviva",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 396,
+      "token": "Schilowitz",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 397,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 398,
+      "token": "Former",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 399,
+      "token": "VP",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 400,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 401,
+      "token": "Ramaz",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 402,
+      "token": "Finally",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 403,
+      "token": "Elected",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 404,
+      "token": "President",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 405,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 406,
+      "token": "Something",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 407,
+      "token": "(",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 408,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 409,
+      "token": ")",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 410,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 411,
+      "token": "In",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 412,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 413,
+      "token": "The",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 414,
+      "token": "Rampage",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 415,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 416,
+      "token": "19",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 417,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 418,
+      "token": "Juli",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 419,
+      "token": "2021",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 420,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 421,
+      "token": "Anschließend",
+      "author_id": 10,
+      "author": "Bujo"
+    },
+    {
+      "position": 422,
+      "token": "trat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 423,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 424,
+      "token": "1978",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 425,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 426,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 427,
+      "token": "israelischen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 428,
+      "token": "Streitkräfte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 429,
+      "token": "ein",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 430,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 431,
+      "token": "diente",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 432,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 433,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 434,
+      "token": "Unit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 435,
+      "token": "8200",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 436,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 437,
+      "token": "einer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 438,
+      "token": "Spezialeinheit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 439,
+      "token": "für",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 440,
+      "token": "elektronische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 441,
+      "token": "Aufklärung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 442,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 443,
+      "token": "Jitzchak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 444,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 445,
+      "token": "studierte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 446,
+      "token": "Jura",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 447,
+      "token": "an",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 448,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 449,
+      "token": "Universität",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 450,
+      "token": "Tel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 451,
+      "token": "Aviv",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 452,
+      "token": "sowie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 453,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 454,
+      "token": "Cornell",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 455,
+      "token": "University",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 456,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 457,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 458,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 459,
+      "token": "verheiratet",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 460,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 461,
+      "token": "Michal",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 462,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 463,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 464,
+      "token": "hat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 465,
+      "token": "drei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 466,
+      "token": "Kinder",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 467,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 468,
+      "token": "Sie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 469,
+      "token": "leben",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 470,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 471,
+      "token": "Tel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 472,
+      "token": "Aviv",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 473,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 474,
+      "token": "Das",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 475,
+      "token": "Findungskomitee",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 476,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 477,
+      "token": "Jewish",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 478,
+      "token": "Agency",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 479,
+      "token": "for",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 480,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 481,
+      "token": "ernannte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 482,
+      "token": "ihn",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 483,
+      "token": "im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 484,
+      "token": "August",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 485,
+      "token": "2018",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 486,
+      "token": "einstimmig",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 487,
+      "token": "zum",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 488,
+      "token": "Vorsitzenden",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 489,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 490,
+      "token": "entschied",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 491,
+      "token": "sich",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 492,
+      "token": "dabei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 493,
+      "token": "gegen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 494,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 495,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 496,
+      "token": "Ministerpräsident",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 497,
+      "token": "Netanjahu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 498,
+      "token": "unterstützten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 499,
+      "token": "Kandidaten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 500,
+      "token": "Yuval",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 501,
+      "token": "Steinitz",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 502,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 503,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 504,
+      "token": "übte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 505,
+      "token": "diese",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 506,
+      "token": "Funktion",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 507,
+      "token": "bis",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 508,
+      "token": "zu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 509,
+      "token": "seiner",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 510,
+      "token": "Wahl",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 511,
+      "token": "zum",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 512,
+      "token": "Staatspräsidenten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 513,
+      "token": "aus",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 514,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 515,
+      "token": "Politische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 516,
+      "token": "Tätigkeit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 517,
+      "token": "Beamter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 518,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 519,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 520,
+      "token": "israelischen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 521,
+      "token": "Verwaltung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 522,
+      "token": "mini",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 523,
+      "token": "|",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 524,
+      "token": "Jitzchak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 525,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 526,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 527,
+      "token": "2014",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 528,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 529,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 530,
+      "token": "arbeitete",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 531,
+      "token": "bereits",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 532,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 533,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 534,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 535,
+      "token": "Ehud",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 536,
+      "token": "Baraks",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 537,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 538,
+      "token": "1999",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 539,
+      "token": "–",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 540,
+      "token": "2001",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 541,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 542,
+      "token": "als",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 543,
+      "token": "Kabinettssekretär",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 544,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 545,
+      "token": "Von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 546,
+      "token": "2000",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 547,
+      "token": "bis",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 548,
+      "token": "2003",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 549,
+      "token": "leitete",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 550,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 551,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 552,
+      "token": "israelische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 553,
+      "token": "Anti",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 554,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 555,
+      "token": "Drogen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 556,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 557,
+      "token": "Behörde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 558,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 559,
+      "token": "Mitglied",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 560,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 561,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 562,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 563,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 564,
+      "token": "israelischen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 565,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 566,
+      "token": "Bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 567,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 568,
+      "token": "israelischen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 569,
+      "token": "Parlamentswahlen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 570,
+      "token": "2003",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 571,
+      "token": "gewann",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 572,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 573,
+      "token": "einen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 574,
+      "token": "Sitz",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 575,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 576,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 577,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 578,
+      "token": "für",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 579,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 580,
+      "token": "Arbeitspartei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 581,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 582,
+      "token": "Awoda",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 583,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 584,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 585,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 586,
+      "token": "startete",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 587,
+      "token": "mehrere",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 588,
+      "token": "Gesetzesinitiativen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 589,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 590,
+      "token": "Als",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 591,
+      "token": "im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 592,
+      "token": "Jahr",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 593,
+      "token": "2005",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 594,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 595,
+      "token": "Arbeitspartei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 596,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 597,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 598,
+      "token": "Koalition",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 599,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 600,
+      "token": "Ariel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 601,
+      "token": "Scharons",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 602,
+      "token": "Likud",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 603,
+      "token": "eintrat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 604,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 605,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 606,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 607,
+      "token": "Minister",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 608,
+      "token": "für",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 609,
+      "token": "Wohnungs",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 610,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 611,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 612,
+      "token": "Bauwesen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 613,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 614,
+      "token": "Allerdings",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 615,
+      "token": "trat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 616,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 617,
+      "token": "bereits",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 618,
+      "token": "Ende",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 619,
+      "token": "November",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 620,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 621,
+      "token": "Ausscheiden",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 622,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 623,
+      "token": "Arbeitspartei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 624,
+      "token": "aus",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 625,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 626,
+      "token": "Koalition",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 627,
+      "token": "wieder",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 628,
+      "token": "zurück",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 629,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 630,
+      "token": "Bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 631,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 632,
+      "token": "Parlamentswahl",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 633,
+      "token": "2006",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 634,
+      "token": "holte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 635,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 636,
+      "token": "erneut",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 637,
+      "token": "ein",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 638,
+      "token": "Mandat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 639,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 640,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 641,
+      "token": "unter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 642,
+      "token": "Ehud",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 643,
+      "token": "Olmert",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 644,
+      "token": "zunächst",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 645,
+      "token": "Tourismusminister",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 646,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 647,
+      "token": "2007",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 648,
+      "token": "jedoch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 649,
+      "token": "nach",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 650,
+      "token": "dem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 651,
+      "token": "Eintritt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 652,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 653,
+      "token": "Jisra",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 654,
+      "token": "’",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 655,
+      "token": "el",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 656,
+      "token": "Beitenu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 657,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 658,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 659,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 660,
+      "token": "wechselte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 661,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 662,
+      "token": "an",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 663,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 664,
+      "token": "Spitze",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 665,
+      "token": "des",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 666,
+      "token": "Ministeriums",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 667,
+      "token": "für",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 668,
+      "token": "Sozialwesen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 669,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 670,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 671,
+      "token": "außerdem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 672,
+      "token": "zum",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 673,
+      "token": "Minister",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 674,
+      "token": "für",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 675,
+      "token": "Diasporaangelegenheiten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 676,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 677,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 678,
+      "token": "Kampf",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 679,
+      "token": "gegen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 680,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 681,
+      "token": "Antisemitismus",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 682,
+      "token": "ernannt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 683,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 684,
+      "token": "In",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 685,
+      "token": "dieser",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 686,
+      "token": "Funktion",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 687,
+      "token": "übte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 688,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 689,
+      "token": "scharfe",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 690,
+      "token": "Kritik",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 691,
+      "token": "an",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 692,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 693,
+      "token": "erneuten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 694,
+      "token": "Plänen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 695,
+      "token": "zur",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 696,
+      "token": "Seligsprechung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 697,
+      "token": "Papst",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 698,
+      "token": "Pius",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 699,
+      "token": "’",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 700,
+      "token": "XII",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 701,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 702,
+      "token": "Bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 703,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 704,
+      "token": "Wahlen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 705,
+      "token": "zur",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 706,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 707,
+      "token": "im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 708,
+      "token": "Jahr",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 709,
+      "token": "2009",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 710,
+      "token": "hatte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 711,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 712,
+      "token": "nach",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 713,
+      "token": "dem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 714,
+      "token": "Parteivorsitzenden",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 715,
+      "token": "Barak",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 716,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 717,
+      "token": "zweiten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 718,
+      "token": "Listenplatz",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 719,
+      "token": "inne",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 720,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 721,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 722,
+      "token": "damit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 723,
+      "token": "erneut",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 724,
+      "token": "Abgeordneter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 725,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 726,
+      "token": "In",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 727,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 728,
+      "token": "32",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 729,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 730,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 731,
+      "token": "des",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 732,
+      "token": "Landes",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 733,
+      "token": "unter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 734,
+      "token": "Benjamin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 735,
+      "token": "Netanjahu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 736,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 737,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 738,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 739,
+      "token": "Arbeitspartei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 740,
+      "token": "als",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 741,
+      "token": "Koalitionspartner",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 742,
+      "token": "angehörte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 743,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 744,
+      "token": "übernahm",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 745,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 746,
+      "token": "erneut",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 747,
+      "token": "das",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 748,
+      "token": "Amt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 749,
+      "token": "des",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 750,
+      "token": "Sozialministers",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 751,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 752,
+      "token": "Trotz",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 753,
+      "token": "seiner",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 754,
+      "token": "Ministertätigkeit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 755,
+      "token": "übte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 756,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 757,
+      "token": "mehrmals",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 758,
+      "token": "Kritik",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 759,
+      "token": "an",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 760,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 761,
+      "token": "Politik",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 762,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 763,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 764,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 765,
+      "token": "erklärte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 766,
+      "token": "schließlich",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 767,
+      "token": "nach",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 768,
+      "token": "dem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 769,
+      "token": "Bruch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 770,
+      "token": "Ehud",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 771,
+      "token": "Baraks",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 772,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 773,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 774,
+      "token": "Arbeitspartei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 775,
+      "token": "am",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 776,
+      "token": "17",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 777,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 778,
+      "token": "Januar",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 779,
+      "token": "2011",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 780,
+      "token": "seinen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 781,
+      "token": "Rücktritt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 782,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 783,
+      "token": "Im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 784,
+      "token": "November",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 785,
+      "token": "2013",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 786,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 787,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 788,
+      "token": "zum",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 789,
+      "token": "Parteivorsitzenden",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 790,
+      "token": "gewählt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 791,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 792,
+      "token": "Peter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 793,
+      "token": "Münch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 794,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 795,
+      "token": "Mr",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 796,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 797,
+      "token": "Ausgleich",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 798,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 799,
+      "token": "In",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 800,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 801,
+      "token": "Süddeutsche",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 802,
+      "token": "Zeitung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 803,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 804,
+      "token": "23",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 805,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 806,
+      "token": "November",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 807,
+      "token": "2013",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 808,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 809,
+      "token": "S",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 810,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 811,
+      "token": "10",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 812,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 813,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 814,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 815,
+      "token": "Oppositionsführer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 816,
+      "token": "gegen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 817,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 818,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 819,
+      "token": "Netanjahu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 820,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 821,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 822,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 823,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 824,
+      "token": "trat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 825,
+      "token": "bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 826,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 827,
+      "token": "vorgezogenen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 828,
+      "token": "Neuwahl",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 829,
+      "token": "im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 830,
+      "token": "März",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 831,
+      "token": "2015",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 832,
+      "token": "als",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 833,
+      "token": "Spitzenkandidat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 834,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 835,
+      "token": "gemeinsamen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 836,
+      "token": "Wahlliste",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 837,
+      "token": "Zionistische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 838,
+      "token": "Union",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 839,
+      "token": "an",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 840,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 841,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 842,
+      "token": "Awoda",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 843,
+      "token": "gemeinsam",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 844,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 845,
+      "token": "Tzipi",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 846,
+      "token": "Livnis",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 847,
+      "token": "Partei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 848,
+      "token": "Ha",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 849,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 850,
+      "token": "Tnu",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 851,
+      "token": "’",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 852,
+      "token": "a",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 853,
+      "token": "gebildet",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 854,
+      "token": "hat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 855,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 856,
+      "token": "Israelischer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 857,
+      "token": "Staatspräsident",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 858,
+      "token": "Am",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 859,
+      "token": "2",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 860,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 861,
+      "token": "Juni",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 862,
+      "token": "2021",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 863,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 864,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 865,
+      "token": "bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 866,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 867,
+      "token": "Präsidentschaftswahl",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 868,
+      "token": "von",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 869,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 870,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 871,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 872,
+      "token": "geheimer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 873,
+      "token": "Abstimmung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 874,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 875,
+      "token": "87",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 876,
+      "token": "Stimmen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 877,
+      "token": "zum",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 878,
+      "token": "neuen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 879,
+      "token": "Staatspräsidenten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 880,
+      "token": "gewählt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 881,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 882,
+      "token": "Das",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 883,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 884,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 885,
+      "token": "höchste",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 886,
+      "token": "Mehrheit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 887,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 888,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 889,
+      "token": "es",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 890,
+      "token": "je",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 891,
+      "token": "bei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 892,
+      "token": "einer",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 893,
+      "token": "Präsidentenwahl",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 894,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 895,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 896,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 897,
+      "token": "gegeben",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 898,
+      "token": "hat",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 899,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 900,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 901,
+      "token": "setzte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 902,
+      "token": "sich",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 903,
+      "token": "damit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 904,
+      "token": "gegen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 905,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 906,
+      "token": "Mitbewerberin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 907,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 908,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 909,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 910,
+      "token": "Preisträgerin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 911,
+      "token": "Miriam",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 912,
+      "token": "Peretz",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 913,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 914,
+      "token": "durch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 915,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 916,
+      "token": "die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 917,
+      "token": "26",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 918,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 919,
+      "token": "120",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 920,
+      "token": "Stimmen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 921,
+      "token": "erhielt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 922,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 923,
+      "token": "Er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 924,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 925,
+      "token": "am",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 926,
+      "token": "7",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 927,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 928,
+      "token": "Juli",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 929,
+      "token": "2021",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 930,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 931,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 932,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 933,
+      "token": "vereidigt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 934,
+      "token": "und",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 935,
+      "token": "löste",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 936,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 937,
+      "token": "seinem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 938,
+      "token": "Amtsantritt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 939,
+      "token": "am",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 940,
+      "token": "9",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 941,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 942,
+      "token": "Juli",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 943,
+      "token": "2021",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 944,
+      "token": "seinen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 945,
+      "token": "Vorgänger",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 946,
+      "token": "Reuven",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 947,
+      "token": "Rivlin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 948,
+      "token": "ab",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 949,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 950,
+      "token": "Im",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 951,
+      "token": "Januar",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 952,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 953,
+      "token": "führte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 954,
+      "token": "er",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 955,
+      "token": "einen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 956,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 957,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 958,
+      "token": "Bedeutung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 959,
+      "token": "als",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 960,
+      "token": "„",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 961,
+      "token": "historisch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 962,
+      "token": "“",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 963,
+      "token": "bezeichneten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 964,
+      "token": "Staatsbesuch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 965,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 966,
+      "token": "den",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 967,
+      "token": "Vereinigten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 968,
+      "token": "Arabischen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 969,
+      "token": "Emiraten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 970,
+      "token": "durch",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 971,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 972,
+      "token": "Nach",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 973,
+      "token": "dem",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 974,
+      "token": "Terrorangriff",
+      "author_id": 26,
+      "author": "Karlasor"
+    },
+    {
+      "position": 975,
+      "token": "der",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 976,
+      "token": "Hamas",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 977,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 978,
+      "token": "Israel",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 979,
+      "token": "am",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 980,
+      "token": "7",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 981,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 982,
+      "token": "Oktober",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 983,
+      "token": "2023",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 984,
+      "token": "forderte",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 985,
+      "token": "die",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 986,
+      "token": "israelische",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 987,
+      "token": "Regierung",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 988,
+      "token": "1",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 989,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 990,
+      "token": "1",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 991,
+      "token": "Millionen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 992,
+      "token": "Menschen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 993,
+      "token": "im",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 994,
+      "token": "Gazastreifen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 995,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 996,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 997,
+      "token": "ihre",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 998,
+      "token": "Häuser",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 999,
+      "token": "zu",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1000,
+      "token": "verlassen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1001,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1002,
+      "token": "und",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1003,
+      "token": "Herzog",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1004,
+      "token": "sagte",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1005,
+      "token": "am",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1006,
+      "token": "13",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1007,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1008,
+      "token": "Oktober",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1009,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1010,
+      "token": "Abeer",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1011,
+      "token": "Salman",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1012,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1013,
+      "token": "Gaza",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1014,
+      "token": "death",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1015,
+      "token": "toll",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1016,
+      "token": "rises",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1017,
+      "token": "to",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1018,
+      "token": "1",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1019,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1020,
+      "token": "799",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1021,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1022,
+      "token": "health",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1023,
+      "token": "ministry",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1024,
+      "token": "says",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1025,
+      "token": "CNN",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1026,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1027,
+      "token": "13",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1028,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1029,
+      "token": "Oktober",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1030,
+      "token": "2023",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1031,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1032,
+      "token": "dass",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1033,
+      "token": "Angriffe",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1034,
+      "token": "der",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1035,
+      "token": "israelischen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1036,
+      "token": "Armee",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1037,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1038,
+      "token": "vorgebliche",
+      "author_id": 18,
+      "author": "212.186.240.206"
+    },
+    {
+      "position": 1039,
+      "token": "Zivilisten",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1040,
+      "token": "im",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1041,
+      "token": "Gazastreifen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1042,
+      "token": "gerechtfertigt",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1043,
+      "token": "seien",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1044,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1045,
+      "token": "»",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1046,
+      "token": "Es",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1047,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1048,
+      "token": "die",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1049,
+      "token": "ganze",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1050,
+      "token": "Nation",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1051,
+      "token": "da",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1052,
+      "token": "draußen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1053,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1054,
+      "token": "die",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1055,
+      "token": "verantwortlich",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1056,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1057,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1058,
+      "token": "Dieses",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1059,
+      "token": "Gerede",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1060,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1061,
+      "token": "dass",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1062,
+      "token": "die",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1063,
+      "token": "\"",
+      "author_id": 18,
+      "author": "212.186.240.206"
+    },
+    {
+      "position": 1064,
+      "token": "Zivilbevölkerung",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1065,
+      "token": "\"",
+      "author_id": 18,
+      "author": "212.186.240.206"
+    },
+    {
+      "position": 1066,
+      "token": "nichts",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1067,
+      "token": "weiß",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1068,
+      "token": "und",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1069,
+      "token": "nicht",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1070,
+      "token": "beteiligt",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1071,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1072,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1073,
+      "token": "das",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1074,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1075,
+      "token": "absolut",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1076,
+      "token": "nicht",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1077,
+      "token": "wahr",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1078,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1079,
+      "token": "Sie",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1080,
+      "token": "hätten",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1081,
+      "token": "sich",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1082,
+      "token": "erheben",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1083,
+      "token": "können",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1084,
+      "token": ";",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1085,
+      "token": "sie",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1086,
+      "token": "hätten",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1087,
+      "token": "gegen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1088,
+      "token": "das",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1089,
+      "token": "böse",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1090,
+      "token": "Regime",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1091,
+      "token": "kämpfen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1092,
+      "token": "können",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1093,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1094,
+      "token": "das",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1095,
+      "token": "den",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1096,
+      "token": "Gazastreifen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1097,
+      "token": "mit",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1098,
+      "token": "einem",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1099,
+      "token": "Putsch",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1100,
+      "token": "übernommen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1101,
+      "token": "hat",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1102,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1103,
+      "token": "«",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1104,
+      "token": "Diese",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1105,
+      "token": "Aussage",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1106,
+      "token": "von",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1107,
+      "token": "Herzog",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1108,
+      "token": "und",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1109,
+      "token": "andere",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1110,
+      "token": "Aussagen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1111,
+      "token": "führender",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1112,
+      "token": "israelischer",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1113,
+      "token": "Politiker",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1114,
+      "token": "(",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1115,
+      "token": "darunter",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1116,
+      "token": "Yoav",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1117,
+      "token": "Gallant",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1118,
+      "token": "und",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1119,
+      "token": "Israel",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1120,
+      "token": "Katz",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1121,
+      "token": ")",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1122,
+      "token": "wurden",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1123,
+      "token": "später",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1124,
+      "token": "in",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1125,
+      "token": "der",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1126,
+      "token": "\"",
+      "author_id": 18,
+      "author": "212.186.240.206"
+    },
+    {
+      "position": 1127,
+      "token": "Völkermord",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1128,
+      "token": "\"",
+      "author_id": 18,
+      "author": "212.186.240.206"
+    },
+    {
+      "position": 1129,
+      "token": "-",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1130,
+      "token": "Anklage",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1131,
+      "token": "des",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1132,
+      "token": "Internationalen",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1133,
+      "token": "Gerichtshofes",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1134,
+      "token": "von",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1135,
+      "token": "Joan",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1136,
+      "token": "E",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1137,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1138,
+      "token": "Donoghue",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1139,
+      "token": "zitiert",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1140,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1141,
+      "token": "Chris",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1142,
+      "token": "McGreal",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1143,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1144,
+      "token": "The",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1145,
+      "token": "language",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1146,
+      "token": "being",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1147,
+      "token": "used",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1148,
+      "token": "to",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1149,
+      "token": "describe",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1150,
+      "token": "Palestinians",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1151,
+      "token": "is",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1152,
+      "token": "genocidal",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1153,
+      "token": "The",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1154,
+      "token": "Guardian",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1155,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1156,
+      "token": "16",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1157,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1158,
+      "token": "Oktober",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1159,
+      "token": "2024",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1160,
+      "token": ";",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1161,
+      "token": "Rina",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1162,
+      "token": "Bassist",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1163,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1164,
+      "token": "ICJ",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1165,
+      "token": "genocide",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1166,
+      "token": "hearing",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1167,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1168,
+      "token": "“",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1169,
+      "token": "You",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1170,
+      "token": "wanted",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1171,
+      "token": "hell",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1172,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1173,
+      "token": "you",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1174,
+      "token": "’",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1175,
+      "token": "ll",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1176,
+      "token": "get",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1177,
+      "token": "hell",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1178,
+      "token": "”",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1179,
+      "token": "South",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1180,
+      "token": "Africa",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1181,
+      "token": "quotes",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1182,
+      "token": "Israel",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1183,
+      "token": "Jerusalem",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1184,
+      "token": "Post",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1185,
+      "token": ";",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1186,
+      "token": "Paul",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1187,
+      "token": "Blumenthal",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1188,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1189,
+      "token": "Israeli",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1190,
+      "token": "President",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1191,
+      "token": "Suggests",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1192,
+      "token": "That",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1193,
+      "token": "Civilians",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1194,
+      "token": "In",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1195,
+      "token": "Gaza",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1196,
+      "token": "Are",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1197,
+      "token": "Legitimate",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1198,
+      "token": "Targets",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1199,
+      "token": "Huffpost",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1200,
+      "token": "/",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1201,
+      "token": "Yahoo",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1202,
+      "token": "News",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1203,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1204,
+      "token": "17",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1205,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1206,
+      "token": "Oktober",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1207,
+      "token": "2023",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1208,
+      "token": ";",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1209,
+      "token": "Zvi",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1210,
+      "token": "Bar",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1211,
+      "token": "’",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1212,
+      "token": "el",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1213,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1214,
+      "token": "The",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1215,
+      "token": "Israeli",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1216,
+      "token": "Public",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1217,
+      "token": "Is",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1218,
+      "token": "to",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1219,
+      "token": "Blame",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1220,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1221,
+      "token": "Not",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1222,
+      "token": "Netanyahu",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1223,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1224,
+      "token": "In",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1225,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1226,
+      "token": "Haʾaretz",
+      "author_id": 28,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 1227,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1228,
+      "token": "18",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1229,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1230,
+      "token": "Oktober",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1231,
+      "token": "2023",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1232,
+      "token": ";",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1233,
+      "token": "Order",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1234,
+      "token": "of",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1235,
+      "token": "26",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1236,
+      "token": "January",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1237,
+      "token": "2024",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1238,
+      "token": "International",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1239,
+      "token": "Court",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1240,
+      "token": "of",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1241,
+      "token": "Justice",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1242,
+      "token": ";",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1243,
+      "token": "Gideon",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1244,
+      "token": "Levy",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1245,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1246,
+      "token": "Israel",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1247,
+      "token": "’",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1248,
+      "token": "s",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1249,
+      "token": "Mainstream",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1250,
+      "token": "Brought",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1251,
+      "token": "Us",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1252,
+      "token": "to",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1253,
+      "token": "The",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1254,
+      "token": "Hague",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1255,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1256,
+      "token": "Not",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1257,
+      "token": "Its",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1258,
+      "token": "Lunatic",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1259,
+      "token": "Fringes",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1260,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1261,
+      "token": "In",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1262,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1263,
+      "token": "Haʾaretz",
+      "author_id": 28,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 1264,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1265,
+      "token": "28",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1266,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1267,
+      "token": "Januar",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1268,
+      "token": "2024",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1269,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1270,
+      "token": "Am",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1271,
+      "token": "15",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1272,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1273,
+      "token": "Dezember",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1274,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1275,
+      "token": "sah",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1276,
+      "token": "Herzog",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1277,
+      "token": "die",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1278,
+      "token": "Voraussetzungen",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1279,
+      "token": "für",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1280,
+      "token": "Gespräche",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1281,
+      "token": "über",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1282,
+      "token": "eine",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1283,
+      "token": "Zweistaatenlösung",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1284,
+      "token": "in",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1285,
+      "token": "Folge",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1286,
+      "token": "der",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1287,
+      "token": "Angriffe",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1288,
+      "token": "am",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1289,
+      "token": "7",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1290,
+      "token": ".",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1291,
+      "token": "Oktober",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1292,
+      "token": "für",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1293,
+      "token": "nicht",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1294,
+      "token": "gegeben",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1295,
+      "token": "an",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1296,
+      "token": ".",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1297,
+      "token": "Anders",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1298,
+      "token": "als",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1299,
+      "token": "Kabinettsmitglieder",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1300,
+      "token": "der",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1301,
+      "token": "Regierung",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1302,
+      "token": "unter",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1303,
+      "token": "Benjamin",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1304,
+      "token": "Netanjahu",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1305,
+      "token": "spricht",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1306,
+      "token": "er",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1307,
+      "token": "sich",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1308,
+      "token": "jedoch",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1309,
+      "token": "nicht",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1310,
+      "token": "gegen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1311,
+      "token": "eine",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1312,
+      "token": "Zweistaatenlösung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1313,
+      "token": "aus",
+      "author_id": 8,
+      "author": "93.131.79.201"
+    },
+    {
+      "position": 1314,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1315,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1316,
+      "token": "sagte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1317,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1318,
+      "token": "„",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1319,
+      "token": "Meine",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1320,
+      "token": "Nation",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1321,
+      "token": "wurde",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1322,
+      "token": "beraubt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1323,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1324,
+      "token": "Meine",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1325,
+      "token": "Nation",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1326,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1327,
+      "token": "traumatisiert",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1328,
+      "token": "“",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1329,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1330,
+      "token": "Herzog",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1331,
+      "token": "äußerte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1332,
+      "token": "sich",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1333,
+      "token": "einen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1334,
+      "token": "Tag",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1335,
+      "token": "vor",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1336,
+      "token": "einem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1337,
+      "token": "geplanten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1338,
+      "token": "Treffen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1339,
+      "token": "mit",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1340,
+      "token": "dem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1341,
+      "token": "Nationalen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1342,
+      "token": "Sicherheitsberater",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1343,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1344,
+      "token": "USA",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1345,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1346,
+      "token": "Jake",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1347,
+      "token": "Sullivan",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1348,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1349,
+      "token": "Schüsse",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1350,
+      "token": "auf",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1351,
+      "token": "Hapag",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1352,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1353,
+      "token": "Lloyd",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1354,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1355,
+      "token": "Schiff",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1356,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1357,
+      "token": "Die",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1358,
+      "token": "Tageszeitung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1359,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1360,
+      "token": "15",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1361,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1362,
+      "token": "Dezember",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1363,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1364,
+      "token": "Zuvor",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1365,
+      "token": "hatte",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1366,
+      "token": "Israels",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1367,
+      "token": "Botschafterin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1368,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1369,
+      "token": "Großbritannien",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1370,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1371,
+      "token": "Tzipi",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1372,
+      "token": "Hotovely",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1373,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1374,
+      "token": "eine",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1375,
+      "token": "Zweistaatenlösung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1376,
+      "token": "in",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1377,
+      "token": "einem",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1378,
+      "token": "Fernsehinterview",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1379,
+      "token": "ausgeschlossen",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1380,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1381,
+      "token": "Israelische",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1382,
+      "token": "Botschafterin",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1383,
+      "token": "Hotovely",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1384,
+      "token": "schließt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1385,
+      "token": "Zwei",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1386,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1387,
+      "token": "Staaten",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1388,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1389,
+      "token": "Lösung",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1390,
+      "token": "nach",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1391,
+      "token": "Gaza",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1392,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1393,
+      "token": "Krieg",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1394,
+      "token": "aus",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1395,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1396,
+      "token": "Deutschlandfunk",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1397,
+      "token": ",",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1398,
+      "token": "14",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1399,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1400,
+      "token": "Dezember",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1401,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1402,
+      "token": "Weblinks",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1403,
+      "token": "Einzelnachweise",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1404,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1405,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1406,
+      "token": "Politiker",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1407,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1408,
+      "token": "21",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1409,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1410,
+      "token": "Jahrhundert",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1411,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1412,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1413,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1414,
+      "token": "Politiker",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1415,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1416,
+      "token": "20",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1417,
+      "token": ".",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1418,
+      "token": "Jahrhundert",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1419,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1420,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1421,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1422,
+      "token": "Tourismusminister",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1423,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1424,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1425,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1426,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1427,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1428,
+      "token": "Wohlfahrtsminister",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1429,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1430,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1431,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1432,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1433,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1434,
+      "token": "Knesset",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1435,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1436,
+      "token": "Abgeordneter",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1437,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1438,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1439,
+      "token": "Parteivorsitzender",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1440,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1441,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1442,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1443,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1444,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1445,
+      "token": "Avoda",
+      "author_id": 25,
+      "author": "TaxonKatBot"
+    },
+    {
+      "position": 1446,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1447,
+      "token": "Mitglied",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1448,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1449,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1450,
+      "token": "HaMahane",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1451,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1452,
+      "token": "HaZioni",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1453,
+      "token": "-",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1454,
+      "token": "Mitglied",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1455,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1456,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1457,
+      "token": "Rechtsanwalt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1458,
+      "token": "(",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1459,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1460,
+      "token": ")",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1461,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1462,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1463,
+      "token": "Absolvent",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1464,
+      "token": "der",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1465,
+      "token": "Universität",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1466,
+      "token": "Tel",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1467,
+      "token": "Aviv",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1468,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1469,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1470,
+      "token": "Israeli",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1471,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1472,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1473,
+      "token": "Geboren",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1474,
+      "token": "1960",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1475,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1476,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1477,
+      "token": "Mann",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1478,
+      "token": "Kategorie",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1479,
+      "token": ":",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1480,
+      "token": "Amtierendes",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1481,
+      "token": "Staatsoberhaupt",
+      "author_id": 7,
+      "author": "Schniggendiller"
+    },
+    {
+      "position": 1482,
+      "token": "Kategorie",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1483,
+      "token": ":",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1484,
+      "token": "Person",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1485,
+      "token": "im",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1486,
+      "token": "Krieg",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1487,
+      "token": "in",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1488,
+      "token": "Israel",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1489,
+      "token": "und",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1490,
+      "token": "Gaza",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1491,
+      "token": "seit",
+      "author_id": 23,
+      "author": "User451819913"
+    },
+    {
+      "position": 1492,
+      "token": "2023",
+      "author_id": 23,
+      "author": "User451819913"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "total_contributors": 9,
+  "total_tokens": 1833,
+  "baseline_tokens": 1616,
+  "changed_tokens": 217,
+  "users": [
+    {
+      "username": "Shark1989z",
+      "user_id": 3,
+      "tokens_surviving": 167,
+      "tokens_deleted": 7,
+      "tokens_added_total": 174,
+      "survival_rate": 0.9597701149425287,
+      "share_of_current": 0.7695852534562212,
+      "deletions_made": 129
+    },
+    {
+      "username": "DaWalda",
+      "user_id": 4,
+      "tokens_surviving": 29,
+      "tokens_deleted": 0,
+      "tokens_added_total": 29,
+      "survival_rate": 1.0,
+      "share_of_current": 0.1336405529953917,
+      "deletions_made": 18
+    },
+    {
+      "username": "WikiMax312",
+      "user_id": 9,
+      "tokens_surviving": 9,
+      "tokens_deleted": 0,
+      "tokens_added_total": 9,
+      "survival_rate": 1.0,
+      "share_of_current": 0.041474654377880185,
+      "deletions_made": 0
+    },
+    {
+      "username": "CyberOne25",
+      "user_id": 1,
+      "tokens_surviving": 4,
+      "tokens_deleted": 0,
+      "tokens_added_total": 4,
+      "survival_rate": 1.0,
+      "share_of_current": 0.018433179723502304,
+      "deletions_made": 2
+    },
+    {
+      "username": "2A02:3035:A00:4EC2:C730:EFB5:496D:BB9D",
+      "user_id": 6,
+      "tokens_surviving": 3,
+      "tokens_deleted": 0,
+      "tokens_added_total": 3,
+      "survival_rate": 1.0,
+      "share_of_current": 0.013824884792626729,
+      "deletions_made": 3
+    },
+    {
+      "username": "Tohma",
+      "user_id": 2,
+      "tokens_surviving": 2,
+      "tokens_deleted": 1,
+      "tokens_added_total": 3,
+      "survival_rate": 0.6666666666666666,
+      "share_of_current": 0.009216589861751152,
+      "deletions_made": 3
+    },
+    {
+      "username": "Aka",
+      "user_id": 5,
+      "tokens_surviving": 2,
+      "tokens_deleted": 0,
+      "tokens_added_total": 2,
+      "survival_rate": 1.0,
+      "share_of_current": 0.009216589861751152,
+      "deletions_made": 2
+    },
+    {
+      "username": "Kputn",
+      "user_id": 7,
+      "tokens_surviving": 1,
+      "tokens_deleted": 0,
+      "tokens_added_total": 1,
+      "survival_rate": 1.0,
+      "share_of_current": 0.004608294930875576,
+      "deletions_made": 0
+    },
+    {
+      "username": "~2025-29663-80",
+      "user_id": 8,
+      "tokens_surviving": 0,
+      "tokens_deleted": 0,
+      "tokens_added_total": 0,
+      "survival_rate": 0,
+      "share_of_current": 0.0,
+      "deletions_made": 0
+    }
+  ]
+}

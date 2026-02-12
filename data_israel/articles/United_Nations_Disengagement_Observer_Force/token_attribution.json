@@ -1,0 +1,5861 @@
+{
+  "total_tokens": 976,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "United",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 2,
+      "token": "Nations",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 3,
+      "token": "Disengagement",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 4,
+      "token": "Observer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 5,
+      "token": "Force",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 6,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 7,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 8,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 9,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 10,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 11,
+      "token": "Truppenkontingent",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 12,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 14,
+      "token": "aufgrund",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": "Resolution",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 17,
+      "token": "350",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 18,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 19,
+      "token": "Sicherheitsrates",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 20,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 21,
+      "token": "Vereinten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 22,
+      "token": "Nationen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 23,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 24,
+      "token": "31",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 25,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 26,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 27,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 28,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 29,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 30,
+      "token": "Golanhöhen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 31,
+      "token": "entsandt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 32,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 33,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 34,
+      "token": "Es",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 35,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 36,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 37,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 38,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 39,
+      "token": "längsten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 40,
+      "token": "andauernden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 41,
+      "token": "Missionen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 42,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 43,
+      "token": "Vereinten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 44,
+      "token": "Nationen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 45,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 46,
+      "token": "Dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 47,
+      "token": "Beschluss",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 48,
+      "token": "ging",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 50,
+      "token": "Entflechtungsabkommen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 51,
+      "token": "zwischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 52,
+      "token": "Syrien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 53,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 54,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 55,
+      "token": "voraus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 56,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 57,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 58,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 59,
+      "token": "selben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 60,
+      "token": "Tag",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 61,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 62,
+      "token": "Genf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 63,
+      "token": "geschlossen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 64,
+      "token": "worden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 65,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 66,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 67,
+      "token": "Syrien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 68,
+      "token": "beansprucht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 69,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 70,
+      "token": "Gebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 71,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 72,
+      "token": "zählt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 73,
+      "token": "es",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 74,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 75,
+      "token": "seinem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 76,
+      "token": "Gouvernement",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 77,
+      "token": "Quneitra",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 78,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 79,
+      "token": "dessen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 80,
+      "token": "gleichnamiger",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 81,
+      "token": "Hauptort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 82,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 83,
+      "token": "Gebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 84,
+      "token": "liegt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 85,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 86,
+      "token": "größtenteils",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 87,
+      "token": "zerstört",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 88,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 89,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 90,
+      "token": "Ihre",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 91,
+      "token": "Aufgabe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 92,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 93,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 94,
+      "token": "Überwachen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 95,
+      "token": "dieses",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 96,
+      "token": "Abkommens",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 97,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 98,
+      "token": "einem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 99,
+      "token": "235",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 100,
+      "token": "km²",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 101,
+      "token": "großen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 102,
+      "token": "Gebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 103,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 104,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 105,
+      "token": "zwischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 106,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 107,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 108,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 109,
+      "token": "besetzten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 110,
+      "token": "Golanhöhen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 111,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 112,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 113,
+      "token": "restlichen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 114,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 115,
+      "token": "Staatsgebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 116,
+      "token": "liegt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 117,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 118,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 119,
+      "token": "Gebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 120,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 121,
+      "token": "bewohnt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 122,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 123,
+      "token": "wird",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 124,
+      "token": "durch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 125,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 126,
+      "token": "syrische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 127,
+      "token": "Polizei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 128,
+      "token": "behördlich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 129,
+      "token": "überwacht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 130,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 131,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 132,
+      "token": "größte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 133,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 134,
+      "token": "bekannteste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 135,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 136,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 137,
+      "token": "diesem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 138,
+      "token": "Gebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 139,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 140,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 141,
+      "token": "zerstörte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 142,
+      "token": "Quneitra",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 143,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 144,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 145,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 146,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 147,
+      "token": "Hauptquartier",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 148,
+      "token": "befand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 149,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 150,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 151,
+      "token": "1994",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 152,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 153,
+      "token": "Damaskus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 154,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 155,
+      "token": "danach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 156,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 157,
+      "token": "Camp",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 158,
+      "token": "Faouar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 159,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 160,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 161,
+      "token": "Amret",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 162,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 163,
+      "token": "Faouar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 164,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 165,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 166,
+      "token": "Beteiligte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 167,
+      "token": "Länder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 168,
+      "token": "Truppenstellende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 169,
+      "token": "Staaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 170,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 171,
+      "token": "Stand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 172,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 173,
+      "token": "Juli",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 174,
+      "token": "2023",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 175,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 176,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 177,
+      "token": "415",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 178,
+      "token": "Soldatenhttps",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 179,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 180,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 181,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 182,
+      "token": "peacekeeping",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 183,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 184,
+      "token": "un",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 185,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 186,
+      "token": "org",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 187,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 188,
+      "token": "en",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 189,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 190,
+      "token": "mission",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 191,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 192,
+      "token": "undof",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 193,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 194,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 195,
+      "token": "2006",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 196,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 197,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 198,
+      "token": "222",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 199,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 200,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 201,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 202,
+      "token": "2019",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 203,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 204,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 205,
+      "token": "210",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 206,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 207,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 208,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 209,
+      "token": "2013",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 210,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 211,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 212,
+      "token": "147",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 213,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 214,
+      "token": "https",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 215,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 216,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 217,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 218,
+      "token": "undof",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 220,
+      "token": "unmissions",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 221,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 222,
+      "token": "org",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 223,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 224,
+      "token": "facts",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 225,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 226,
+      "token": "and",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 228,
+      "token": "figures",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 229,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 230,
+      "token": "135",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 231,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 232,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 233,
+      "token": "4",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 234,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 235,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 236,
+      "token": "4",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 237,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 238,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 239,
+      "token": "3",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 240,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 241,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 242,
+      "token": "3",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 243,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 244,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 245,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 246,
+      "token": "Soldat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 247,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 248,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 249,
+      "token": "Soldat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 250,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 251,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 252,
+      "token": "Soldat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 253,
+      "token": "Ehemalige",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 254,
+      "token": "truppenstellende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 255,
+      "token": "Staaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 256,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 257,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 258,
+      "token": "1975",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 259,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 260,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 261,
+      "token": "2006",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 262,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 263,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 264,
+      "token": "2009",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 265,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 266,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 267,
+      "token": "2013",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 268,
+      "token": ";",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 269,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 270,
+      "token": "siehe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 271,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 272,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 273,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 274,
+      "token": "Ausbatt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 275,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 276,
+      "token": "1975",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 277,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 278,
+      "token": "1979",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 279,
+      "token": "1979",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 280,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 281,
+      "token": "1993",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 282,
+      "token": "1996",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 283,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 284,
+      "token": "2013",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 285,
+      "token": "1998",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 286,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 287,
+      "token": "2008",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 288,
+      "token": "2008",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 289,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 290,
+      "token": "2013",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 291,
+      "token": "2009",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 292,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 293,
+      "token": "2014",
+      "author_id": 2,
+      "author": "TabellenBot"
+    },
+    {
+      "position": 294,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 295,
+      "token": "Stärke",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 296,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 297,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 298,
+      "token": "umfasste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 299,
+      "token": "Ende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 300,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 301,
+      "token": "2010",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 302,
+      "token": "fast",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 303,
+      "token": "1100",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 304,
+      "token": "Personen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 305,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 306,
+      "token": "davon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 307,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 308,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 309,
+      "token": "037",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 310,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 311,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 312,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 313,
+      "token": "größten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 314,
+      "token": "Truppenkontingente",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 315,
+      "token": "kamen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 316,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 317,
+      "token": "dieser",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 318,
+      "token": "Zeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 319,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 320,
+      "token": "Österreich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 321,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 322,
+      "token": "375",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 323,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 324,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 325,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 326,
+      "token": "Philippinen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 327,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 328,
+      "token": "344",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 329,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 330,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 331,
+      "token": "Indien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 332,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 333,
+      "token": "190",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 334,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 335,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 336,
+      "token": "Kroatien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 337,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 338,
+      "token": "95",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 339,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 340,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 341,
+      "token": "Force",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 342,
+      "token": "Commander",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 343,
+      "token": "Kommandierende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 344,
+      "token": "Offiziere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 345,
+      "token": "waren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 346,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 347,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 348,
+      "token": "HQ",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 349,
+      "token": "Military",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 350,
+      "token": "Staff",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 351,
+      "token": "List",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 352,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 353,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 354,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 355,
+      "token": "Nationalität",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 356,
+      "token": "Dienstgrad",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 357,
+      "token": "Name",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 358,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 359,
+      "token": "Dez",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 360,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 361,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 362,
+      "token": "BGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 363,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 364,
+      "token": "21",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 365,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 366,
+      "token": "Apr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 367,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 368,
+      "token": "1979",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 369,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 370,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 371,
+      "token": "GenMaj",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 372,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 373,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 374,
+      "token": "25",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 375,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 376,
+      "token": "Feb",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 377,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 378,
+      "token": "1981",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 379,
+      "token": "BGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 380,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 381,
+      "token": "Brig",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 382,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 383,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 384,
+      "token": "Col",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 385,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 386,
+      "token": "Obst",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 387,
+      "token": "d",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 388,
+      "token": "GstD",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 389,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 390,
+      "token": "Oberst",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 391,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 392,
+      "token": "Generalstabsdienstes",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 393,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 394,
+      "token": "30",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 395,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 396,
+      "token": "Nov",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 397,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 398,
+      "token": "1979",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 399,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 400,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 401,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 402,
+      "token": "30",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 403,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 404,
+      "token": "Nov",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 405,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 406,
+      "token": "1979",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 407,
+      "token": "interimistisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 408,
+      "token": "betraut",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 409,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 410,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 411,
+      "token": "Apr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 412,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 413,
+      "token": "1982",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 414,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 415,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 416,
+      "token": "30",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 417,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 418,
+      "token": "Jun",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 419,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 420,
+      "token": "1982",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 421,
+      "token": "Col",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 422,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 423,
+      "token": "Obst",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 424,
+      "token": "d",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 425,
+      "token": "GstD",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 426,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 427,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 428,
+      "token": "interimistisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 429,
+      "token": "betraut",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 430,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 431,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 432,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 433,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 434,
+      "token": "1985",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 435,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 436,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 437,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 438,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 439,
+      "token": "1986",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 440,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 441,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 442,
+      "token": "Sep",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 443,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 444,
+      "token": "1988",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 445,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 446,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 447,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 448,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 449,
+      "token": "Okt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 450,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 451,
+      "token": "1991",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 452,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 453,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 454,
+      "token": "GenMaj",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 455,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 456,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 457,
+      "token": "Nov",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 458,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 459,
+      "token": "1994",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 460,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 461,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 462,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 463,
+      "token": "1997",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 464,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 465,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 466,
+      "token": "Aug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 467,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 468,
+      "token": "1998",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 469,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 470,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 471,
+      "token": "Jul",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 472,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 473,
+      "token": "2000",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 474,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 475,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 476,
+      "token": "Aug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 477,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 478,
+      "token": "2003",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 479,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 480,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 481,
+      "token": "Jan",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 482,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 483,
+      "token": "2004",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 484,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 485,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 486,
+      "token": "Jan",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 487,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 488,
+      "token": "2007",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 489,
+      "token": "LtGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 490,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 491,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 492,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 493,
+      "token": "Mär",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 494,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 495,
+      "token": "2010",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 496,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 497,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 498,
+      "token": "GenMaj",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 499,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 500,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 501,
+      "token": "Aug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 502,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 503,
+      "token": "2012",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 504,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 505,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 506,
+      "token": "Januar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 507,
+      "token": "2015",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 508,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 509,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 510,
+      "token": "Februar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 511,
+      "token": "2016",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 512,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 513,
+      "token": "/",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 514,
+      "token": "LtGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 515,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 516,
+      "token": "September",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 517,
+      "token": "2017",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 518,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 519,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 520,
+      "token": "19",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 521,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 522,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 523,
+      "token": "2019",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 524,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 525,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 526,
+      "token": "verstorben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 527,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 528,
+      "token": "Einsatz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 529,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 530,
+      "token": "19",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 531,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 532,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 533,
+      "token": "2019",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 534,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 535,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 536,
+      "token": "10",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 537,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 538,
+      "token": "Juli",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 539,
+      "token": "2020",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 540,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 541,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 542,
+      "token": "interim",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 543,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 544,
+      "token": "MGen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 545,
+      "token": "Auswirkungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 546,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 547,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 548,
+      "token": "Bürgerkriegs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 549,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 550,
+      "token": "September",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 551,
+      "token": "2012",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 552,
+      "token": "ließen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 553,
+      "token": "Österreicher",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 554,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 555,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 556,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 557,
+      "token": "Truppe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 558,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 559,
+      "token": "Presseangaben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 560,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 561,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 562,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 563,
+      "token": "syrische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 564,
+      "token": "Polizei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 565,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 566,
+      "token": "Patrouille",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 567,
+      "token": "wissentlich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 568,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 569,
+      "token": "einen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 570,
+      "token": "Hinterhalt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 571,
+      "token": "fahren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 572,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 573,
+      "token": "Neun",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 574,
+      "token": "syrische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 575,
+      "token": "Polizisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 576,
+      "token": "seien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 577,
+      "token": "dabei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 578,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 579,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 580,
+      "token": "Pressebericht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 581,
+      "token": "getötet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 582,
+      "token": "worden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 583,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 584,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 585,
+      "token": "Österreicher",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 586,
+      "token": "hatten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 587,
+      "token": "offenbar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 588,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 589,
+      "token": "Video",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 590,
+      "token": "aufgenommen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 591,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 592,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 593,
+      "token": "später",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 594,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 595,
+      "token": "Presse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 596,
+      "token": "zugespielt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 597,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 598,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 599,
+      "token": "In",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 600,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 601,
+      "token": "Video",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 602,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 603,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 604,
+      "token": "sehen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 605,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 606,
+      "token": "wie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 607,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 608,
+      "token": "UNO",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 609,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 610,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 611,
+      "token": "zuvor",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 612,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 613,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 614,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 615,
+      "token": "Polizisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 616,
+      "token": "sprechen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 617,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 618,
+      "token": "sie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 619,
+      "token": "ohne",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 620,
+      "token": "Warnung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 621,
+      "token": "weiterfahren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 622,
+      "token": "lassen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 623,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 624,
+      "token": "\"",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 625,
+      "token": "Vorbeigewunken",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 626,
+      "token": "statt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 627,
+      "token": "gewarnt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 628,
+      "token": "\"",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 629,
+      "token": "Wienerzeitung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 630,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 631,
+      "token": "27",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 632,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 633,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 634,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 635,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 636,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 637,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 638,
+      "token": "österreichischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 639,
+      "token": "Verteidigungsminister",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 640,
+      "token": "Mario",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 641,
+      "token": "Kunasek",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 642,
+      "token": "eingesetzte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 643,
+      "token": "Untersuchungskommission",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 644,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 645,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 646,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 647,
+      "token": "Vorfall",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 648,
+      "token": "aufklären",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 649,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 650,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 651,
+      "token": "Frage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 652,
+      "token": "beantworten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 653,
+      "token": "sollte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 654,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 655,
+      "token": "ob",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 656,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 657,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 658,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 659,
+      "token": "ihrem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 660,
+      "token": "Auftrag",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 661,
+      "token": "entsprechend",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 662,
+      "token": "verhalten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 663,
+      "token": "haben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 664,
+      "token": "oder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 665,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 666,
+      "token": "Blutbad",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 667,
+      "token": "hätten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 668,
+      "token": "verhindern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 669,
+      "token": "müssen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 670,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 671,
+      "token": "kam",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 672,
+      "token": "allerdings",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 673,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 674,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 675,
+      "token": "Schluss",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 676,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 677,
+      "token": "dass",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 678,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 679,
+      "token": "Verhalten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 680,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 681,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 682,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 683,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 684,
+      "token": "sie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 685,
+      "token": "geltenden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 686,
+      "token": "Auftragslage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 687,
+      "token": "entsprach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 688,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 689,
+      "token": "dass",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 690,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 691,
+      "token": "Blauhelme",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 692,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 693,
+      "token": "später",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 694,
+      "token": "erschossenen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 695,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 696,
+      "token": "Polizisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 697,
+      "token": "demnach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 698,
+      "token": "nicht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 699,
+      "token": "hätten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 700,
+      "token": "warnen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 701,
+      "token": "dürfen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 702,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 703,
+      "token": "Aufgrund",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 704,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 705,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 706,
+      "token": "2011",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 707,
+      "token": "andauernden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 708,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 709,
+      "token": "Bürgerkrieges",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 710,
+      "token": "hatten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 711,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 712,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 713,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 714,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 715,
+      "token": "Einheiten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 716,
+      "token": "2016",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 717,
+      "token": "bereits",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 718,
+      "token": "größtenteils",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 719,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 720,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 721,
+      "token": "israelische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 722,
+      "token": "Linie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 723,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 724,
+      "token": "„",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 725,
+      "token": "Alpha",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 726,
+      "token": "“",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 727,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 728,
+      "token": "zurückgezogen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 729,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 730,
+      "token": "Eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 731,
+      "token": "Rückkehr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 732,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 733,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 734,
+      "token": "Pufferzone",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 735,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 736,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 737,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 738,
+      "token": "„",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 739,
+      "token": "Bravo",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 740,
+      "token": "“",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 741,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 742,
+      "token": "Linie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 743,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 744,
+      "token": "wird",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 745,
+      "token": "angestrebt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 746,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 747,
+      "token": "seitens",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 748,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 749,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 750,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 751,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 752,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 753,
+      "token": "innersyrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 754,
+      "token": "Konflikt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 755,
+      "token": "neutral",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 756,
+      "token": "verhält",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 757,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 758,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 759,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 760,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 761,
+      "token": "Regierung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 762,
+      "token": "unterstützt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 763,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 764,
+      "token": "Anfang",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 765,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 766,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 767,
+      "token": "begannen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 768,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 769,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 770,
+      "token": "Beobachtungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 771,
+      "token": "syrische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 772,
+      "token": "Regierungstruppen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 773,
+      "token": "schwere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 774,
+      "token": "Waffen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 775,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 776,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 777,
+      "token": "entmilitarisierte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 778,
+      "token": "Zone",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 779,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 780,
+      "token": "verlegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 781,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 782,
+      "token": "Panzer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 783,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 784,
+      "token": "Artillerie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 785,
+      "token": "seien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 786,
+      "token": "demnach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 787,
+      "token": "zusammengezogen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 788,
+      "token": "worden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 789,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 790,
+      "token": "um",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 791,
+      "token": "Rebellen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 792,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 793,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 794,
+      "token": "syrischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 795,
+      "token": "Südgrenze",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 796,
+      "token": "anzugreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 797,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 798,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 799,
+      "token": "noch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 800,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 801,
+      "token": "Golan",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 802,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 803,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 804,
+      "token": "Darʿā",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 805,
+      "token": "Gebiete",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 806,
+      "token": "halten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 807,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 808,
+      "token": "Michael",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 809,
+      "token": "Bachner",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 810,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 811,
+      "token": "\"",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 812,
+      "token": "Assad",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 813,
+      "token": "regime",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 814,
+      "token": "places",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 815,
+      "token": "tanks",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 816,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 817,
+      "token": "artillery",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 818,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 819,
+      "token": "buffer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 820,
+      "token": "zone",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 821,
+      "token": "with",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 822,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 823,
+      "token": "\"",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 824,
+      "token": "Times",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 825,
+      "token": "of",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 826,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 827,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 828,
+      "token": "5",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 829,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 830,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 831,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 832,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 833,
+      "token": "Seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 834,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 835,
+      "token": "2",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 836,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 837,
+      "token": "August",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 838,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 839,
+      "token": "sind",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 840,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 841,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 842,
+      "token": "Pufferzone",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 843,
+      "token": "erstmals",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 844,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 845,
+      "token": "vier",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 846,
+      "token": "Jahren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 847,
+      "token": "wieder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 848,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 849,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 850,
+      "token": "UN",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 851,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 852,
+      "token": "Friedenstruppen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 853,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 854,
+      "token": "Einsatz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 855,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 856,
+      "token": "Russland",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 857,
+      "token": "hat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 858,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 859,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 860,
+      "token": "Region",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 861,
+      "token": "zudem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 862,
+      "token": "acht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 863,
+      "token": "Beobachtungsposten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 864,
+      "token": "errichtet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 865,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 866,
+      "token": "UN",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 867,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 868,
+      "token": "Friedenstruppen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 869,
+      "token": "patrouillieren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 870,
+      "token": "wieder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 871,
+      "token": "In",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 872,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 873,
+      "token": "Israelnetz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 874,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 875,
+      "token": "de",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 876,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 877,
+      "token": "3",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 878,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 879,
+      "token": "August",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 880,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 881,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 882,
+      "token": "abgerufen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 883,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 884,
+      "token": "6",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 885,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 886,
+      "token": "August",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 887,
+      "token": "2018",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 888,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 889,
+      "token": "Literatur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 890,
+      "token": "Erwin",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 891,
+      "token": "A",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 892,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 893,
+      "token": "Schmidl",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 894,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 895,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 896,
+      "token": "Dienste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 897,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 898,
+      "token": "Friedens",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 899,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 900,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 901,
+      "token": "österreichische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 902,
+      "token": "Teilnahme",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 903,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 904,
+      "token": "Friedensoperationen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 905,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 906,
+      "token": "1960",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 907,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 908,
+      "token": "austria",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 909,
+      "token": "medien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 910,
+      "token": "service",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 911,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 912,
+      "token": "Graz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 913,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 914,
+      "token": "2001",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 915,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 916,
+      "token": "ISBN",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 917,
+      "token": "3",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 918,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 919,
+      "token": "85333",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 920,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 921,
+      "token": "066",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 922,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 923,
+      "token": "5",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 924,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 925,
+      "token": "S",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 926,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 927,
+      "token": "43",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 928,
+      "token": "ff",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 929,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 930,
+      "token": "Onlineversion",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 931,
+      "token": "Weblinks",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 932,
+      "token": "Offizielle",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 933,
+      "token": "UNDOF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 934,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 935,
+      "token": "Website",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 936,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 937,
+      "token": "englisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 938,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 939,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 940,
+      "token": "Hintergründen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 941,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 942,
+      "token": "Fakten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 943,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 944,
+      "token": "Karten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 945,
+      "token": "usw",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 946,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 947,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 948,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 949,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 950,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 951,
+      "token": "UN",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 952,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 953,
+      "token": "Mission",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 954,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 955,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 956,
+      "token": "UN",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 957,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 958,
+      "token": "Nahen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 959,
+      "token": "Osten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 960,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 961,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 962,
+      "token": "Konflikt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 963,
+      "token": "um",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 964,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 965,
+      "token": "Golanhöhen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 966,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 967,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 968,
+      "token": "Gouvernement",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 969,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 970,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 971,
+      "token": "Quneitra",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 972,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 973,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 974,
+      "token": "Gegründet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 975,
+      "token": "1974",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    }
+  ]
+}

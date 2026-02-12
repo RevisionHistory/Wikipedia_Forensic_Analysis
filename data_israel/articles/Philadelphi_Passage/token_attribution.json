@@ -1,0 +1,7511 @@
+{
+  "total_tokens": 1251,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "mini",
+      "author_id": 1,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 1,
+      "token": "|",
+      "author_id": 10,
+      "author": "Pedalito"
+    },
+    {
+      "position": 2,
+      "token": "hochkant",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 3,
+      "token": "=",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 4,
+      "token": "1",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 5,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 6,
+      "token": "2",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 7,
+      "token": "|",
+      "author_id": 10,
+      "author": "Pedalito"
+    },
+    {
+      "position": 8,
+      "token": "Israelische",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 9,
+      "token": "Militär",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 10,
+      "token": "-",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 11,
+      "token": "Korridore",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 12,
+      "token": ".",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 13,
+      "token": "Der",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 14,
+      "token": "Philadelphi",
+      "author_id": 10,
+      "author": "Pedalito"
+    },
+    {
+      "position": 15,
+      "token": "-",
+      "author_id": 10,
+      "author": "Pedalito"
+    },
+    {
+      "position": 16,
+      "token": "Korridor",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 17,
+      "token": "liegt",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 18,
+      "token": "an",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 19,
+      "token": "der",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 20,
+      "token": "Grenze",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 21,
+      "token": "zu",
+      "author_id": 29,
+      "author": "Willi P"
+    },
+    {
+      "position": 22,
+      "token": "Ägypten",
+      "author_id": 10,
+      "author": "Pedalito"
+    },
+    {
+      "position": 23,
+      "token": "Die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 24,
+      "token": "Philadelphi",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 25,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 26,
+      "token": "Passage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 27,
+      "token": "(",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 28,
+      "token": "ציר",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 29,
+      "token": "פילדלפי",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 30,
+      "token": ";",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 31,
+      "token": "محور",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 32,
+      "token": "صلاح",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 33,
+      "token": "الدين",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 34,
+      "token": ")",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 35,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 36,
+      "token": "auch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 37,
+      "token": "als",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 38,
+      "token": "Philadelphi",
+      "author_id": 12,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 39,
+      "token": "-",
+      "author_id": 12,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 40,
+      "token": "Korridor",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 41,
+      "token": "oder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 42,
+      "token": "Philadelphi",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 43,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 44,
+      "token": "Route",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 45,
+      "token": "bezeichnet",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 46,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 47,
+      "token": "ist",
+      "author_id": 12,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 48,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "Codename",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 50,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 51,
+      "token": "Israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 52,
+      "token": "Verteidigungsstreitkräfte",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 53,
+      "token": "(",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 54,
+      "token": "IDF",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 55,
+      "token": ")",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 56,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 57,
+      "token": "eine",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 58,
+      "token": "14",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 59,
+      "token": "Kilometer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 60,
+      "token": "lange",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 61,
+      "token": "Sicherheitszone",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 62,
+      "token": "zwischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 63,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 64,
+      "token": "ägyptischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 65,
+      "token": "Grenze",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 66,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 67,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 68,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 69,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 70,
+      "token": "Sie",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 71,
+      "token": "wurde",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 72,
+      "token": "1967",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 73,
+      "token": "während",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 74,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 75,
+      "token": "Besatzung",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 76,
+      "token": "Gazas",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 77,
+      "token": "nach",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 78,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 79,
+      "token": "Sechstagekrieg",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 80,
+      "token": "eingerichtet",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 81,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 82,
+      "token": "diente",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 83,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 84,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 85,
+      "token": "Armee",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 86,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 87,
+      "token": "gesicherter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 88,
+      "token": "Patrouillenweg",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 89,
+      "token": "zwischen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 90,
+      "token": "dem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 91,
+      "token": "Territorium",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 92,
+      "token": "Israels",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 93,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 94,
+      "token": "dem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 95,
+      "token": "Mittelmeer",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 96,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 97,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 98,
+      "token": "Oslo",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 99,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 100,
+      "token": "Abkommen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 101,
+      "token": "mit",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 102,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 103,
+      "token": "Palästinensischen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 104,
+      "token": "Befreiungsorganisation",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 105,
+      "token": "(",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 106,
+      "token": "PLO",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 107,
+      "token": ")",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 108,
+      "token": "gaben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 109,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 110,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 111,
+      "token": "Recht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 112,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 113,
+      "token": "militärischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 114,
+      "token": "Kontrolle",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 115,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 116,
+      "token": "Passage",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 117,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 118,
+      "token": "Beim",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 119,
+      "token": "Rückzug",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 120,
+      "token": "aus",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 121,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 122,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 123,
+      "token": "im",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 124,
+      "token": "Jahr",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 125,
+      "token": "2005",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 126,
+      "token": "gab",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 127,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 128,
+      "token": "dieses",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 129,
+      "token": "an",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 130,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 131,
+      "token": "ab",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 132,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 133,
+      "token": "Von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 134,
+      "token": "diesem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 135,
+      "token": "Zeitpunkt",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 136,
+      "token": "an",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 137,
+      "token": "verlief",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 138,
+      "token": "hier",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 139,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 140,
+      "token": "einzige",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 141,
+      "token": "Grenze",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 142,
+      "token": "des",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 143,
+      "token": "Gazastreifens",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 144,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 145,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 146,
+      "token": "nicht",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 147,
+      "token": "direkt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 148,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 149,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 150,
+      "token": "kontrolliert",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 151,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 152,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 153,
+      "token": "Es",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 154,
+      "token": "kam",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 155,
+      "token": "in",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 156,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 157,
+      "token": "Folge",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 158,
+      "token": "zu",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 159,
+      "token": "einem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 160,
+      "token": "massiven",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 161,
+      "token": "Ausbau",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 162,
+      "token": "des",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 163,
+      "token": "Tunnelsystems",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 164,
+      "token": "in",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 165,
+      "token": "Gaza",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 166,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 167,
+      "token": "welches",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 168,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 169,
+      "token": "Passage",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 170,
+      "token": "untertunnelte",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 171,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 172,
+      "token": "durch",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 173,
+      "token": "das",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 174,
+      "token": "unter",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 175,
+      "token": "anderem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 176,
+      "token": "Güter",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 177,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 178,
+      "token": "Waffen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 179,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 180,
+      "token": "Menschen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 181,
+      "token": "geschmuggelt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 182,
+      "token": "wurden",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 183,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 184,
+      "token": "Infolge",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 185,
+      "token": "des",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 186,
+      "token": "innerpalästinensischen",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 187,
+      "token": "Konflikts",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 188,
+      "token": "um",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 189,
+      "token": "Gaza",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 190,
+      "token": "im",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 191,
+      "token": "Juni",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 192,
+      "token": "2007",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 193,
+      "token": "verfügte",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 194,
+      "token": "Ägypten",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 195,
+      "token": "noch",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 196,
+      "token": "vor",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 197,
+      "token": "der",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 198,
+      "token": "Machtübernahme",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 199,
+      "token": "der",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 200,
+      "token": "Hamas",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 201,
+      "token": "im",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 202,
+      "token": "Gazastreifen",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 203,
+      "token": "die",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 204,
+      "token": "permanente",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 205,
+      "token": "Schließung",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 206,
+      "token": "des",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 207,
+      "token": "Grenzübergangs",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 208,
+      "token": ".",
+      "author_id": 22,
+      "author": "Wolle1303"
+    },
+    {
+      "position": 209,
+      "token": "Ende",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 210,
+      "token": "Mai",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 211,
+      "token": "2024",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 212,
+      "token": "gewann",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 213,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 214,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 215,
+      "token": "Gazakrieg",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 216,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 217,
+      "token": "militärische",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 218,
+      "token": "Kontrolle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 219,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 220,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 221,
+      "token": "Passage",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 222,
+      "token": "zurück",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 223,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 224,
+      "token": "Bis",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 225,
+      "token": "heute",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 226,
+      "token": "ist",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 227,
+      "token": "sie",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 228,
+      "token": "weitgehend",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 229,
+      "token": "frei",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 230,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 231,
+      "token": "Gebäuden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 232,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 233,
+      "token": "Der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 234,
+      "token": "einzige",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 235,
+      "token": "offizielle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 236,
+      "token": "Grenzübergang",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 237,
+      "token": "zwischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 238,
+      "token": "Gaza",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 239,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 240,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 241,
+      "token": ",",
+      "author_id": 1,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 242,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 243,
+      "token": "durch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 244,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 245,
+      "token": "Philadelphi",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 246,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 247,
+      "token": "Passage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 248,
+      "token": "führte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 249,
+      "token": ",",
+      "author_id": 1,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 250,
+      "token": "war",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 251,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 252,
+      "token": "Grenzübergang",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 253,
+      "token": "Rafah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 254,
+      "token": ".",
+      "author_id": 1,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 255,
+      "token": "Bezeichnung",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 256,
+      "token": "Philadelphi",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 257,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 258,
+      "token": "ein",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 259,
+      "token": "israelisches",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 260,
+      "token": "Codewort",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 261,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 262,
+      "token": "dem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 263,
+      "token": "keine",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 264,
+      "token": "historische",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 265,
+      "token": "oder",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 266,
+      "token": "geografische",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 267,
+      "token": "Bezeichnung",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 268,
+      "token": "zugrunde",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 269,
+      "token": "liegt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 270,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 271,
+      "token": "FACTBOX",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 272,
+      "token": "-",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 273,
+      "token": "The",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 274,
+      "token": "Gaza",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 275,
+      "token": "-",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 276,
+      "token": "Egypt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 277,
+      "token": "border",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 278,
+      "token": "corridor",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 279,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 280,
+      "token": "Reuters",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 281,
+      "token": "am",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 282,
+      "token": "12",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 283,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 284,
+      "token": "Januar",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 285,
+      "token": "2009",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 286,
+      "token": "Philadelphia",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 287,
+      "token": "ist",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 288,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 289,
+      "token": "antike",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 290,
+      "token": "griechische",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 291,
+      "token": "Name",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 292,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 293,
+      "token": "Amman",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 294,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 295,
+      "token": "Die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 296,
+      "token": "arabische",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 297,
+      "token": "Bezeichnung",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 298,
+      "token": "„",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 299,
+      "token": "Mihwar",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 300,
+      "token": "Salah",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 301,
+      "token": "al",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 302,
+      "token": "-",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 303,
+      "token": "Din",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 304,
+      "token": "“",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 305,
+      "token": "(",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 306,
+      "token": "Saladin",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 307,
+      "token": "-",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 308,
+      "token": "Achse",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 309,
+      "token": ")",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 310,
+      "token": "bezieht",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 311,
+      "token": "sich",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 312,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 313,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 314,
+      "token": "Hauptstraße",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 315,
+      "token": "des",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 316,
+      "token": "Gazastreifens",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 317,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 318,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 319,
+      "token": "Saladinstraße",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 320,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 321,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 322,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 323,
+      "token": "Nordosten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 324,
+      "token": "bis",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 325,
+      "token": "nach",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 326,
+      "token": "Ägypten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 327,
+      "token": "führt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 328,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 329,
+      "token": "Kontrolle",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 330,
+      "token": "durch",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 331,
+      "token": "Israel",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 332,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 333,
+      "token": "Philadelphi",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 334,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 335,
+      "token": "Passage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 336,
+      "token": "ist",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 337,
+      "token": "14",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 338,
+      "token": "Kilometer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 339,
+      "token": "lang",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 340,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 341,
+      "token": "an",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 342,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 343,
+      "token": "schmalsten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 344,
+      "token": "Stelle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 345,
+      "token": "etwa",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 346,
+      "token": "100",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 347,
+      "token": "Meter",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 348,
+      "token": "breit",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 349,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 350,
+      "token": "Ursprünglich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 351,
+      "token": "bestand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 352,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 353,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 354,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 355,
+      "token": "Israelis",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 356,
+      "token": "errichtete",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 357,
+      "token": "Sicherheitszone",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 358,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 359,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 360,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 361,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 362,
+      "token": "Seite",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 363,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 364,
+      "token": "mehreren",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 365,
+      "token": "Metern",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 366,
+      "token": "hohen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 367,
+      "token": "Stahlträgern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 368,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 369,
+      "token": "Betonfundamenten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 370,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 371,
+      "token": "Beobachtungs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 372,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 373,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 374,
+      "token": "Gefechtskanzeln",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 375,
+      "token": "sowie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 376,
+      "token": "einer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 377,
+      "token": "Fahrstraße",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 378,
+      "token": "zwischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 379,
+      "token": "dieser",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 380,
+      "token": "Stahlmauer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 381,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 382,
+      "token": "einem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 383,
+      "token": "weiteren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 384,
+      "token": "Zaun",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 385,
+      "token": "unmittelbar",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 386,
+      "token": "an",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 387,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 388,
+      "token": "ägyptischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 389,
+      "token": "Staatsgrenze",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 390,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 391,
+      "token": "Auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 392,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 393,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 394,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 395,
+      "token": "Seite",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 396,
+      "token": "schließt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 397,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 398,
+      "token": "daran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 399,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 400,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 401,
+      "token": "Hindernissen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 402,
+      "token": "wie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 403,
+      "token": "Bäumen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 404,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 405,
+      "token": "Häusern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 406,
+      "token": "leergeräumter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 407,
+      "token": "weiterer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 408,
+      "token": "Landstreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 409,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 410,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 411,
+      "token": "Nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 412,
+      "token": "Informationen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 413,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 414,
+      "token": "NGO",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 415,
+      "token": "Human",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 416,
+      "token": "Rights",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 417,
+      "token": "Watch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 418,
+      "token": "wurden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 419,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 420,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 421,
+      "token": "insgesamt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 422,
+      "token": "rund",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 423,
+      "token": "1600",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 424,
+      "token": "palästinensische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 425,
+      "token": "Häuser",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 426,
+      "token": "zerstört",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 427,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 428,
+      "token": "um",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 429,
+      "token": "die",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 430,
+      "token": "Philadelphi",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 431,
+      "token": "-",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 432,
+      "token": "Passage",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 433,
+      "token": "gemäß",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 434,
+      "token": "den",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 435,
+      "token": "Oslo",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 436,
+      "token": "-",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 437,
+      "token": "Abkommen",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 438,
+      "token": "militärisch",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 439,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 440,
+      "token": "kontrollieren",
+      "author_id": 8,
+      "author": "2A01:5241:345:E600:C4C8:57B7:E20D:1181"
+    },
+    {
+      "position": 441,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 442,
+      "token": "Die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 443,
+      "token": "Passage",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 444,
+      "token": "teilt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 445,
+      "token": "die",
+      "author_id": 23,
+      "author": "Elutz"
+    },
+    {
+      "position": 446,
+      "token": "Stadt",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 447,
+      "token": "Rafah",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 448,
+      "token": "in",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 449,
+      "token": "einen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 450,
+      "token": "palästinensischen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 451,
+      "token": "Teil",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 452,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 453,
+      "token": "einen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 454,
+      "token": "ägyptischen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 455,
+      "token": "Teil",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 456,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 457,
+      "token": "In",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 458,
+      "token": "Rafah",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 459,
+      "token": "befindet",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 460,
+      "token": "sich",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 461,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 462,
+      "token": "einzige",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 463,
+      "token": "Grenzübergang",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 464,
+      "token": "zwischen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 465,
+      "token": "Ägypten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 466,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 467,
+      "token": "Gaza",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 468,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 469,
+      "token": "Entsprechend",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 470,
+      "token": "Israels",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 471,
+      "token": "einseitigen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 472,
+      "token": "Abkoppelungsplan",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 473,
+      "token": "aus",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 474,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 475,
+      "token": "Jahr",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 476,
+      "token": "2004",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 477,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 478,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 479,
+      "token": "auch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 480,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 481,
+      "token": "Abzug",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 482,
+      "token": "aus",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 483,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 484,
+      "token": "seit",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 485,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 486,
+      "token": "Sechstagekrieg",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 487,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 488,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 489,
+      "token": "besetzten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 490,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 491,
+      "token": "vorsah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 492,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 493,
+      "token": "zogen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 494,
+      "token": "sich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 495,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 496,
+      "token": "IDF",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 497,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 498,
+      "token": "Jahr",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 499,
+      "token": "2005",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 500,
+      "token": "auch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 501,
+      "token": "aus",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 502,
+      "token": "der",
+      "author_id": 25,
+      "author": "Feierfrosch"
+    },
+    {
+      "position": 503,
+      "token": "Philadelphi",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 504,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 505,
+      "token": "Passage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 506,
+      "token": "zurück",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 507,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 508,
+      "token": "Vor",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 509,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 510,
+      "token": "Rückzug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 511,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 512,
+      "token": "Israelis",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 513,
+      "token": "aus",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 514,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 515,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 516,
+      "token": "gab",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 517,
+      "token": "es",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 518,
+      "token": "verschiedene",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 519,
+      "token": "Überlegungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 520,
+      "token": "über",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 521,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 522,
+      "token": "weitere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 523,
+      "token": "Kontrolle",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 524,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 525,
+      "token": "Passage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 526,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 527,
+      "token": "Ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 528,
+      "token": "Verbleib",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 529,
+      "token": "des",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 530,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 531,
+      "token": "Militärs",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 532,
+      "token": "erforderte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 533,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 534,
+      "token": "größere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 535,
+      "token": "Sicherheitszone",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 536,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 537,
+      "token": "Ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 538,
+      "token": "Plan",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 539,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 540,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 541,
+      "token": "einen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 542,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 543,
+      "token": "Mittelmeer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 544,
+      "token": "gespeisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 545,
+      "token": "Kanal",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 546,
+      "token": "anzulegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 547,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 548,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 549,
+      "token": "gegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 550,
+      "token": "Angriffe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 551,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 552,
+      "token": "Tunnel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 553,
+      "token": "schützen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 554,
+      "token": "sollte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 555,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 556,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 557,
+      "token": "erforderliche",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 558,
+      "token": "Breite",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 559,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 560,
+      "token": "130",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 561,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 562,
+      "token": "290",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 563,
+      "token": "m",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 564,
+      "token": "hätte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 565,
+      "token": "aber",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 566,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 567,
+      "token": "Abriss",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 568,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 569,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 570,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 571,
+      "token": "500",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 572,
+      "token": "Häusern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 573,
+      "token": "erfordert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 574,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 575,
+      "token": "IDF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 576,
+      "token": "freezes",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 577,
+      "token": "plans",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 578,
+      "token": "for",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 579,
+      "token": "Philadelphi",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 580,
+      "token": "channel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 581,
+      "token": "Ha",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 582,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 583,
+      "token": "Aretz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 584,
+      "token": "Schlussendlich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 585,
+      "token": "beschloss",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 586,
+      "token": "die",
+      "author_id": 7,
+      "author": "MoserB"
+    },
+    {
+      "position": 587,
+      "token": "israelische",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 588,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "MoserB"
+    },
+    {
+      "position": 589,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 590,
+      "token": "ihr",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 591,
+      "token": "Militär",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 592,
+      "token": "gänzlich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 593,
+      "token": "aus",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 594,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 595,
+      "token": "Philadelphi",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 596,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 597,
+      "token": "Passage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 598,
+      "token": "zurückzuziehen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 599,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 600,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 601,
+      "token": "Grenzkontrolle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 602,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 603,
+      "token": "ägyptischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 604,
+      "token": "Armee",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 605,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 606,
+      "token": "überlassen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 607,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 608,
+      "token": "In",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 609,
+      "token": "Rafah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 610,
+      "token": "waren",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 611,
+      "token": "in",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 612,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 613,
+      "token": "Zeit",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 614,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 615,
+      "token": "israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 616,
+      "token": "Besatzung",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 617,
+      "token": "(",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 618,
+      "token": "1967",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 619,
+      "token": "–",
+      "author_id": 21,
+      "author": "Aka"
+    },
+    {
+      "position": 620,
+      "token": "2005",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 621,
+      "token": ")",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 622,
+      "token": "vier",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 623,
+      "token": "Gruppen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 624,
+      "token": "palästinensischer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 625,
+      "token": "Paramilitärs",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 626,
+      "token": "stationiert",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 627,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 628,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 629,
+      "token": "jeweils",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 630,
+      "token": "einer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 631,
+      "token": "anderen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 632,
+      "token": "politischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 633,
+      "token": "Organisation",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 634,
+      "token": "angehörten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 635,
+      "token": ":",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 636,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 637,
+      "token": "al",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 638,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 639,
+      "token": "Quds",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 640,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 641,
+      "token": "Brigaden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 642,
+      "token": "(",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 643,
+      "token": "Islamischer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 644,
+      "token": "Dschihad",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 645,
+      "token": "in",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 646,
+      "token": "Palästina",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 647,
+      "token": ")",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 648,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 649,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 650,
+      "token": "'",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 651,
+      "token": "Izz",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 652,
+      "token": "al",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 653,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 654,
+      "token": "Din",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 655,
+      "token": "Qassam",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 656,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 657,
+      "token": "Brigaden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 658,
+      "token": "(",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 659,
+      "token": "Hamas",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 660,
+      "token": ")",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 661,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 662,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 663,
+      "token": "al",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 664,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 665,
+      "token": "Aqsa",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 666,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 667,
+      "token": "Märtyrerbrigaden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 668,
+      "token": "(",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 669,
+      "token": "Fatah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 670,
+      "token": ")",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 671,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 672,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 673,
+      "token": "Nasser",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 674,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 675,
+      "token": "Salah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 676,
+      "token": "al",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 677,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 678,
+      "token": "Din",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 679,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 680,
+      "token": "Brigaden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 681,
+      "token": "(",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 682,
+      "token": "Volkswiderstandskomitee",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 683,
+      "token": ")",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 684,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 685,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 686,
+      "token": "als",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 687,
+      "token": "gemeinsames",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 688,
+      "token": "Ziel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 689,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 690,
+      "token": "Beendigung",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 691,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 692,
+      "token": "israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 693,
+      "token": "Besetzung",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 694,
+      "token": "des",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 695,
+      "token": "Gazastreifens",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 696,
+      "token": "einte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 697,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 698,
+      "token": "Kontrolle",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 699,
+      "token": "durch",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 700,
+      "token": "Ägypten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 701,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 702,
+      "token": "hatte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 703,
+      "token": "seit",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 704,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 705,
+      "token": "israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 706,
+      "token": "Rückzug",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 707,
+      "token": "2005",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 708,
+      "token": "faktisch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 709,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 710,
+      "token": "Kontrolle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 711,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 712,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 713,
+      "token": "Philadelphi",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 714,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 715,
+      "token": "Passage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 716,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 717,
+      "token": "Die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 718,
+      "token": "Bedingung",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 719,
+      "token": "Israels",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 720,
+      "token": "für",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 721,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 722,
+      "token": "Übergabe",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 723,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 724,
+      "token": "Kontrolle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 725,
+      "token": "des",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 726,
+      "token": "Grenzstreifenens",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 727,
+      "token": "zwischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 728,
+      "token": "Gaza",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 729,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 730,
+      "token": "Ägypten",
+      "author_id": 24,
+      "author": "2A02:8388:4003:1900:6840:888E:882B:F7F3"
+    },
+    {
+      "position": 731,
+      "token": "war",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 732,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 733,
+      "token": "dass",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 734,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 735,
+      "token": "effektiv",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 736,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 737,
+      "token": "Schmuggel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 738,
+      "token": "in",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 739,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 740,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 741,
+      "token": "verhindert",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 742,
+      "token": "bzw",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 743,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 744,
+      "token": "bekämpft",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 745,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 746,
+      "token": "Wie",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 747,
+      "token": "Stephan",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 748,
+      "token": "Roll",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 749,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 750,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 751,
+      "token": "Stiftung",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 752,
+      "token": "Wissenschaft",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 753,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 754,
+      "token": "Politik",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 755,
+      "token": "gegenüber",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 756,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 757,
+      "token": "ARD",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 758,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 759,
+      "token": "Tagesschau",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 760,
+      "token": "erklärte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 761,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 762,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 763,
+      "token": "das",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 764,
+      "token": "Schmuggelgeschäft",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 765,
+      "token": "–",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 766,
+      "token": "insbesondere",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 767,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 768,
+      "token": "Schmuggel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 769,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 770,
+      "token": "Waffen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 771,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 772,
+      "token": "Munition",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 773,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 774,
+      "token": "anderen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 775,
+      "token": "militärisch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 776,
+      "token": "verwendbaren",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 777,
+      "token": "Gütern",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 778,
+      "token": "–",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 779,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 780,
+      "token": "ägyptischer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 781,
+      "token": "Seite",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 782,
+      "token": "nicht",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 783,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 784,
+      "token": "ausreichenden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 785,
+      "token": "Maß",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 786,
+      "token": "gestoppt",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 787,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 788,
+      "token": "Letztendlich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 789,
+      "token": "könnte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 790,
+      "token": "das",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 791,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 792,
+      "token": "ägyptischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 793,
+      "token": "Grenzschützern",
+      "author_id": 28,
+      "author": "2A01:599:625:C4B8:984A:DF1C:DB52:6A82"
+    },
+    {
+      "position": 794,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 795,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 796,
+      "token": "vorgeworfene",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 797,
+      "token": "Versagen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 798,
+      "token": "Mitschuld",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 799,
+      "token": "am",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 800,
+      "token": "Erstarken",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 801,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 802,
+      "token": "Hamas",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 803,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 804,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 805,
+      "token": "gewesen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 806,
+      "token": "sein",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 807,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 808,
+      "token": "Zwei",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 809,
+      "token": "Vorwürfe",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 810,
+      "token": ",",
+      "author_id": 28,
+      "author": "2A01:599:625:C4B8:984A:DF1C:DB52:6A82"
+    },
+    {
+      "position": 811,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 812,
+      "token": "letztendlich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 813,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 814,
+      "token": "kriegsauslösenden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 815,
+      "token": "Terrorüberfall",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 816,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 817,
+      "token": "Hamas",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 818,
+      "token": "auf",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 819,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 820,
+      "token": "am",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 821,
+      "token": "7",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 822,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 823,
+      "token": "Oktober",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 824,
+      "token": "2023",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 825,
+      "token": "begünstigt",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 826,
+      "token": "oder",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 827,
+      "token": "sogar",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 828,
+      "token": "erst",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 829,
+      "token": "möglich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 830,
+      "token": "gemacht",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 831,
+      "token": "haben",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 832,
+      "token": ",",
+      "author_id": 28,
+      "author": "2A01:599:625:C4B8:984A:DF1C:DB52:6A82"
+    },
+    {
+      "position": 833,
+      "token": "stehen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 834,
+      "token": "dabei",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 835,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 836,
+      "token": "Raum",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 837,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 838,
+      "token": "„",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 839,
+      "token": "Erstens",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 840,
+      "token": ":",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 841,
+      "token": "Dass",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 842,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 843,
+      "token": "Hamas",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 844,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 845,
+      "token": "Tunnel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 846,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 847,
+      "token": "Schmuggel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 848,
+      "token": "fortsetzen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 849,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 850,
+      "token": "sogar",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 851,
+      "token": "ausbauen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 852,
+      "token": "konnte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 853,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 854,
+      "token": "Zweitens",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 855,
+      "token": ":",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 856,
+      "token": "Dass",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 857,
+      "token": "auch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 858,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 859,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 860,
+      "token": "oberirdischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 861,
+      "token": "Grenzverkehr",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 862,
+      "token": "am",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 863,
+      "token": "Grenzübergang",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 864,
+      "token": "Rafah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 865,
+      "token": "militärische",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 866,
+      "token": "Güter",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 867,
+      "token": "in",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 868,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 869,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 870,
+      "token": "gelangen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 871,
+      "token": "konnten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 872,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 873,
+      "token": "“",
+      "author_id": 21,
+      "author": "Aka"
+    },
+    {
+      "position": 874,
+      "token": "Im",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 875,
+      "token": "Zuge",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 876,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 877,
+      "token": "Übergabe",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 878,
+      "token": "2005",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 879,
+      "token": "erlaubte",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 880,
+      "token": "Israel",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 881,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 882,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 883,
+      "token": "zusätzliche",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 884,
+      "token": "Stationierung",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 885,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 886,
+      "token": "750",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 887,
+      "token": "ägyptischen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 888,
+      "token": "Soldaten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 889,
+      "token": "in",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 890,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 891,
+      "token": "laut",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 892,
+      "token": "Israelisch",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 893,
+      "token": "-",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 894,
+      "token": "ägyptischem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 895,
+      "token": "Friedensvertrag",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 896,
+      "token": "entmilitarisierten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 897,
+      "token": "Zone",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 898,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 899,
+      "token": "Ägypten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 900,
+      "token": "begann",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 901,
+      "token": "Anfang",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 902,
+      "token": "des",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 903,
+      "token": "Jahres",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 904,
+      "token": "2008",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 905,
+      "token": "mit",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 906,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 907,
+      "token": "Errichtung",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 908,
+      "token": "einer",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 909,
+      "token": "3",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 910,
+      "token": "m",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 911,
+      "token": "hohen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 912,
+      "token": "Sperrmauer",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 913,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 914,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 915,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 916,
+      "token": "einer",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 917,
+      "token": "Teilstrecke",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 918,
+      "token": "des",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 919,
+      "token": "Grenzverlaufs",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 920,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 921,
+      "token": "bisherigen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 922,
+      "token": "Stacheldrahtsperranlagen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 923,
+      "token": "ersetzen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 924,
+      "token": "sollte",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 925,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 926,
+      "token": "Am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 927,
+      "token": "23",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 928,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 929,
+      "token": "Januar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 930,
+      "token": "2008",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 931,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 932,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 933,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 934,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 935,
+      "token": "errichtete",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 936,
+      "token": "Beton",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 937,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 938,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 939,
+      "token": "Stahlwall",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 940,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 941,
+      "token": "militanten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 942,
+      "token": "Palästinensern",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 943,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 944,
+      "token": "mehreren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 945,
+      "token": "Stellen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 946,
+      "token": "gesprengt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 947,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 948,
+      "token": "Während",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 949,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 950,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 951,
+      "token": "Blockade",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 952,
+      "token": "Gazas",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 953,
+      "token": "knapp",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 954,
+      "token": "gewordene",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 955,
+      "token": "Güter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 956,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 957,
+      "token": "darunter",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 958,
+      "token": "auch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 959,
+      "token": "solche",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 960,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 961,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 962,
+      "token": "militärisch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 963,
+      "token": "nutzbar",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 964,
+      "token": "waren",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 965,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 966,
+      "token": "konnten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 967,
+      "token": "nun",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 968,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 969,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 970,
+      "token": "Palästinensern",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 971,
+      "token": "ungehindert",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 972,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 973,
+      "token": "Ägypten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 974,
+      "token": "eingekauft",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 975,
+      "token": "werden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 976,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 977,
+      "token": "Tunnelbau",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 978,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 979,
+      "token": "Schmuggel",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 980,
+      "token": "mini",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 981,
+      "token": "|",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 982,
+      "token": "hochkant",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 983,
+      "token": "=",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 984,
+      "token": "1",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 985,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 986,
+      "token": "2",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 987,
+      "token": "|",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 988,
+      "token": "Schmuggeltunnel",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 989,
+      "token": "in",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 990,
+      "token": "Rafah",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 991,
+      "token": "Der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 992,
+      "token": "Hauptzweck",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 993,
+      "token": "der",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 994,
+      "token": "Passage",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 995,
+      "token": "war",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 996,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 997,
+      "token": "Verhinderung",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 998,
+      "token": "des",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 999,
+      "token": "Schmuggels",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1000,
+      "token": "(",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1001,
+      "token": "etwa",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1002,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1003,
+      "token": "Waffen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1004,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1005,
+      "token": "Munition",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1006,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1007,
+      "token": "Zigaretten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1008,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1009,
+      "token": "Drogen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1010,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1011,
+      "token": "Banknoten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1012,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1013,
+      "token": "Personen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1014,
+      "token": ")",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1015,
+      "token": "zwischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1016,
+      "token": "Ägypten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1017,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1018,
+      "token": "dem",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1019,
+      "token": "Gazastreifen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1020,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1021,
+      "token": "Die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1022,
+      "token": "Palästinenser",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1023,
+      "token": "bauten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1024,
+      "token": "zahlreiche",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1025,
+      "token": "Tunnel",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1026,
+      "token": ",",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1027,
+      "token": "welche",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1028,
+      "token": "die",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1029,
+      "token": "auf",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1030,
+      "token": "einer",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1031,
+      "token": "Länge",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1032,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1033,
+      "token": "4",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1034,
+      "token": "km",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1035,
+      "token": "getrennten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1036,
+      "token": "Stadtteile",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1037,
+      "token": "verbanden",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1038,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1039,
+      "token": "den",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1040,
+      "token": "Schmuggel",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1041,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1042,
+      "token": "Gütern",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1043,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1044,
+      "token": "Personen",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1045,
+      "token": "von",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1046,
+      "token": "und",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1047,
+      "token": "nach",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1048,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1049,
+      "token": "ermöglichten",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1050,
+      "token": ".",
+      "author_id": 17,
+      "author": "Lukati"
+    },
+    {
+      "position": 1051,
+      "token": "Bis",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1052,
+      "token": "Juli",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1053,
+      "token": "2014",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1054,
+      "token": "zerstörte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1055,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1056,
+      "token": "ägyptische",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1057,
+      "token": "Armee",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1058,
+      "token": "angeblich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1059,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1060,
+      "token": "1600",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1061,
+      "token": "Tunnel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1062,
+      "token": "zwischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1063,
+      "token": "Ägypten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1064,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1065,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1066,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1067,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1068,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1069,
+      "token": "zum",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1070,
+      "token": "Schmuggel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1071,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1072,
+      "token": "Waffen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1073,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1074,
+      "token": "Alltagsgütern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1075,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1076,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1077,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1078,
+      "token": "gebaut",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1079,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1080,
+      "token": "betrieben",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1081,
+      "token": "worden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1082,
+      "token": "waren",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1083,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1084,
+      "token": "Nachdem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1085,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1086,
+      "token": "Israelis",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1087,
+      "token": "am",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1088,
+      "token": "29",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1089,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1090,
+      "token": "Mai",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1091,
+      "token": "2024",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1092,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1093,
+      "token": "Verlauf",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1094,
+      "token": "des",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1095,
+      "token": "Gazakrieges",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1096,
+      "token": "wieder",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1097,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1098,
+      "token": "Kontrolle",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1099,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1100,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1101,
+      "token": "Philadelphi",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1102,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1103,
+      "token": "Passage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1104,
+      "token": "übernommen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1105,
+      "token": "hatten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1106,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1107,
+      "token": "teilte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1108,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1109,
+      "token": "Chefsprecher",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1110,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1111,
+      "token": "israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1112,
+      "token": "Armee",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1113,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1114,
+      "token": "Daniel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1115,
+      "token": "Hagari",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1116,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1117,
+      "token": "mit",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1118,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1119,
+      "token": "dass",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1120,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1121,
+      "token": "IDF",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1122,
+      "token": "etwa",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1123,
+      "token": "20",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1124,
+      "token": "Tunnel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1125,
+      "token": "entlang",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1126,
+      "token": "des",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1127,
+      "token": "Korridors",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1128,
+      "token": "entdeckt",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1129,
+      "token": "hätte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1130,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1131,
+      "token": "Eine",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1132,
+      "token": "1",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1133,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1134,
+      "token": "5",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1135,
+      "token": "Kilometer",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1136,
+      "token": "lange",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1137,
+      "token": "Tunnelroute",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1138,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1139,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1140,
+      "token": "im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1141,
+      "token": "östlichen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1142,
+      "token": "Rafah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1143,
+      "token": "entdeckt",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1144,
+      "token": "worden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1145,
+      "token": "war",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1146,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1147,
+      "token": "in",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1148,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1149,
+      "token": "„",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1150,
+      "token": "große",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1151,
+      "token": "Mengen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1152,
+      "token": "an",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1153,
+      "token": "Waffen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1154,
+      "token": "“",
+      "author_id": 1,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 1155,
+      "token": "vorgefunden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1156,
+      "token": "worden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1157,
+      "token": "waren",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1158,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1159,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1160,
+      "token": "nach",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1161,
+      "token": "Aussage",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1162,
+      "token": "Hagaris",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1163,
+      "token": "von",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1164,
+      "token": "den",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1165,
+      "token": "Soldaten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1166,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1167,
+      "token": "israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1168,
+      "token": "Armee",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1169,
+      "token": "zerstört",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1170,
+      "token": ";",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1171,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1172,
+      "token": "Eingangsschacht",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1173,
+      "token": "dieses",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1174,
+      "token": "Tunnels",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1175,
+      "token": "befand",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1176,
+      "token": "sich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1177,
+      "token": "auf",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1178,
+      "token": "palästinensischem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1179,
+      "token": "Hoheitsgebiet",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1180,
+      "token": "100",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1181,
+      "token": "Meter",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1182,
+      "token": "vom",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1183,
+      "token": "Grenzübergang",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1184,
+      "token": "Rafah",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1185,
+      "token": "entfernt",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1186,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1187,
+      "token": "Im",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1188,
+      "token": "staatlichen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1189,
+      "token": "ägyptischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1190,
+      "token": "Nachrichtensender",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1191,
+      "token": "„",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1192,
+      "token": "Al",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1193,
+      "token": "-",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1194,
+      "token": "Qahera",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1195,
+      "token": "News",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1196,
+      "token": "TV",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1197,
+      "token": "“",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1198,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1199,
+      "token": "der",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1200,
+      "token": "sich",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1201,
+      "token": "auf",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1202,
+      "token": "„",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1203,
+      "token": "hochrangige",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1204,
+      "token": "“",
+      "author_id": 1,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 1205,
+      "token": "ägyptische",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1206,
+      "token": "Quellen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1207,
+      "token": "bezog",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1208,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1209,
+      "token": "wurden",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1210,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1211,
+      "token": "Israelischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1212,
+      "token": "Berichte",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1213,
+      "token": "über",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1214,
+      "token": "die",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1215,
+      "token": "Existenz",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1216,
+      "token": "noch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1217,
+      "token": "unzerstörter",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1218,
+      "token": "Tunnel",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1219,
+      "token": "zwischen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1220,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1221,
+      "token": "Gazastreifen",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1222,
+      "token": "und",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1223,
+      "token": "Ägypten",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1224,
+      "token": ",",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1225,
+      "token": "dementiert",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1226,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1227,
+      "token": "Siehe",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1228,
+      "token": "auch",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1229,
+      "token": "Israelische",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1230,
+      "token": "Militäroperation",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1231,
+      "token": "„",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1232,
+      "token": "Gegossenes",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1233,
+      "token": "Blei",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1234,
+      "token": "“",
+      "author_id": 21,
+      "author": "Aka"
+    },
+    {
+      "position": 1235,
+      "token": "→",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1236,
+      "token": "28",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1237,
+      "token": ".",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1238,
+      "token": "Dezember",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1239,
+      "token": "2008",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1240,
+      "token": "Weblinks",
+      "author_id": 2,
+      "author": "Eandré"
+    },
+    {
+      "position": 1241,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1242,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1243,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1244,
+      "token": "Grenzgebiet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1245,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1246,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1247,
+      "token": "Konflikt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1248,
+      "token": "um",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1249,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1250,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    }
+  ]
+}

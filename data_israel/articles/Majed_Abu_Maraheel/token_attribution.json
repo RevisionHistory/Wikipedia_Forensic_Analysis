@@ -1,0 +1,2693 @@
+{
+  "total_tokens": 448,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Majed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "Abu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 2,
+      "token": "Maraheel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 3,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 4,
+      "token": ";",
+      "author_id": 12,
+      "author": "Ayyur"
+    },
+    {
+      "position": 5,
+      "token": "geboren",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 6,
+      "token": "5",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 7,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 8,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 9,
+      "token": "1963",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 10,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 11,
+      "token": "Flüchtlingslager",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 12,
+      "token": "Nuseirat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": ";",
+      "author_id": 11,
+      "author": "Pyaet"
+    },
+    {
+      "position": 14,
+      "token": "gestorben",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 15,
+      "token": "11",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 17,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 18,
+      "token": "2024",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 19,
+      "token": "ebenda",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 20,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 21,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 22,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 23,
+      "token": "palästinensischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 24,
+      "token": "Langstreckenläufer",
+      "author_id": 8,
+      "author": "2003:E8:EF13:D949:DD79:B878:380C:BB4E"
+    },
+    {
+      "position": 25,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 26,
+      "token": "Trainer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 27,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 28,
+      "token": "Sportlicher",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 29,
+      "token": "Werdegang",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 30,
+      "token": "Die",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 31,
+      "token": "Familie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 32,
+      "token": "von",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 33,
+      "token": "Abu",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 34,
+      "token": "Maraheel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 35,
+      "token": "lebte",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 36,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 37,
+      "token": "Beerscheba",
+      "author_id": 23,
+      "author": "Ulf Heinsohn"
+    },
+    {
+      "position": 38,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 39,
+      "token": "der",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 40,
+      "token": "Negev",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 41,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 42,
+      "token": "wo",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 43,
+      "token": "sie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 44,
+      "token": "Land",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 45,
+      "token": "besaß",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 46,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 47,
+      "token": "1948",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 48,
+      "token": "flüchtete",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 49,
+      "token": "sie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 50,
+      "token": "während",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 51,
+      "token": "des",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 52,
+      "token": "Palästinakrieges",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 53,
+      "token": "und",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 54,
+      "token": "lebte",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 55,
+      "token": "seitdem",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 56,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 57,
+      "token": "einem",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 58,
+      "token": "Flüchtlingslager",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 59,
+      "token": "im",
+      "author_id": 21,
+      "author": "79.229.118.226"
+    },
+    {
+      "position": 60,
+      "token": "Gazastreifen",
+      "author_id": 21,
+      "author": "79.229.118.226"
+    },
+    {
+      "position": 61,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 62,
+      "token": "wo",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 63,
+      "token": "Abu",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 64,
+      "token": "Maraheel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 65,
+      "token": "1963",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 66,
+      "token": "geboren",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 67,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 68,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 69,
+      "token": "Als",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 70,
+      "token": "Jugendlicher",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 71,
+      "token": "wollte",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 72,
+      "token": "Abu",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 73,
+      "token": "Maraheel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 74,
+      "token": "Fußballspieler",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 75,
+      "token": "werden",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 76,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 77,
+      "token": "Mit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 78,
+      "token": "zwölf",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 79,
+      "token": "Jahren",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 80,
+      "token": "verließ",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 81,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 82,
+      "token": "die",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 83,
+      "token": "Schule",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 84,
+      "token": "und",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 85,
+      "token": "arbeitete",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 86,
+      "token": "fortan",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 87,
+      "token": "als",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 88,
+      "token": "Tagelöhner",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 89,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 90,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 91,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 92,
+      "token": "Um",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 93,
+      "token": "fit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 94,
+      "token": "zu",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 95,
+      "token": "bleiben",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 96,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 97,
+      "token": "lief",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 98,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 99,
+      "token": "täglich",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 100,
+      "token": "20",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 101,
+      "token": "Kilometer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 102,
+      "token": "bis",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 103,
+      "token": "zur",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 104,
+      "token": "Grenze",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 105,
+      "token": "bei",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 106,
+      "token": "Erez",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 107,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 108,
+      "token": "Schon",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 109,
+      "token": "bald",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 110,
+      "token": "nahm",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 111,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 112,
+      "token": "an",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 113,
+      "token": "Wettkämpfen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 114,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 115,
+      "token": "Gaza",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 116,
+      "token": "-",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 117,
+      "token": "Stadt",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 118,
+      "token": "teil",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 119,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 120,
+      "token": "gewann",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 121,
+      "token": "1995",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 122,
+      "token": "das",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 123,
+      "token": "Olympic",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 124,
+      "token": "Day",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 125,
+      "token": "Festival",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 126,
+      "token": "und",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 127,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 128,
+      "token": "von",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 129,
+      "token": "Jassir",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 130,
+      "token": "Arafat",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 131,
+      "token": "ausgezeichnet",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 132,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 133,
+      "token": "Im",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 134,
+      "token": "selben",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 135,
+      "token": "Jahr",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 136,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 137,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 138,
+      "token": "bei",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 139,
+      "token": "den",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 140,
+      "token": "arabischen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 141,
+      "token": "Leichtathletikmeisterschaften",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 142,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 143,
+      "token": "Kairo",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 144,
+      "token": "Neunter",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 145,
+      "token": "über",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 146,
+      "token": "10",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 147,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 148,
+      "token": "000",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 149,
+      "token": "Meter",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 150,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 151,
+      "token": "Majed",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 152,
+      "token": "gab",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 153,
+      "token": "seinen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 154,
+      "token": "Job",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 155,
+      "token": "als",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 156,
+      "token": "Arbeiter",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 157,
+      "token": "in",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 158,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 159,
+      "token": "auf",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 160,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 161,
+      "token": "trat",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 162,
+      "token": "dem",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 163,
+      "token": "Sicherheitsdienst",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 164,
+      "token": "der",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 165,
+      "token": "Palästinensischen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 166,
+      "token": "Autonomiebehörde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 167,
+      "token": "bei",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 168,
+      "token": "und",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 169,
+      "token": "gehörte",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 170,
+      "token": "zu",
+      "author_id": 13,
+      "author": "2003:E8:EF13:D92F:6D9B:63A3:E641:8DD3"
+    },
+    {
+      "position": 171,
+      "token": "Arafats",
+      "author_id": 13,
+      "author": "2003:E8:EF13:D92F:6D9B:63A3:E641:8DD3"
+    },
+    {
+      "position": 172,
+      "token": "Leibwache",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 173,
+      "token": "Force",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 174,
+      "token": "17",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 175,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 176,
+      "token": "1991",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 177,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 178,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 179,
+      "token": "von",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 180,
+      "token": "israelischen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 181,
+      "token": "Soldaten",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 182,
+      "token": "angeschossen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 183,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 184,
+      "token": "als",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 185,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 186,
+      "token": "gemeinsam",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 187,
+      "token": "mit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 188,
+      "token": "Kindern",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 189,
+      "token": "angetroffen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 190,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 191,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 192,
+      "token": "die",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 193,
+      "token": "zuvor",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 194,
+      "token": "Steine",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 195,
+      "token": "auf",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 196,
+      "token": "die",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 197,
+      "token": "Soldaten",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 198,
+      "token": "geworfen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 199,
+      "token": "hatten",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 200,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 201,
+      "token": "Dabei",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 202,
+      "token": "wurde",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 203,
+      "token": "er",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 204,
+      "token": "am",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 205,
+      "token": "Arm",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 206,
+      "token": "verletzt",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 207,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 208,
+      "token": "1996",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 209,
+      "token": "startete",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 210,
+      "token": "Majed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 211,
+      "token": "Abu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 212,
+      "token": "Maraheel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 213,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 214,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 215,
+      "token": "Olympischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 216,
+      "token": "Spielen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 217,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 218,
+      "token": "Atlanta",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 220,
+      "token": "10",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 221,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 222,
+      "token": "000",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 223,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 224,
+      "token": "Meter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 225,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 226,
+      "token": "Lauf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 228,
+      "token": "belegte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 229,
+      "token": "mit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 230,
+      "token": "einer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 231,
+      "token": "Zeit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 232,
+      "token": "von",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 233,
+      "token": "34",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 234,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 235,
+      "token": "40",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 236,
+      "token": ",",
+      "author_id": 18,
+      "author": "Frank63"
+    },
+    {
+      "position": 237,
+      "token": "50",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 238,
+      "token": "Minuten",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 239,
+      "token": "den",
+      "author_id": 14,
+      "author": "Th.Binder"
+    },
+    {
+      "position": 240,
+      "token": "letzten",
+      "author_id": 14,
+      "author": "Th.Binder"
+    },
+    {
+      "position": 241,
+      "token": "Platz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 242,
+      "token": "in",
+      "author_id": 14,
+      "author": "Th.Binder"
+    },
+    {
+      "position": 243,
+      "token": "seinem",
+      "author_id": 14,
+      "author": "Th.Binder"
+    },
+    {
+      "position": 244,
+      "token": "Vorlauf",
+      "author_id": 14,
+      "author": "Th.Binder"
+    },
+    {
+      "position": 245,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 246,
+      "token": "Er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 247,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 248,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 249,
+      "token": "erste",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 250,
+      "token": "Olympionike",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 251,
+      "token": "seines",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 252,
+      "token": "Landes",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 253,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 254,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 255,
+      "token": "diesen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 256,
+      "token": "Spielen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 257,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 258,
+      "token": "einzige",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 259,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 260,
+      "token": "so",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 261,
+      "token": "dass",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 262,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 263,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 264,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 265,
+      "token": "Fahne",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 266,
+      "token": "seines",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 267,
+      "token": "Landes",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 268,
+      "token": "trug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 269,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 270,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 271,
+      "token": "hatte",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 272,
+      "token": "gegen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 273,
+      "token": "die",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 274,
+      "token": "Teilnahme",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 275,
+      "token": "einer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 276,
+      "token": "palästinensischen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 277,
+      "token": "Mannschaft",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 278,
+      "token": "mit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 279,
+      "token": "eigener",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 280,
+      "token": "Flagge",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 281,
+      "token": "Protest",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 282,
+      "token": "eingelegt",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 283,
+      "token": ",",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 284,
+      "token": "den",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 285,
+      "token": "das",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 286,
+      "token": "IOC",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 287,
+      "token": "jedoch",
+      "author_id": 13,
+      "author": "2003:E8:EF13:D92F:6D9B:63A3:E641:8DD3"
+    },
+    {
+      "position": 288,
+      "token": "zurückwies",
+      "author_id": 13,
+      "author": "2003:E8:EF13:D92F:6D9B:63A3:E641:8DD3"
+    },
+    {
+      "position": 289,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 290,
+      "token": "Nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 291,
+      "token": "seiner",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 292,
+      "token": "aktiven",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 293,
+      "token": "Zeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 294,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 295,
+      "token": "Leichtathlet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 296,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 297,
+      "token": "Abu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 298,
+      "token": "Maraheel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 299,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 300,
+      "token": "Trainer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 301,
+      "token": "tätig",
+      "author_id": 1,
+      "author": "Are-Witas"
+    },
+    {
+      "position": 302,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 303,
+      "token": "betreute",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 304,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 305,
+      "token": "nächste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 306,
+      "token": "Generation",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 307,
+      "token": "palästinensischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 308,
+      "token": "Läufer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 309,
+      "token": "wie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 310,
+      "token": "2008",
+      "author_id": 15,
+      "author": "2003:E8:EF13:D926:7044:A73B:3D11:76BD"
+    },
+    {
+      "position": 311,
+      "token": "Nader",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 312,
+      "token": "al",
+      "author_id": 12,
+      "author": "Ayyur"
+    },
+    {
+      "position": 313,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 314,
+      "token": "Masri",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 315,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 316,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 317,
+      "token": "Olympischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 318,
+      "token": "Spielen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 319,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 320,
+      "token": "Peking",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 321,
+      "token": "und",
+      "author_id": 15,
+      "author": "2003:E8:EF13:D926:7044:A73B:3D11:76BD"
+    },
+    {
+      "position": 322,
+      "token": "2012",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 323,
+      "token": "Bahaa",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 324,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 325,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 326,
+      "token": "Farra",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 327,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 328,
+      "token": "Woroud",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 329,
+      "token": "Sawalha",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 330,
+      "token": "bei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 331,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 332,
+      "token": "Spielen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 333,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 334,
+      "token": "London",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 335,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 336,
+      "token": "Abu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 337,
+      "token": "Maraheel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 338,
+      "token": "starb",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 339,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 340,
+      "token": "11",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 341,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 342,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 343,
+      "token": "2024",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 344,
+      "token": "im",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 345,
+      "token": "Alter",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 346,
+      "token": "von",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 347,
+      "token": "61",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 348,
+      "token": "Jahren",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 349,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 350,
+      "token": "Nierenversagen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 351,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 352,
+      "token": "Laut",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 353,
+      "token": "palästinensischen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 354,
+      "token": "Medien",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 355,
+      "token": "konnte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 356,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 357,
+      "token": "wegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 358,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 359,
+      "token": "Krieges",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 360,
+      "token": "mit",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 361,
+      "token": "Israel",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 362,
+      "token": "nicht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 363,
+      "token": "medizinisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 364,
+      "token": "versorgt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 365,
+      "token": "werden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 366,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 367,
+      "token": "Seine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 368,
+      "token": "Familie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 369,
+      "token": "habe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 370,
+      "token": "vergeblich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 371,
+      "token": "versucht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 372,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 373,
+      "token": "ihn",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 374,
+      "token": "in",
+      "author_id": 6,
+      "author": "193.175.100.139"
+    },
+    {
+      "position": 375,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 376,
+      "token": "Krankenhaus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 377,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 378,
+      "token": "Ägypten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 379,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 380,
+      "token": "bringen",
+      "author_id": 6,
+      "author": "193.175.100.139"
+    },
+    {
+      "position": 381,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 382,
+      "token": "sei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 383,
+      "token": "aber",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 384,
+      "token": "am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 385,
+      "token": "geschlossenen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 386,
+      "token": "Grenzübergang",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 387,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 388,
+      "token": "Rafah",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 389,
+      "token": "gescheitert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 390,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 391,
+      "token": "Weblinks",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 392,
+      "token": "Einzelnachweise",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 393,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 394,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 395,
+      "token": "10",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 396,
+      "token": ".",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 397,
+      "token": "000",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 398,
+      "token": "-",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 399,
+      "token": "Meter",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 400,
+      "token": "-",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 401,
+      "token": "Läufer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 402,
+      "token": "(",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 403,
+      "token": "Palästinensische",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 404,
+      "token": "Autonomiegebiete",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 405,
+      "token": ")",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 406,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 407,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 408,
+      "token": "Olympiateilnehmer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 409,
+      "token": "(",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 410,
+      "token": "Palästinensische",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 411,
+      "token": "Autonomiegebiete",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 412,
+      "token": ")",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 413,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 414,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 415,
+      "token": "Teilnehmer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 416,
+      "token": "der",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 417,
+      "token": "Olympischen",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 418,
+      "token": "Sommerspiele",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 419,
+      "token": "1996",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 420,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 421,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 422,
+      "token": "Leichtathletiktrainer",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 423,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 424,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 425,
+      "token": "Person",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 426,
+      "token": "im",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 427,
+      "token": "Krieg",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 428,
+      "token": "in",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 429,
+      "token": "Israel",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 430,
+      "token": "und",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 431,
+      "token": "Gaza",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 432,
+      "token": "seit",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 433,
+      "token": "2023",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 434,
+      "token": "Kategorie",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 435,
+      "token": ":",
+      "author_id": 22,
+      "author": "Prüm"
+    },
+    {
+      "position": 436,
+      "token": "Palästinenser",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 437,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 438,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 439,
+      "token": "Geboren",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 440,
+      "token": "1963",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 441,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 442,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 443,
+      "token": "Gestorben",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 444,
+      "token": "2024",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 445,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 446,
+      "token": ":",
+      "author_id": 2,
+      "author": "Nicola"
+    },
+    {
+      "position": 447,
+      "token": "Mann",
+      "author_id": 2,
+      "author": "Nicola"
+    }
+  ]
+}

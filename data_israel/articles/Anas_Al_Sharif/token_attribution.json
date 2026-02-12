@@ -1,0 +1,9995 @@
+{
+  "total_tokens": 1665,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Anas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "Jamal",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 2,
+      "token": "Mahmoud",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 3,
+      "token": "Al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 4,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 5,
+      "token": "Sharif",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 6,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 7,
+      "token": ";",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 8,
+      "token": "*",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 9,
+      "token": "3",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 10,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 11,
+      "token": "Dezember",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 12,
+      "token": "1996",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 14,
+      "token": "Dschabaliya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": ";",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": "†",
+      "author_id": 35,
+      "author": "Horst Gräbner"
+    },
+    {
+      "position": 17,
+      "token": "10",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 18,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 19,
+      "token": "August",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 20,
+      "token": "2025",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 21,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 22,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 23,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 24,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 25,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 26,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 27,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 28,
+      "token": "palästinensischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 29,
+      "token": "Journalist",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 30,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 31,
+      "token": "arabischsprachigen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 32,
+      "token": "katarischen",
+      "author_id": 46,
+      "author": "Fiona B."
+    },
+    {
+      "position": 33,
+      "token": "Senders",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 34,
+      "token": "Al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 35,
+      "token": "Jazeera",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 36,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 37,
+      "token": "Bekannt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 38,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 39,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 40,
+      "token": "durch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 41,
+      "token": "seine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 42,
+      "token": "Berichterstattung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 43,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 44,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 45,
+      "token": "Norden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 46,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 47,
+      "token": "Gazastreifens",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 48,
+      "token": "während",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 50,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 51,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 52,
+      "token": "Krieges",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 53,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 54,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 55,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 56,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 57,
+      "token": "wurde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 58,
+      "token": "am",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 59,
+      "token": "10",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 60,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 61,
+      "token": "August",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 62,
+      "token": "2025",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 63,
+      "token": "durch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 64,
+      "token": "einen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 65,
+      "token": "gezielten",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 66,
+      "token": "israelischen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 67,
+      "token": "Luftangriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 68,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 69,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 70,
+      "token": "Pressezelt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 71,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 72,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 73,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 74,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 75,
+      "token": "Schifa",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 76,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 77,
+      "token": "Krankenhaus",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 78,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 79,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 80,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 81,
+      "token": "Stadt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 82,
+      "token": "gemeinsam",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 83,
+      "token": "mit",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 84,
+      "token": "den",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 85,
+      "token": "fünf",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 86,
+      "token": "Journalisten",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 87,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 88,
+      "token": "Qreiqeh",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 89,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 90,
+      "token": "Ibrahim",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 91,
+      "token": "Zaher",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 92,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 93,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 94,
+      "token": "Noufal",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 95,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 96,
+      "token": "Moamen",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 97,
+      "token": "Aliwa",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 98,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 99,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 100,
+      "token": "al",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 101,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 102,
+      "token": "Khalidi",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 103,
+      "token": "getötet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 104,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 105,
+      "token": "Leben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 106,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 107,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 108,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 109,
+      "token": "wurde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 110,
+      "token": "1996",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 111,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 112,
+      "token": "Flüchtlingslager",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 113,
+      "token": "Dschabaliya",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 114,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 115,
+      "token": "Gazastreifen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 116,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 117,
+      "token": "Sohn",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 118,
+      "token": "einer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 119,
+      "token": "Flüchtlingsfamilie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 120,
+      "token": "geboren",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 121,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 122,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 123,
+      "token": "während",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 124,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 125,
+      "token": "Nakba",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 126,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 127,
+      "token": "1948",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 128,
+      "token": "aus",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 129,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 130,
+      "token": "Stadt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 131,
+      "token": "al",
+      "author_id": 64,
+      "author": "Karlasor"
+    },
+    {
+      "position": 132,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 133,
+      "token": "Madschdal",
+      "author_id": 64,
+      "author": "Karlasor"
+    },
+    {
+      "position": 134,
+      "token": "(",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 135,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 136,
+      "token": "heutigen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 137,
+      "token": "israelischen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 138,
+      "token": "Stadt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 139,
+      "token": "Aschkelon",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 140,
+      "token": ")",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 141,
+      "token": "vertrieben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 142,
+      "token": "worden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 143,
+      "token": "war",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 144,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 145,
+      "token": "Bereits",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 146,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 147,
+      "token": "Kind",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 148,
+      "token": "wollte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 149,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 150,
+      "token": "Journalist",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 151,
+      "token": "werden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 152,
+      "token": ";",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 153,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 154,
+      "token": "sozialen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 155,
+      "token": "Medien",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 156,
+      "token": "wurden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 157,
+      "token": "nach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 158,
+      "token": "seinem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 159,
+      "token": "Tod",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 160,
+      "token": "Fotos",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 161,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 162,
+      "token": "jungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 163,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 164,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 165,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 166,
+      "token": "gepostet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 167,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 168,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 169,
+      "token": "zeigen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 170,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 171,
+      "token": "wie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 172,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 173,
+      "token": "während",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 174,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 175,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 176,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 177,
+      "token": "Krieges",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 178,
+      "token": "2008",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 179,
+      "token": "/",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 180,
+      "token": "2009",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 181,
+      "token": "den",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 182,
+      "token": "Berichten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 183,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 184,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 185,
+      "token": "zusieht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 186,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 187,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 188,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 189,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 190,
+      "token": "schloss",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 191,
+      "token": "sein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 192,
+      "token": "Studium",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 193,
+      "token": "an",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 194,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 195,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 196,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 197,
+      "token": "Aqsa",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 198,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 199,
+      "token": "Universität",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 200,
+      "token": "mit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 201,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 202,
+      "token": "Bachelor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 203,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 204,
+      "token": "Medien",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 205,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 206,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 207,
+      "token": "Kommunikationswissenschaft",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 208,
+      "token": "mit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 209,
+      "token": "Schwerpunkt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 210,
+      "token": "Hörfunk",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 211,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 212,
+      "token": "Fernsehen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 213,
+      "token": "ab",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 214,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 215,
+      "token": "Er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 216,
+      "token": "machte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 217,
+      "token": "ein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 218,
+      "token": "Volontariat",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 219,
+      "token": "beim",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 220,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 221,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 222,
+      "token": "Shamal",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 223,
+      "token": "Media",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 224,
+      "token": "Network",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 225,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 226,
+      "token": "arbeitete",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 227,
+      "token": "anschließend",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 228,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 229,
+      "token": "Reporter",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 230,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 231,
+      "token": "Videograf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 232,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 233,
+      "token": "zuletzt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 234,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 235,
+      "token": "Nordgaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 236,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 237,
+      "token": "Korrespondent",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 238,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 239,
+      "token": "den",
+      "author_id": 56,
+      "author": "DaWalda"
+    },
+    {
+      "position": 240,
+      "token": "arabischsprachigen",
+      "author_id": 56,
+      "author": "DaWalda"
+    },
+    {
+      "position": 241,
+      "token": "katarischen",
+      "author_id": 56,
+      "author": "DaWalda"
+    },
+    {
+      "position": 242,
+      "token": "Sender",
+      "author_id": 56,
+      "author": "DaWalda"
+    },
+    {
+      "position": 243,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 244,
+      "token": "Jazeera",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 245,
+      "token": ".",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 246,
+      "token": "Al",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 247,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 248,
+      "token": "Sharif",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 249,
+      "token": "war",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 250,
+      "token": "verheiratet",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 251,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 252,
+      "token": "Vater",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 253,
+      "token": "einer",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 254,
+      "token": "vierjährigen",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 255,
+      "token": "Tochter",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 256,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 257,
+      "token": "eines",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 258,
+      "token": "einjährigen",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 259,
+      "token": "Sohnes",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 260,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 261,
+      "token": "BBC",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 262,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 263,
+      "token": "CNN",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 264,
+      "token": "zufolge",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 265,
+      "token": "arbeitete",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 266,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 267,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 268,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 269,
+      "token": "aktuellen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 270,
+      "token": "Konflikt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 271,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 272,
+      "token": "ein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 273,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 274,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 275,
+      "token": "Medienteam",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 276,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 277,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 278,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 279,
+      "token": "Während",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 280,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 281,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 282,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 283,
+      "token": "Krieges",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 284,
+      "token": "blieb",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 285,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 286,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 287,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 288,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 289,
+      "token": "Norden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 290,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 291,
+      "token": "Gazastreifens",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 292,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 293,
+      "token": "berichtete",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 294,
+      "token": "fortlaufend",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 295,
+      "token": "aus",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 296,
+      "token": "umkämpften",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 297,
+      "token": "Gebieten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 298,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 299,
+      "token": "Die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 300,
+      "token": "israelische",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 301,
+      "token": "Regierung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 302,
+      "token": "warf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 303,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 304,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 305,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 306,
+      "token": "wiederholt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 307,
+      "token": "terroristische",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 308,
+      "token": "Aktivitäten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 309,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 310,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 311,
+      "token": "Schon",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 312,
+      "token": "2023",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 313,
+      "token": "war",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 314,
+      "token": "er",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 315,
+      "token": "wegen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 316,
+      "token": "seiner",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 317,
+      "token": "Kriegsberichterstattung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 318,
+      "token": "unter",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 319,
+      "token": "Druck",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 320,
+      "token": "geraten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 321,
+      "token": ":",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 322,
+      "token": "Das",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 323,
+      "token": "Komitee",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 324,
+      "token": "zum",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 325,
+      "token": "Schutz",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 326,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 327,
+      "token": "Journalisten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 328,
+      "token": "(",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 329,
+      "token": "CPJ",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 330,
+      "token": ")",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 331,
+      "token": "berichtete",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 332,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 333,
+      "token": "sein",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 334,
+      "token": "90",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 335,
+      "token": "-",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 336,
+      "token": "jähriger",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 337,
+      "token": "Vater",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 338,
+      "token": "sei",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 339,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 340,
+      "token": "Dezember",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 341,
+      "token": "2023",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 342,
+      "token": "bei",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 343,
+      "token": "einem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 344,
+      "token": "Luftangriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 345,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 346,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 347,
+      "token": "Haus",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 348,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 349,
+      "token": "Familie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 350,
+      "token": "getötet",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 351,
+      "token": "worden",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 352,
+      "token": ";",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 353,
+      "token": "Wochen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 354,
+      "token": "zuvor",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 355,
+      "token": "hatte",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 356,
+      "token": "der",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 357,
+      "token": "Journalist",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 358,
+      "token": "laut",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 359,
+      "token": "CPJ",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 360,
+      "token": "mehrere",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 361,
+      "token": "telefonische",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 362,
+      "token": "Drohungen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 363,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 364,
+      "token": "israelischen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 365,
+      "token": "Armeeoffizieren",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 366,
+      "token": "erhalten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 367,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 368,
+      "token": "die",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 369,
+      "token": "ihn",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 370,
+      "token": "aufforderten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 371,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 372,
+      "token": "seine",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 373,
+      "token": "Berichterstattung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 374,
+      "token": "einzustellen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 375,
+      "token": "und",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 376,
+      "token": "den",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 377,
+      "token": "nördlichen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 378,
+      "token": "Gazastreifen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 379,
+      "token": "zu",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 380,
+      "token": "verlassen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 381,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 382,
+      "token": "Berufsverbände",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 383,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 384,
+      "token": "internationale",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 385,
+      "token": "Organisationen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 386,
+      "token": "warnten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 387,
+      "token": "wiederholt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 388,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 389,
+      "token": "persönlichen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 390,
+      "token": "Drohungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 391,
+      "token": "gegen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 392,
+      "token": "ihn",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 393,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 394,
+      "token": "andere",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 395,
+      "token": "Reporter",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 396,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 397,
+      "token": "Nach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 398,
+      "token": "Bekanntgabe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 399,
+      "token": "eines",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 400,
+      "token": "Waffenstillstands",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 401,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 402,
+      "token": "Januar",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 403,
+      "token": "2025",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 404,
+      "token": "legte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 405,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 406,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 407,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 408,
+      "token": "während",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 409,
+      "token": "einer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 410,
+      "token": "Live",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 411,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 412,
+      "token": "Schalte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 413,
+      "token": "demonstrativ",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 414,
+      "token": "Helm",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 415,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 416,
+      "token": "Schutzweste",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 417,
+      "token": "ab",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 418,
+      "token": ";",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 419,
+      "token": "Videos",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 420,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 421,
+      "token": "Szene",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 422,
+      "token": "verbreiteten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 423,
+      "token": "sich",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 424,
+      "token": "international",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 425,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 426,
+      "token": "Das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 427,
+      "token": "Komitee",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 428,
+      "token": "zum",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 429,
+      "token": "Schutz",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 430,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 431,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 432,
+      "token": "forderte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 433,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 434,
+      "token": "Juli",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 435,
+      "token": "2025",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 436,
+      "token": "Schutz",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 437,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 438,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 439,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 440,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 441,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 442,
+      "token": "wies",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 443,
+      "token": "Vorwürfe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 444,
+      "token": "zurück",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 445,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 446,
+      "token": "wonach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 447,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 448,
+      "token": "ein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 449,
+      "token": "Kämpfer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 450,
+      "token": "sei",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 451,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 452,
+      "token": "Auch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 453,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 454,
+      "token": "UN",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 455,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 456,
+      "token": "Sonderberichterstatterin",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 457,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 458,
+      "token": "Meinungsfreiheit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 459,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 460,
+      "token": "Irene",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 461,
+      "token": "Khan",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 462,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 463,
+      "token": "verurteilte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 464,
+      "token": "am",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 465,
+      "token": "31",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 466,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 467,
+      "token": "Juli",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 468,
+      "token": "2025",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 469,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 470,
+      "token": "gegen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 471,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 472,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 473,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 474,
+      "token": "gerichteten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 475,
+      "token": "Drohungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 476,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 477,
+      "token": "Versuch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 478,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 479,
+      "token": "Berichterstattung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 480,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 481,
+      "token": "unterdrücken",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 482,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 483,
+      "token": "Tod",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 484,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 485,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 486,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 487,
+      "token": "wurde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 488,
+      "token": "am",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 489,
+      "token": "10",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 490,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 491,
+      "token": "August",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 492,
+      "token": "2025",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 493,
+      "token": "gezielt",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 494,
+      "token": "getötet",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 495,
+      "token": ".",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 496,
+      "token": "Bei",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 497,
+      "token": "dem",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 498,
+      "token": "Luftangriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 499,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 500,
+      "token": "das",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 501,
+      "token": "Pressezelt",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 502,
+      "token": "außerhalb",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 503,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 504,
+      "token": "al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 505,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 506,
+      "token": "Schifa",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 507,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 508,
+      "token": "Krankenhauses",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 509,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 510,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 511,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 512,
+      "token": "Stadt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 513,
+      "token": "wurden",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 514,
+      "token": "fünf",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 515,
+      "token": "weitere",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 516,
+      "token": "Journalisten",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 517,
+      "token": "getötet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 518,
+      "token": ":",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 519,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 520,
+      "token": "Qreiqeh",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 521,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 522,
+      "token": "Ibrahim",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 523,
+      "token": "Zaher",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 524,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 525,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 526,
+      "token": "Noufal",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 527,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 528,
+      "token": "Moamen",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 529,
+      "token": "Aliwa",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 530,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 531,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 532,
+      "token": "al",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 533,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 534,
+      "token": "Khalidi",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 535,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 536,
+      "token": "Der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 537,
+      "token": "Angriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 538,
+      "token": "beschädigte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 539,
+      "token": "einen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 540,
+      "token": "Teil",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 541,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 542,
+      "token": "Notaufnahme",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 543,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 544,
+      "token": "Krankenhauses",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 545,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 546,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 547,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 548,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 549,
+      "token": "hatte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 550,
+      "token": "wenige",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 551,
+      "token": "Minuten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 552,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 553,
+      "token": "seinem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 554,
+      "token": "Tod",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 555,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 556,
+      "token": "sozialen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 557,
+      "token": "Medien",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 558,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 559,
+      "token": "intensive",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 560,
+      "token": "israelische",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 561,
+      "token": "Bombardements",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 562,
+      "token": "berichtet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 563,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 564,
+      "token": "Als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 565,
+      "token": "Grund",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 566,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 567,
+      "token": "seine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 568,
+      "token": "gezielte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 569,
+      "token": "Tötung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 570,
+      "token": "wird",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 571,
+      "token": "angegeben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 572,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 573,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 574,
+      "token": "habe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 575,
+      "token": "eine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 576,
+      "token": "Terrorzelle",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 577,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 578,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 579,
+      "token": "geleitet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 580,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 581,
+      "token": "Dies",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 582,
+      "token": "stritt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 583,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 584,
+      "token": "ab",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 585,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 586,
+      "token": "auch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 587,
+      "token": "sein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 588,
+      "token": "Arbeitgeber",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 589,
+      "token": "sowie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 590,
+      "token": "Journalistenverbände",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 591,
+      "token": "widersprachen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 592,
+      "token": "dieser",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 593,
+      "token": "Darstellung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 594,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 595,
+      "token": "Das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 596,
+      "token": "israelische",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 597,
+      "token": "Militär",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 598,
+      "token": "bestätigte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 599,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 600,
+      "token": "dass",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 601,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 602,
+      "token": "Angriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 603,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 604,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 605,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 606,
+      "token": "zum",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 607,
+      "token": "Ziel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 608,
+      "token": "gehabt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 609,
+      "token": "habe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 610,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 611,
+      "token": "Kontroverse",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 612,
+      "token": "um",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 613,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 614,
+      "token": "Tötung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 615,
+      "token": "Nach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 616,
+      "token": "seinem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 617,
+      "token": "Tod",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 618,
+      "token": "veröffentlichte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 619,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 620,
+      "token": "israelische",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 621,
+      "token": "Armee",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 622,
+      "token": "Material",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 623,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 624,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 625,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 626,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 627,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 628,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 629,
+      "token": "dessen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 630,
+      "token": "enge",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 631,
+      "token": "Verbindung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 632,
+      "token": "zur",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 633,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 634,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 635,
+      "token": "Terrororganisation",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 636,
+      "token": "belegen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 637,
+      "token": "sollte",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 638,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 639,
+      "token": "In",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 640,
+      "token": "sozialen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 641,
+      "token": "Netzwerken",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 642,
+      "token": "wurde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 643,
+      "token": "vielfach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 644,
+      "token": "ein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 645,
+      "token": "Beitrag",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 646,
+      "token": "verbreitet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 647,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 648,
+      "token": "den",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 649,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 650,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 651,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 652,
+      "token": "am",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 653,
+      "token": "7",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 654,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 655,
+      "token": "Oktober",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 656,
+      "token": "2023",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 657,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 658,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 659,
+      "token": "Tag",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 660,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 661,
+      "token": "Terrorangriffs",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 662,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 663,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 664,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 665,
+      "token": "Israel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 666,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 667,
+      "token": "veröffentlicht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 668,
+      "token": "haben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 669,
+      "token": "soll",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 670,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 671,
+      "token": "Darin",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 672,
+      "token": "hieß",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 673,
+      "token": "es",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 674,
+      "token": ":",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 675,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 676,
+      "token": "9",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 677,
+      "token": "Stunden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 678,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 679,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 680,
+      "token": "Helden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 681,
+      "token": "streifen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 682,
+      "token": "immer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 683,
+      "token": "noch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 684,
+      "token": "durch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 685,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 686,
+      "token": "Land",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 687,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 688,
+      "token": "töten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 689,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 690,
+      "token": "nehmen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 691,
+      "token": "Gefangene",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 692,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 693,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 694,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 695,
+      "token": "Gott",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 696,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 697,
+      "token": "Gott",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 698,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 699,
+      "token": "wie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 700,
+      "token": "großartig",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 701,
+      "token": "ihr",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 702,
+      "token": "seid",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 703,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 704,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 705,
+      "token": "Der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 706,
+      "token": "Post",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 707,
+      "token": "wurde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 708,
+      "token": "zwar",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 709,
+      "token": "später",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 710,
+      "token": "gelöscht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 711,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 712,
+      "token": "stammt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 713,
+      "token": "aber",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 714,
+      "token": "nach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 715,
+      "token": "Recherchen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 716,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 717,
+      "token": "NDR",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 718,
+      "token": "tatsächlich",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 719,
+      "token": "aus",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 720,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 721,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 722,
+      "token": "Sharifs",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 723,
+      "token": "Telegram",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 724,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 725,
+      "token": "Kanal",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 726,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 727,
+      "token": "Laut",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 728,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 729,
+      "token": "Faktenfinder",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 730,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 731,
+      "token": "Bericht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 732,
+      "token": "zeigte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 733,
+      "token": "eine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 734,
+      "token": "Analyse",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 735,
+      "token": "seiner",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 736,
+      "token": "Veröffentlichungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 737,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 738,
+      "token": "dass",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 739,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 740,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 741,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 742,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 743,
+      "token": "mutmaßlich",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 744,
+      "token": "Sympathien",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 745,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 746,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 747,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 748,
+      "token": "gehegt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 749,
+      "token": "haben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 750,
+      "token": "könnte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 751,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 752,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 753,
+      "token": "denn",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 754,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 755,
+      "token": "benutzte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 756,
+      "token": "häufig",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 757,
+      "token": "Herz",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 758,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 759,
+      "token": "Emojis",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 760,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 761,
+      "token": "Grün",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 762,
+      "token": "–",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 763,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 764,
+      "token": "Farbe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 765,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 766,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 767,
+      "token": "–",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 768,
+      "token": "im",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 769,
+      "token": "Zusammenhang",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 770,
+      "token": "mit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 771,
+      "token": "Beiträgen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 772,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 773,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 774,
+      "token": "Terrororganisation",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 775,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 776,
+      "token": "Auch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 777,
+      "token": "Selfies",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 778,
+      "token": "mit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 779,
+      "token": "hohen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 780,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 781,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 782,
+      "token": "Funktionären",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 783,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 784,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 785,
+      "token": "denen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 786,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 787,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 788,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 789,
+      "token": "einige",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 790,
+      "token": "selbst",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 791,
+      "token": "geteilt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 792,
+      "token": "haben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 793,
+      "token": "soll",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 794,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 795,
+      "token": "wurden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 796,
+      "token": "untersucht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 797,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 798,
+      "token": "Im",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 799,
+      "token": "Januar",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 800,
+      "token": "2019",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 801,
+      "token": "schrieb",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 802,
+      "token": "Al",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 803,
+      "token": "-",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 804,
+      "token": "Sharif",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 805,
+      "token": "zudem",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 806,
+      "token": "über",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 807,
+      "token": "einen",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 808,
+      "token": "Besuch",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 809,
+      "token": "des",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 810,
+      "token": "Hamas",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 811,
+      "token": "-",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 812,
+      "token": "Funktionärs",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 813,
+      "token": "Fatih",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 814,
+      "token": "Hamad",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 815,
+      "token": "den",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 816,
+      "token": "Kommentar",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 817,
+      "token": ":",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 818,
+      "token": "„",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 819,
+      "token": "Ich",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 820,
+      "token": "hatte",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 821,
+      "token": "heute",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 822,
+      "token": "Abend",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 823,
+      "token": "die",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 824,
+      "token": "Ehre",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 825,
+      "token": ",",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 826,
+      "token": "#",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 827,
+      "token": "A_Fatih_Hammad",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 828,
+      "token": ",",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 829,
+      "token": "Mitglied",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 830,
+      "token": "des",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 831,
+      "token": "Politbüros",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 832,
+      "token": "der",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 833,
+      "token": "Bewegung",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 834,
+      "token": ",",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 835,
+      "token": "in",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 836,
+      "token": "meinem",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 837,
+      "token": "Haus",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 838,
+      "token": "zu",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 839,
+      "token": "empfangen",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 840,
+      "token": ".",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 841,
+      "token": "Vielen",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 842,
+      "token": "Dank",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 843,
+      "token": "für",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 844,
+      "token": "diesen",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 845,
+      "token": "Besuch",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 846,
+      "token": ".",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 847,
+      "token": "“",
+      "author_id": 50,
+      "author": "Lawrellik"
+    },
+    {
+      "position": 848,
+      "token": "Nach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 849,
+      "token": "Dezember",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 850,
+      "token": "2023",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 851,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 852,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 853,
+      "token": "Beginn",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 854,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 855,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 856,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 857,
+      "token": "Sharifs",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 858,
+      "token": "Korrespondententätigkeit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 859,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 860,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 861,
+      "token": "Jazeera",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 862,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 863,
+      "token": "fanden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 864,
+      "token": "sich",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 865,
+      "token": "keine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 866,
+      "token": "derartigen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 867,
+      "token": "Beiträge",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 868,
+      "token": "mehr",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 869,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 870,
+      "token": "seinen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 871,
+      "token": "Kanälen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 872,
+      "token": ";",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 873,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 874,
+      "token": "einigen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 875,
+      "token": "jüngeren",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 876,
+      "token": "Beiträgen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 877,
+      "token": "übte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 878,
+      "token": "er",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 879,
+      "token": "auch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 880,
+      "token": "Kritik",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 881,
+      "token": "an",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 882,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 883,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 884,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 885,
+      "token": "Konkrete",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 886,
+      "token": "Belege",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 887,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 888,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 889,
+      "token": "Leitung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 890,
+      "token": "einer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 891,
+      "token": "Hamas",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 892,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 893,
+      "token": "Terrorzelle",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 894,
+      "token": "lagen",
+      "author_id": 47,
+      "author": "SV Ulm"
+    },
+    {
+      "position": 895,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 896,
+      "token": "Team",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 897,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 898,
+      "token": "NDR",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 899,
+      "token": "nicht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 900,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 901,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 902,
+      "token": "Der",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 903,
+      "token": "Spiegel",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 904,
+      "token": "zitierte",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 905,
+      "token": "zu",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 906,
+      "token": "den",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 907,
+      "token": "älteren",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 908,
+      "token": "Fotoaufnahmen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 909,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 910,
+      "token": "Sharif",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 911,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 912,
+      "token": "in",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 913,
+      "token": "denen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 914,
+      "token": "er",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 915,
+      "token": "mit",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 916,
+      "token": "hochrangigen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 917,
+      "token": "Hamas",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 918,
+      "token": "-",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 919,
+      "token": "Mitgliedern",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 920,
+      "token": "zu",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 921,
+      "token": "sehen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 922,
+      "token": "ist",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 923,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 924,
+      "token": "den",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 925,
+      "token": "israelischen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 926,
+      "token": "Journalisten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 927,
+      "token": "Dimi",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 928,
+      "token": "Reider",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 929,
+      "token": ":",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 930,
+      "token": "„",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 931,
+      "token": "Selfies",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 932,
+      "token": "mit",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 933,
+      "token": "Hamas",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 934,
+      "token": "-",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 935,
+      "token": "Führern",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 936,
+      "token": "haben",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 937,
+      "token": "keine",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 938,
+      "token": "Bedeutung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 939,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 940,
+      "token": "insbesondere",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 941,
+      "token": "wenn",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 942,
+      "token": "man",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 943,
+      "token": "bedenkt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 944,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 945,
+      "token": "wie",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 946,
+      "token": "jung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 947,
+      "token": "Sharif",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 948,
+      "token": "war",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 949,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 950,
+      "token": "als",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 951,
+      "token": "diese",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 952,
+      "token": "aufgenommen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 953,
+      "token": "wurden",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 954,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 955,
+      "token": "und",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 956,
+      "token": "dass",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 957,
+      "token": "diese",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 958,
+      "token": "Führer",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 959,
+      "token": "offizielle",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 960,
+      "token": "Herrscher",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 961,
+      "token": "des",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 962,
+      "token": "Gazastreifens",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 963,
+      "token": "waren",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 964,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 965,
+      "token": "die",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 966,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 967,
+      "token": "Israel",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 968,
+      "token": "selbst",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 969,
+      "token": "anerkannt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 970,
+      "token": "[",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 971,
+      "token": "waren",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 972,
+      "token": "]",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 973,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 974,
+      "token": "mit",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 975,
+      "token": "denen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 976,
+      "token": "Israel",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 977,
+      "token": "verhandelte",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 978,
+      "token": "und",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 979,
+      "token": "die",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 980,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 981,
+      "token": "Israel",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 982,
+      "token": "selbst",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 983,
+      "token": "versorgt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 984,
+      "token": "wurden",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 985,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 986,
+      "token": "“",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 987,
+      "token": "Der",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 988,
+      "token": "israelische",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 989,
+      "token": "Dokumentarfilmer",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 990,
+      "token": "und",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 991,
+      "token": "Oscar",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 992,
+      "token": "-",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 993,
+      "token": "Gewinner",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 994,
+      "token": "Yuval",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 995,
+      "token": "Abraham",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 996,
+      "token": "sah",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 997,
+      "token": "im",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 998,
+      "token": "Fall",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 999,
+      "token": "Sharif",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1000,
+      "token": "eine",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1001,
+      "token": "häufige",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1002,
+      "token": "Praxis",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1003,
+      "token": "der",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1004,
+      "token": "israelischen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1005,
+      "token": "Streitkräfte",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1006,
+      "token": ":",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1007,
+      "token": "„",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1008,
+      "token": "Zweifel",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1009,
+      "token": "säen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1010,
+      "token": "als",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1011,
+      "token": "Methode",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1012,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1013,
+      "token": "um",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1014,
+      "token": "Gräueltaten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1015,
+      "token": "zu",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1016,
+      "token": "rechtfertigen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1017,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1018,
+      "token": "Die",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1019,
+      "token": "Identifizierung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1020,
+      "token": "eines",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1021,
+      "token": "Journalisten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1022,
+      "token": "als",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1023,
+      "token": "verdeckt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1024,
+      "token": "operierenden",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1025,
+      "token": "Kämpfer",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1026,
+      "token": "rechtfertigt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1027,
+      "token": "die",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1028,
+      "token": "Tötung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1029,
+      "token": "aller",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1030,
+      "token": "anderen",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1031,
+      "token": "Journalisten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1032,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1033,
+      "token": "“",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1034,
+      "token": "So",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1035,
+      "token": "sah",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1036,
+      "token": "es",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1037,
+      "token": "auch",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1038,
+      "token": "die",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1039,
+      "token": "Foreign",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1040,
+      "token": "Press",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1041,
+      "token": "Association",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1042,
+      "token": "(",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1043,
+      "token": "FPA",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1044,
+      "token": ")",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1045,
+      "token": ":",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1046,
+      "token": "Israels",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1047,
+      "token": "Militär",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1048,
+      "token": "habe",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1049,
+      "token": "palästinensische",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1050,
+      "token": "Journalisten",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1051,
+      "token": "„",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1052,
+      "token": "wiederholt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1053,
+      "token": "als",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1054,
+      "token": "Militante",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1055,
+      "token": "bezeichnet",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1056,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1057,
+      "token": "oft",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1058,
+      "token": "ohne",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1059,
+      "token": "nachprüfbare",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1060,
+      "token": "Beweise",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1061,
+      "token": ",",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1062,
+      "token": "und",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1063,
+      "token": "sie",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1064,
+      "token": "damit",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1065,
+      "token": "zu",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1066,
+      "token": "Zielscheiben",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1067,
+      "token": "gemacht",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1068,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1069,
+      "token": "“",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1070,
+      "token": "Raed",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1071,
+      "token": "Fakih",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1072,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1073,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1074,
+      "token": "Jazeera",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1075,
+      "token": "warf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1076,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1077,
+      "token": "israelischen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1078,
+      "token": "Militär",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1079,
+      "token": "vor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1080,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1081,
+      "token": "Geschichten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1082,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1083,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1084,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1085,
+      "token": "erfinden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1086,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1087,
+      "token": "bevor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1088,
+      "token": "es",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1089,
+      "token": "sie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1090,
+      "token": "tötet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1091,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1092,
+      "token": "um",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1093,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1094,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1095,
+      "token": "verbergen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1096,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1097,
+      "token": "was",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1098,
+      "token": "es",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1099,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1100,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1101,
+      "token": "tut",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1102,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1103,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1104,
+      "token": "Israel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1105,
+      "token": "hatte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1106,
+      "token": "zuvor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1107,
+      "token": "bestritten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1108,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1109,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1110,
+      "token": "ins",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1111,
+      "token": "Visier",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1112,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1113,
+      "token": "nehmen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1114,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1115,
+      "token": "Seit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1116,
+      "token": "Kriegsbeginn",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1117,
+      "token": "wurden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1118,
+      "token": "mehr",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1119,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1120,
+      "token": "200",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1121,
+      "token": "Medienschaffende",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1122,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1123,
+      "token": "israelischen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1124,
+      "token": "Streitkräften",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1125,
+      "token": "getötet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1126,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1127,
+      "token": "Diese",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1128,
+      "token": "Zahl",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1129,
+      "token": "sei",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1130,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1131,
+      "token": "absolut",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1132,
+      "token": "inakzeptabel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1133,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1134,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1135,
+      "token": "so",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1136,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1137,
+      "token": "deutsche",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1138,
+      "token": "Bundesregierung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1139,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1140,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1141,
+      "token": "Jazeera",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1142,
+      "token": "verurteilte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1143,
+      "token": "den",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1144,
+      "token": "Angriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1145,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1146,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1147,
+      "token": "gezielte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1148,
+      "token": "Tötung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1149,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1150,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1151,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1152,
+      "token": "erneuten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1153,
+      "token": "schweren",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1154,
+      "token": "Angriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1155,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1156,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1157,
+      "token": "Pressefreiheit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1158,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1159,
+      "token": "Internationale",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1160,
+      "token": "Medien",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1161,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1162,
+      "token": "Organisationen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1163,
+      "token": "verwiesen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1164,
+      "token": "darauf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1165,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1166,
+      "token": "dass",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1167,
+      "token": "zuvor",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1168,
+      "token": "bereits",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1169,
+      "token": "zahlreiche",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1170,
+      "token": "Journalistinnen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1171,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1172,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1173,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1174,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1175,
+      "token": "getötet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1176,
+      "token": "worden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1177,
+      "token": "waren",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1178,
+      "token": ";",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1179,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1180,
+      "token": "UN",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1181,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1182,
+      "token": "Menschenrechtsstelle",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1183,
+      "token": "sprach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1184,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1185,
+      "token": "einem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1186,
+      "token": "Verstoß",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1187,
+      "token": "gegen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1188,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1189,
+      "token": "humanitäre",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1190,
+      "token": "Völkerrecht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1191,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1192,
+      "token": "nach",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1193,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1194,
+      "token": "Medienschaffende",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1195,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1196,
+      "token": "Zivilpersonen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1197,
+      "token": "geschützt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1198,
+      "token": "sind",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1199,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1200,
+      "token": "Laut",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1201,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1202,
+      "token": "BBC",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1203,
+      "token": "hat",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1204,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1205,
+      "token": "Angriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1206,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1207,
+      "token": "effektiv",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1208,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1209,
+      "token": "gesamte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1210,
+      "token": "Team",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1211,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1212,
+      "token": "Netzwerks",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1213,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1214,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1215,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1216,
+      "token": "Jazeera",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1217,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1218,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1219,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1220,
+      "token": "Stadt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1221,
+      "token": "ausgelöscht",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1222,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1223,
+      "token": "während",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1224,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1225,
+      "token": "israelische",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1226,
+      "token": "Armee",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1227,
+      "token": "Vorbereitungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1228,
+      "token": "getroffen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1229,
+      "token": "habe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1230,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1231,
+      "token": "um",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1232,
+      "token": "dort",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1233,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1234,
+      "token": "Kontrolle",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1235,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1236,
+      "token": "übernehmen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1237,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1238,
+      "token": "Ein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1239,
+      "token": "Sprecher",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1240,
+      "token": "des",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1241,
+      "token": "britischen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1242,
+      "token": "Premierministers",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1243,
+      "token": "Keir",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1244,
+      "token": "Starmer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1245,
+      "token": "erklärte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1246,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1247,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1248,
+      "token": "Regierung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1249,
+      "token": "sei",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1250,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1251,
+      "token": "äußerst",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1252,
+      "token": "besorgt",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1253,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1254,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1255,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1256,
+      "token": "wiederholten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1257,
+      "token": "Angriffe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1258,
+      "token": "auf",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1259,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1260,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1261,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1262,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1263,
+      "token": "Die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1264,
+      "token": "Nichtregierungsorganisation",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1265,
+      "token": "Reporter",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1266,
+      "token": "ohne",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1267,
+      "token": "Grenzen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1268,
+      "token": "erklärte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1269,
+      "token": ":",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1270,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1271,
+      "token": "Ohne",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1272,
+      "token": "entschlossene",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1273,
+      "token": "Maßnahmen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1274,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1275,
+      "token": "internationalen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1276,
+      "token": "Gemeinschaft",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1277,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1278,
+      "token": "um",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1279,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1280,
+      "token": "israelische",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1281,
+      "token": "Armee",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1282,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1283,
+      "token": "stoppen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1284,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1285,
+      "token": "werden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1286,
+      "token": "wir",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1287,
+      "token": "wahrscheinlich",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1288,
+      "token": "weitere",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1289,
+      "token": "solche",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1290,
+      "token": "außergerichtlichen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1291,
+      "token": "Morde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1292,
+      "token": "an",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1293,
+      "token": "Medienvertretern",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1294,
+      "token": "erleben",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1295,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1296,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1297,
+      "token": "Die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1298,
+      "token": "Internationale",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1299,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1300,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1301,
+      "token": "Föderation",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1302,
+      "token": "(",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1303,
+      "token": "IFJ",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1304,
+      "token": ")",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1305,
+      "token": "verurteilte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1306,
+      "token": "den",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1307,
+      "token": "Angriff",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1308,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1309,
+      "token": "aufs",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1310,
+      "token": "Schärfste",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1311,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1312,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1313,
+      "token": "weitere",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1314,
+      "token": "Kritik",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1315,
+      "token": "kam",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1316,
+      "token": "vom",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1317,
+      "token": "Deutschen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1318,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1319,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1320,
+      "token": "Verband",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1321,
+      "token": "(",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1322,
+      "token": "DJV",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1323,
+      "token": ")",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1324,
+      "token": ":",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1325,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1326,
+      "token": "Wir",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1327,
+      "token": "verlangen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1328,
+      "token": "Aufklärung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1329,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1330,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1331,
+      "token": "Hintergründe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1332,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1333,
+      "token": "Tötungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1334,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1335,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1336,
+      "token": "erklärte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1337,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1338,
+      "token": "DJV",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1339,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1340,
+      "token": "Bundesvorsitzende",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1341,
+      "token": "Mika",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1342,
+      "token": "Beuster",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1343,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1344,
+      "token": "Eine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1345,
+      "token": "unabhängige",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1346,
+      "token": "Prüfung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1347,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1348,
+      "token": "gegen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1349,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1350,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1351,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1352,
+      "token": "erhobenen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1353,
+      "token": "Vorwürfe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1354,
+      "token": "sei",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1355,
+      "token": "unmöglich",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1356,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1357,
+      "token": "da",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1358,
+      "token": "Israel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1359,
+      "token": "internationalen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1360,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1361,
+      "token": "keinen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1362,
+      "token": "Zugang",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1363,
+      "token": "zum",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1364,
+      "token": "Gazastreifen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1365,
+      "token": "gewähre",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1366,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1367,
+      "token": "so",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1368,
+      "token": "Beuster",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1369,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1370,
+      "token": "Das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1371,
+      "token": "Komitee",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1372,
+      "token": "zum",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1373,
+      "token": "Schutz",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1374,
+      "token": "von",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1375,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1376,
+      "token": "verurteilte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1377,
+      "token": "die",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1378,
+      "token": "Tötung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1379,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1380,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1381,
+      "token": "Jazeera",
+      "author_id": 10,
+      "author": "Nicola"
+    },
+    {
+      "position": 1382,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1383,
+      "token": "Mitarbeiter",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1384,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1385,
+      "token": "erklärte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1386,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1387,
+      "token": "Israel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1388,
+      "token": "habe",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1389,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1390,
+      "token": "eine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1391,
+      "token": "langwährende",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1392,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1393,
+      "token": "dokumentierte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1394,
+      "token": "Praxis",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1395,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1396,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1397,
+      "token": "als",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1398,
+      "token": "Terroristen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1399,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1400,
+      "token": "beschuldigen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1401,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1402,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1403,
+      "token": "ohne",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1404,
+      "token": "glaubwürdige",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1405,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1406,
+      "token": "verifizierbare",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1407,
+      "token": "Beweise",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1408,
+      "token": "vorzulegen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1409,
+      "token": ";",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1410,
+      "token": "dies",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1411,
+      "token": "sei",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1412,
+      "token": "auch",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1413,
+      "token": "hier",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1414,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1415,
+      "token": "Fall",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1416,
+      "token": "gewesen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1417,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1418,
+      "token": "Dazu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1419,
+      "token": "komme",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1420,
+      "token": "ein",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1421,
+      "token": "weiteres",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1422,
+      "token": "Muster",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1423,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1424,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1425,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1426,
+      "token": "dass",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1427,
+      "token": "Journalisten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1428,
+      "token": "–",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1429,
+      "token": "wie",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1430,
+      "token": "in",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1431,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1432,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1433,
+      "token": "Sharifs",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1434,
+      "token": "Fall",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1435,
+      "token": "–",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1436,
+      "token": "über",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1437,
+      "token": "Drohungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1438,
+      "token": "berichteten",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1439,
+      "token": "und",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1440,
+      "token": "anschließend",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1441,
+      "token": "ihre",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1442,
+      "token": "Familienmitglieder",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1443,
+      "token": "getötet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1444,
+      "token": "würden",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1445,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1446,
+      "token": "Sechs",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1447,
+      "token": "weitere",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1448,
+      "token": "palästinensische",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1449,
+      "token": "Journalisten",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1450,
+      "token": "wurden",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1451,
+      "token": "am",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1452,
+      "token": "25",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1453,
+      "token": ".",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1454,
+      "token": "August",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1455,
+      "token": "2025",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1456,
+      "token": "bei",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1457,
+      "token": "einem",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1458,
+      "token": "israelischen",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1459,
+      "token": "Doppelschlag",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1460,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1461,
+      "token": "Angriff",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1462,
+      "token": "auf",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1463,
+      "token": "ein",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1464,
+      "token": "Treppenhaus",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1465,
+      "token": "des",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1466,
+      "token": "Nasser",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1467,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1468,
+      "token": "Krankenhauses",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1469,
+      "token": "getötet",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1470,
+      "token": ":",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1471,
+      "token": "Hussam",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1472,
+      "token": "al",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1473,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1474,
+      "token": "Masri",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1475,
+      "token": "(",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1476,
+      "token": "Reuters",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1477,
+      "token": ")",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1478,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1479,
+      "token": "Mariam",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1480,
+      "token": "Dagga",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1481,
+      "token": "(",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1482,
+      "token": "Associated",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1483,
+      "token": "Press",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1484,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1485,
+      "token": "The",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1486,
+      "token": "Independent",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1487,
+      "token": ")",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1488,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1489,
+      "token": "Mohammed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1490,
+      "token": "Salama",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1491,
+      "token": "(",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1492,
+      "token": "Al",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1493,
+      "token": "Jazeera",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1494,
+      "token": "Media",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1495,
+      "token": "Network",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1496,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1497,
+      "token": "ARTE",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1498,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1499,
+      "token": "Middle",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1500,
+      "token": "East",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1501,
+      "token": "Eye",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1502,
+      "token": ")",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1503,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1504,
+      "token": "Muath",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1505,
+      "token": "Abu",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1506,
+      "token": "Taha",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1507,
+      "token": "(",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1508,
+      "token": "NBC",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1509,
+      "token": ")",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1510,
+      "token": ",",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1511,
+      "token": "Ahmed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1512,
+      "token": "Abu",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1513,
+      "token": "Aziz",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1514,
+      "token": "(",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1515,
+      "token": "Quds",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1516,
+      "token": "Feed",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1517,
+      "token": "Network",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1518,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1519,
+      "token": "Middle",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1520,
+      "token": "East",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1521,
+      "token": "Eye",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1522,
+      "token": ")",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1523,
+      "token": "und",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1524,
+      "token": "durch",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1525,
+      "token": "israelisches",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1526,
+      "token": "Gewehrfeuer",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1527,
+      "token": "Hassan",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1528,
+      "token": "Douhan",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1529,
+      "token": "(",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1530,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1531,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1532,
+      "token": "Hayat",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1533,
+      "token": "Al",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1534,
+      "token": "-",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1535,
+      "token": "Jadida",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1536,
+      "token": ")",
+      "author_id": 55,
+      "author": "~2025-41723-3"
+    },
+    {
+      "position": 1537,
+      "token": ".",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1538,
+      "token": "Auszeichnungen",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1539,
+      "token": "Al",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1540,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1541,
+      "token": "Sharif",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1542,
+      "token": "gehörte",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1543,
+      "token": "zu",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1544,
+      "token": "einem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1545,
+      "token": "Team",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1546,
+      "token": "der",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1547,
+      "token": "Nachrichtenagentur",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1548,
+      "token": "Reuters",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1549,
+      "token": ",",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1550,
+      "token": "das",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1551,
+      "token": "2024",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1552,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1553,
+      "token": "seine",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1554,
+      "token": "Fotoberichterstattung",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1555,
+      "token": "zum",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1556,
+      "token": "Israel",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1557,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1558,
+      "token": "Gaza",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1559,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1560,
+      "token": "Krieg",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1561,
+      "token": "mit",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1562,
+      "token": "dem",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1563,
+      "token": "Pulitzer",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1564,
+      "token": "-",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1565,
+      "token": "Preis",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1566,
+      "token": "für",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1567,
+      "token": "„",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1568,
+      "token": "Breaking",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1569,
+      "token": "News",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1570,
+      "token": "Photography",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1571,
+      "token": "“",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1572,
+      "token": "ausgezeichnet",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1573,
+      "token": "wurde",
+      "author_id": 24,
+      "author": "Prüm"
+    },
+    {
+      "position": 1574,
+      "token": ".",
+      "author_id": 1,
+      "author": "Polynesia2024"
+    },
+    {
+      "position": 1575,
+      "token": "Weblinks",
+      "author_id": 53,
+      "author": "08Linus"
+    },
+    {
+      "position": 1576,
+      "token": "Selbstdarstellung",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1577,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1578,
+      "token": "Al",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1579,
+      "token": "-",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1580,
+      "token": "Sharif",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1581,
+      "token": "in",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1582,
+      "token": "The",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1583,
+      "token": "Nation",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1584,
+      "token": ":",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1585,
+      "token": "“",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1586,
+      "token": "The",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1587,
+      "token": "Israeli",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1588,
+      "token": "Army",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1589,
+      "token": "Martyred",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1590,
+      "token": "My",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1591,
+      "token": "Father",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1592,
+      "token": "”",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1593,
+      "token": ":",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1594,
+      "token": "What",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1595,
+      "token": "Gaza",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1596,
+      "token": "'",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1597,
+      "token": "s",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1598,
+      "token": "Journalists",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1599,
+      "token": "Have",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1600,
+      "token": "Endured",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1601,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1602,
+      "token": "22",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1603,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1604,
+      "token": "Oktober",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1605,
+      "token": "2024",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1606,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1607,
+      "token": "Aufgezeichnet",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1608,
+      "token": "und",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1609,
+      "token": "übersetzt",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1610,
+      "token": "von",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1611,
+      "token": "Ruwaida",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1612,
+      "token": "Kamal",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1613,
+      "token": "Amer",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1614,
+      "token": ".",
+      "author_id": 28,
+      "author": "Jayen466"
+    },
+    {
+      "position": 1615,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1616,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1617,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1618,
+      "token": "Pulitzer",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1619,
+      "token": "-",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1620,
+      "token": "Preisträger",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1621,
+      "token": "Kategorie",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1622,
+      "token": ":",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1623,
+      "token": "Al",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1624,
+      "token": "Jazeera",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1625,
+      "token": "Kategorie",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1626,
+      "token": ":",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1627,
+      "token": "Journalist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1628,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1629,
+      "token": "Palästina",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1630,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1631,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1632,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1633,
+      "token": "Kriegsreporter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1634,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1635,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1636,
+      "token": "Person",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1637,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1638,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1639,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1640,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1641,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1642,
+      "token": "Person",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1643,
+      "token": "im",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1644,
+      "token": "Krieg",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1645,
+      "token": "in",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1646,
+      "token": "Israel",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1647,
+      "token": "und",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1648,
+      "token": "Gaza",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1649,
+      "token": "seit",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1650,
+      "token": "2023",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1651,
+      "token": "Kategorie",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1652,
+      "token": ":",
+      "author_id": 27,
+      "author": "Coffins"
+    },
+    {
+      "position": 1653,
+      "token": "Palästinenser",
+      "author_id": 21,
+      "author": "Itti"
+    },
+    {
+      "position": 1654,
+      "token": "Kategorie",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1655,
+      "token": ":",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1656,
+      "token": "Geboren",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1657,
+      "token": "1996",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1658,
+      "token": "Kategorie",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1659,
+      "token": ":",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1660,
+      "token": "Gestorben",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1661,
+      "token": "2025",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1662,
+      "token": "Kategorie",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1663,
+      "token": ":",
+      "author_id": 4,
+      "author": "Andim"
+    },
+    {
+      "position": 1664,
+      "token": "Mann",
+      "author_id": 4,
+      "author": "Andim"
+    }
+  ]
+}

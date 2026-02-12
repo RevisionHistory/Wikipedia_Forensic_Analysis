@@ -1,0 +1,5267 @@
+{
+  "total_tokens": 877,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "mini",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 1,
+      "token": "|",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 2,
+      "token": "hochkant",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 3,
+      "token": "|",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 4,
+      "token": "Chalil",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 5,
+      "token": "al",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 6,
+      "token": "-",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 7,
+      "token": "Hayya",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 8,
+      "token": "(",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 9,
+      "token": "2022",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 10,
+      "token": ")",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 11,
+      "token": "Chalil",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 12,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 14,
+      "token": "Hayya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": "oder",
+      "author_id": 16,
+      "author": "Machtes"
+    },
+    {
+      "position": 16,
+      "token": "al",
+      "author_id": 16,
+      "author": "Machtes"
+    },
+    {
+      "position": 17,
+      "token": "-",
+      "author_id": 16,
+      "author": "Machtes"
+    },
+    {
+      "position": 18,
+      "token": "Haja",
+      "author_id": 16,
+      "author": "Machtes"
+    },
+    {
+      "position": 19,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 20,
+      "token": ";",
+      "author_id": 10,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 21,
+      "token": "geb",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 22,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 23,
+      "token": "5",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 24,
+      "token": ".",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 25,
+      "token": "November",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 26,
+      "token": "1960",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 27,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 28,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 29,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 30,
+      "token": "ist",
+      "author_id": 18,
+      "author": "Karlasor"
+    },
+    {
+      "position": 31,
+      "token": "ein",
+      "author_id": 10,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 32,
+      "token": "palästinensischer",
+      "author_id": 10,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 33,
+      "token": "Politiker",
+      "author_id": 10,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 34,
+      "token": ".",
+      "author_id": 10,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 35,
+      "token": "Er",
+      "author_id": 10,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 36,
+      "token": "ist",
+      "author_id": 18,
+      "author": "Karlasor"
+    },
+    {
+      "position": 37,
+      "token": "Mitglied",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 38,
+      "token": "des",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 39,
+      "token": "Politbüros",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 40,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 41,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 42,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 43,
+      "token": "war",
+      "author_id": 21,
+      "author": "Samispandau"
+    },
+    {
+      "position": 44,
+      "token": "seit",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 45,
+      "token": "2017",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 46,
+      "token": "stellvertretender",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 47,
+      "token": "Leiter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 48,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "regionalen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 50,
+      "token": "Politbüros",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 51,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 52,
+      "token": "islamistischen",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 53,
+      "token": "Terrororganisation",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 54,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 55,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 56,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 57,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 58,
+      "token": "Biographie",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 59,
+      "token": "Al",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 60,
+      "token": "-",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 61,
+      "token": "Hayya",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 62,
+      "token": "wurde",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 63,
+      "token": "im",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 64,
+      "token": "November",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 65,
+      "token": "1960",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 66,
+      "token": "während",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 67,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 68,
+      "token": "ägyptischen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 69,
+      "token": "Besetzung",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 70,
+      "token": "des",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 71,
+      "token": "Gazastreifens",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 72,
+      "token": "geboren",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 73,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 74,
+      "token": "1987",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 75,
+      "token": "schloss",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 76,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 77,
+      "token": "sich",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 78,
+      "token": "während",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 79,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 80,
+      "token": "ersten",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 81,
+      "token": "Intifada",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 82,
+      "token": "gegen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 83,
+      "token": "Israel",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 84,
+      "token": "von",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 85,
+      "token": "1987",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 86,
+      "token": "bis",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 87,
+      "token": "1993",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 88,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 89,
+      "token": "Hamas",
+      "author_id": 29,
+      "author": "~2025-59340-6"
+    },
+    {
+      "position": 90,
+      "token": "an",
+      "author_id": 29,
+      "author": "~2025-59340-6"
+    },
+    {
+      "position": 91,
+      "token": ".",
+      "author_id": 29,
+      "author": "~2025-59340-6"
+    },
+    {
+      "position": 92,
+      "token": "Anfang",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 93,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 94,
+      "token": "1990er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 95,
+      "token": "Jahre",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 96,
+      "token": "wurde",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 97,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 98,
+      "token": "verhaftet",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 99,
+      "token": "und",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 100,
+      "token": "verbüßte",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 101,
+      "token": "wegen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 102,
+      "token": "Beteiligung",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 103,
+      "token": "an",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 104,
+      "token": "terroristischen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 105,
+      "token": "Aktivitäten",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 106,
+      "token": "eine",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 107,
+      "token": "dreijährige",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 108,
+      "token": "Haftstrafe",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 109,
+      "token": "in",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 110,
+      "token": "Israel",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 111,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 112,
+      "token": "Später",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 113,
+      "token": "promovierte",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 114,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 115,
+      "token": "in",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 116,
+      "token": "Islamwissenschaften",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 117,
+      "token": "an",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 118,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 119,
+      "token": "Universität",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 120,
+      "token": "für",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 121,
+      "token": "den",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 122,
+      "token": "Heiligen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 123,
+      "token": "Koran",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 124,
+      "token": "und",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 125,
+      "token": "Islamwissenschaften",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 126,
+      "token": "im",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 127,
+      "token": "Sudan",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 128,
+      "token": ",",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 129,
+      "token": "die",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 130,
+      "token": "laut",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 131,
+      "token": "der",
+      "author_id": 29,
+      "author": "~2025-59340-6"
+    },
+    {
+      "position": 132,
+      "token": "Zeitung",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 133,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 134,
+      "token": "HaYom",
+      "author_id": 29,
+      "author": "~2025-59340-6"
+    },
+    {
+      "position": 135,
+      "token": "eines",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 136,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 137,
+      "token": "wichtigsten",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 138,
+      "token": "Schmuggelzentren",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 139,
+      "token": "von",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 140,
+      "token": "Waffen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 141,
+      "token": "vom",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 142,
+      "token": "Iran",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 143,
+      "token": "zur",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 144,
+      "token": "Hamas",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 145,
+      "token": "sein",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 146,
+      "token": "soll",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 147,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 148,
+      "token": "In",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 149,
+      "token": "dieser",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 150,
+      "token": "Zeit",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 151,
+      "token": "soll",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 152,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 153,
+      "token": "begonnen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 154,
+      "token": "haben",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 155,
+      "token": ",",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 156,
+      "token": "Beziehungen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 157,
+      "token": "zu",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 158,
+      "token": "hochrangigen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 159,
+      "token": "Beamten",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 160,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 161,
+      "token": "Quds",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 162,
+      "token": "-",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 163,
+      "token": "Einheit",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 164,
+      "token": "des",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 165,
+      "token": "Islamischen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 166,
+      "token": "Revolutionsgarden",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 167,
+      "token": "aufzunehmen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 168,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 169,
+      "token": "Schließlich",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 170,
+      "token": "kehrte",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 171,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 172,
+      "token": "über",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 173,
+      "token": "Ägypten",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 174,
+      "token": "nach",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 175,
+      "token": "Gaza",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 176,
+      "token": "zurück",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 177,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 178,
+      "token": "Aufstieg",
+      "author_id": 28,
+      "author": "Nosoma"
+    },
+    {
+      "position": 179,
+      "token": "bei",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 180,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 181,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 182,
+      "token": "2006",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 183,
+      "token": "wurde",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 184,
+      "token": "Chalil",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 185,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 186,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 187,
+      "token": "Hayya",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 188,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 189,
+      "token": "den",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 190,
+      "token": "Palästinensischen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 191,
+      "token": "Legislativrat",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 192,
+      "token": "gewählt",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 193,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 194,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 195,
+      "token": "20",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 196,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 197,
+      "token": "Mai",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 198,
+      "token": "2007",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 199,
+      "token": "griff",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 200,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 201,
+      "token": "das",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 202,
+      "token": "Haus",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 203,
+      "token": "von",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 204,
+      "token": "Chalil",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 205,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 206,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 207,
+      "token": "Hayya",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 208,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 209,
+      "token": "einer",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 210,
+      "token": "Drohne",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 211,
+      "token": "an",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 212,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 213,
+      "token": "als",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 214,
+      "token": "er",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 215,
+      "token": "selbst",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 216,
+      "token": "nicht",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 217,
+      "token": "anwesend",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 218,
+      "token": "war",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 219,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 220,
+      "token": "Acht",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 221,
+      "token": "Menschen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 222,
+      "token": "wurden",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 223,
+      "token": "darin",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 224,
+      "token": "getötet",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 225,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 226,
+      "token": "darunter",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 227,
+      "token": "zwei",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 228,
+      "token": "seiner",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 229,
+      "token": "Brüder",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 230,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 231,
+      "token": "vier",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 232,
+      "token": "Neffen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 233,
+      "token": "und",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 234,
+      "token": "ein",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 235,
+      "token": "Cousin",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 236,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 237,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 238,
+      "token": "kills",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 239,
+      "token": "9",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 240,
+      "token": ";",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 241,
+      "token": "8",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 242,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 243,
+      "token": "raid",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 244,
+      "token": "on",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 245,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 246,
+      "token": "official",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 247,
+      "token": "'",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 248,
+      "token": "s",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 249,
+      "token": "home",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 250,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 251,
+      "token": "Seine",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 252,
+      "token": "Frau",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 253,
+      "token": "und",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 254,
+      "token": "drei",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 255,
+      "token": "seiner",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 256,
+      "token": "Kinder",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 257,
+      "token": "sollen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 258,
+      "token": "sich",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 259,
+      "token": "ebenfalls",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 260,
+      "token": "unter",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 261,
+      "token": "den",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 262,
+      "token": "Toten",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 263,
+      "token": "befunden",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 264,
+      "token": "haben",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 265,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 266,
+      "token": "Im",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 267,
+      "token": "Laufe",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 268,
+      "token": "der",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 269,
+      "token": "Jahre",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 270,
+      "token": "überlebte",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 271,
+      "token": "al",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 272,
+      "token": "-",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 273,
+      "token": "Hayya",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 274,
+      "token": "mehrere",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 275,
+      "token": "Attentate",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 276,
+      "token": ",",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 277,
+      "token": "bei",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 278,
+      "token": "denen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 279,
+      "token": "nach",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 280,
+      "token": "Angaben",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 281,
+      "token": "von",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 282,
+      "token": "palästinensischen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 283,
+      "token": "Quellen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 284,
+      "token": "insgesamt",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 285,
+      "token": "19",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 286,
+      "token": "Mitglieder",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 287,
+      "token": "seiner",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 288,
+      "token": "Familie",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 289,
+      "token": "ums",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 290,
+      "token": "Leben",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 291,
+      "token": "gekommen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 292,
+      "token": "sein",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 293,
+      "token": "sollen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 294,
+      "token": ".",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 295,
+      "token": "Al",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 296,
+      "token": "-",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 297,
+      "token": "Hayya",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 298,
+      "token": "spielte",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 299,
+      "token": "eine",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 300,
+      "token": "Schlüsselrolle",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 301,
+      "token": "bei",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 302,
+      "token": "den",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 303,
+      "token": "Verhandlungen",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 304,
+      "token": "über",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 305,
+      "token": "einen",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 306,
+      "token": "Waffenstillstand",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 307,
+      "token": "mit",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 308,
+      "token": "Israel",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 309,
+      "token": "während",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 310,
+      "token": "des",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 311,
+      "token": "Gaza",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 312,
+      "token": "-",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 313,
+      "token": "Krieges",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 314,
+      "token": "2014",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 315,
+      "token": ".",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 316,
+      "token": "Im",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 317,
+      "token": "Jahr",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 318,
+      "token": "2021",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 319,
+      "token": "stand",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 320,
+      "token": "er",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 321,
+      "token": "an",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 322,
+      "token": "der",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 323,
+      "token": "Spitze",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 324,
+      "token": "der",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 325,
+      "token": "Hamas",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 326,
+      "token": "-",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 327,
+      "token": "Liste",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 328,
+      "token": "„",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 329,
+      "token": "Jerusalem",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 330,
+      "token": "is",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 331,
+      "token": "our",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 332,
+      "token": "promise",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 333,
+      "token": "“",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 334,
+      "token": ",",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 335,
+      "token": "die",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 336,
+      "token": "an",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 337,
+      "token": "den",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 338,
+      "token": "abgesagten",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 339,
+      "token": "Parlamentswahlen",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 340,
+      "token": "im",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 341,
+      "token": "Mai",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 342,
+      "token": "2021",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 343,
+      "token": "teilnehmen",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 344,
+      "token": "sollte",
+      "author_id": 19,
+      "author": "Hurluberlue"
+    },
+    {
+      "position": 345,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 346,
+      "token": "Im",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 347,
+      "token": "Juli",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 348,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 349,
+      "token": "besprach",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 350,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 351,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 352,
+      "token": "Hayya",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 353,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 354,
+      "token": "Mohammed",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 355,
+      "token": "Said",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 356,
+      "token": "Izadi",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 357,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 358,
+      "token": "Kommandant",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 359,
+      "token": "des",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 360,
+      "token": "Palästina",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 361,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 362,
+      "token": "Korps",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 363,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 364,
+      "token": "Quds",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 365,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 366,
+      "token": "Einheit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 367,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 368,
+      "token": "iranischen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 369,
+      "token": "Revolutionsgarde",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 370,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 371,
+      "token": "den",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 372,
+      "token": "geplanten",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 373,
+      "token": "und",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 374,
+      "token": "am",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 375,
+      "token": "7",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 376,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 377,
+      "token": "Oktober",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 378,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 379,
+      "token": "erfolgten",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 380,
+      "token": "Angriff",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 381,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 382,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 383,
+      "token": "und",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 384,
+      "token": "erfragte",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 385,
+      "token": "Unterstützung",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 386,
+      "token": "bei",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 387,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 388,
+      "token": "Auswahl",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 389,
+      "token": "empfindlicher",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 390,
+      "token": "Ziele",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 391,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 392,
+      "token": "Beginn",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 393,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 394,
+      "token": "Attacke",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 395,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 396,
+      "token": "Secret",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 397,
+      "token": "Documents",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 398,
+      "token": "Show",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 399,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 400,
+      "token": "Tried",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 401,
+      "token": "to",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 402,
+      "token": "Persuade",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 403,
+      "token": "Iran",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 404,
+      "token": "to",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 405,
+      "token": "Join",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 406,
+      "token": "Its",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 407,
+      "token": "Oct",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 408,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 409,
+      "token": "7",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 410,
+      "token": "Attack",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 411,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 412,
+      "token": "The",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 413,
+      "token": "New",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 414,
+      "token": "York",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 415,
+      "token": "Times",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 416,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 417,
+      "token": "12",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 418,
+      "token": ".",
+      "author_id": 18,
+      "author": "Karlasor"
+    },
+    {
+      "position": 419,
+      "token": "Oktober",
+      "author_id": 18,
+      "author": "Karlasor"
+    },
+    {
+      "position": 420,
+      "token": "2024",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 421,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 422,
+      "token": "Im",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 423,
+      "token": "November",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 424,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 425,
+      "token": "positionierte",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 426,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 427,
+      "token": "sich",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 428,
+      "token": "gegenüber",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 429,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 430,
+      "token": "New",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 431,
+      "token": "York",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 432,
+      "token": "Times",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 433,
+      "token": "zum",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 434,
+      "token": "Terrorangriff",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 435,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 436,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 437,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 438,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 439,
+      "token": ":",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 440,
+      "token": "Behind",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 441,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 442,
+      "token": "’",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 443,
+      "token": "s",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 444,
+      "token": "Bloody",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 445,
+      "token": "Gambit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 446,
+      "token": "to",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 447,
+      "token": "Create",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 448,
+      "token": "a",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 449,
+      "token": "‘",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 450,
+      "token": "Permanent",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 451,
+      "token": "’",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 452,
+      "token": "State",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 453,
+      "token": "of",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 454,
+      "token": "War",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 455,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 456,
+      "token": "The",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 457,
+      "token": "New",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 458,
+      "token": "York",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 459,
+      "token": "Times",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 460,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 461,
+      "token": "9",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 462,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 463,
+      "token": "November",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 464,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 465,
+      "token": "Am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 466,
+      "token": "25",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 467,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 468,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 469,
+      "token": "2024",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 470,
+      "token": "erklärte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 471,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 472,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 473,
+      "token": "Hayya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 474,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 475,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 476,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 477,
+      "token": "werde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 478,
+      "token": "einem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 479,
+      "token": "Waffenstillstand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 480,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 481,
+      "token": "fünf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 482,
+      "token": "Jahren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 483,
+      "token": "oder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 484,
+      "token": "mehr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 485,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 486,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 487,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 488,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 489,
+      "token": "Niederlegung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 490,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 491,
+      "token": "Waffen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 492,
+      "token": "sowie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 493,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 494,
+      "token": "Umwandlung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 495,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 496,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 497,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 498,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 499,
+      "token": "politische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 500,
+      "token": "Partei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 501,
+      "token": "zustimmen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 502,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 503,
+      "token": "wenn",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 504,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 505,
+      "token": "unabhängiger",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 506,
+      "token": "palästinensischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 507,
+      "token": "Staat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 508,
+      "token": "entlang",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 509,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 510,
+      "token": "Grenzen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 511,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 512,
+      "token": "vor",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 513,
+      "token": "1967",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 514,
+      "token": "etabliert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 515,
+      "token": "werde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 516,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 517,
+      "token": "AP",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 518,
+      "token": "News",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 519,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 520,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 521,
+      "token": "official",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 522,
+      "token": "says",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 523,
+      "token": "group",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 524,
+      "token": "would",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 525,
+      "token": "lay",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 526,
+      "token": "down",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 527,
+      "token": "its",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 528,
+      "token": "arms",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 529,
+      "token": "if",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 530,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 531,
+      "token": "independent",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 532,
+      "token": "Palestinian",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 533,
+      "token": "state",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 534,
+      "token": "is",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 535,
+      "token": "established",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 536,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 537,
+      "token": "Am",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 538,
+      "token": "19",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 539,
+      "token": ".",
+      "author_id": 8,
+      "author": "Mobby 12"
+    },
+    {
+      "position": 540,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 541,
+      "token": "2024",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 542,
+      "token": "bestätigte",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 543,
+      "token": "er",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 544,
+      "token": "als",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 545,
+      "token": "Hamas",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 546,
+      "token": "-",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 547,
+      "token": "Vertreter",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 548,
+      "token": "den",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 549,
+      "token": "Tod",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 550,
+      "token": "des",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 551,
+      "token": "drei",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 552,
+      "token": "Tage",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 553,
+      "token": "zuvor",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 554,
+      "token": "durch",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 555,
+      "token": "Israel",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 556,
+      "token": "getöteten",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 557,
+      "token": "Hamas",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 558,
+      "token": "-",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 559,
+      "token": "Führers",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 560,
+      "token": "Yahya",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 561,
+      "token": "Sinwar",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 562,
+      "token": ".",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 563,
+      "token": "Der",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 564,
+      "token": "Spiegel",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 565,
+      "token": ":",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 566,
+      "token": "Yahya",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 567,
+      "token": "Sinwar",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 568,
+      "token": "starb",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 569,
+      "token": "offenbar",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 570,
+      "token": "durch",
+      "author_id": 11,
+      "author": "Atirador"
+    },
+    {
+      "position": 571,
+      "token": "einen",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 572,
+      "token": "Kopfschuss",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 573,
+      "token": ",",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 574,
+      "token": "abgerufen",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 575,
+      "token": "am",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 576,
+      "token": "19",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 577,
+      "token": ".",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 578,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 579,
+      "token": "2024",
+      "author_id": 7,
+      "author": "Port(u*o)s"
+    },
+    {
+      "position": 580,
+      "token": "Er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 581,
+      "token": "wurde",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 582,
+      "token": "als",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 583,
+      "token": "dessen",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 584,
+      "token": "Nachfolger",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 585,
+      "token": "gehandelt",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 586,
+      "token": ".",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 587,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 588,
+      "token": "22",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 589,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 590,
+      "token": "Oktober",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 591,
+      "token": "2024",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 592,
+      "token": "wurde",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 593,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 594,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 595,
+      "token": "Hayya",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 596,
+      "token": "als",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 597,
+      "token": "Mitglied",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 598,
+      "token": "des",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 599,
+      "token": "Vorläufigen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 600,
+      "token": "Komitees",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 601,
+      "token": "des",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 602,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 603,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 604,
+      "token": "Politbüros",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 605,
+      "token": "bekannt",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 606,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 607,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 608,
+      "token": "13",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 609,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 610,
+      "token": "August",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 611,
+      "token": "2025",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 612,
+      "token": "reiste",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 613,
+      "token": "er",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 614,
+      "token": "nach",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 615,
+      "token": "Kairo",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 616,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 617,
+      "token": "um",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 618,
+      "token": "Gespräche",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 619,
+      "token": "über",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 620,
+      "token": "die",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 621,
+      "token": "Wiederaufnahme",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 622,
+      "token": "der",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 623,
+      "token": "vermittelten",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 624,
+      "token": "Verhandlungen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 625,
+      "token": "zwischen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 626,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 627,
+      "token": "und",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 628,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 629,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 630,
+      "token": "führen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 631,
+      "token": ",",
+      "author_id": 20,
+      "author": "Nicola"
+    },
+    {
+      "position": 632,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 633,
+      "token": "Fokus",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 634,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 635,
+      "token": "einen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 636,
+      "token": "Waffenstillstand",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 637,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 638,
+      "token": "humanitäre",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 639,
+      "token": "Hilfe",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 640,
+      "token": "und",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 641,
+      "token": "das",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 642,
+      "token": "Beenden",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 643,
+      "token": "des",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 644,
+      "token": "Kriegs",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 645,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 646,
+      "token": "Gaza",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 647,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 648,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 649,
+      "token": "says",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 650,
+      "token": "senior",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 651,
+      "token": "leader",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 652,
+      "token": "Khalil",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 653,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 654,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 655,
+      "token": "Hayya",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 656,
+      "token": "has",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 657,
+      "token": "arrived",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 658,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 659,
+      "token": "Cairo",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 660,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 661,
+      "token": "Am",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 662,
+      "token": "9",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 663,
+      "token": ".",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 664,
+      "token": "September",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 665,
+      "token": "2025",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 666,
+      "token": "griff",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 667,
+      "token": "die",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 668,
+      "token": "israelischen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 669,
+      "token": "Luftwaffe",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 670,
+      "token": "mit",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 671,
+      "token": "zehn",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 672,
+      "token": "ballistischen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 673,
+      "token": "Raketen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 674,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 675,
+      "token": "die",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 676,
+      "token": "von",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 677,
+      "token": "acht",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 678,
+      "token": "F",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 679,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 680,
+      "token": "15",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 681,
+      "token": "und",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 682,
+      "token": "vier",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 683,
+      "token": "F",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 684,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 685,
+      "token": "35",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 686,
+      "token": "abgefeuert",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 687,
+      "token": "wurden",
+      "author_id": 11,
+      "author": "Atirador"
+    },
+    {
+      "position": 688,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 689,
+      "token": "ein",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 690,
+      "token": "Treffen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 691,
+      "token": "von",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 692,
+      "token": "Hamas",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 693,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 694,
+      "token": "Führern",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 695,
+      "token": "in",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 696,
+      "token": "Katars",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 697,
+      "token": "Hauptstadt",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 698,
+      "token": "Doha",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 699,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 700,
+      "token": "darunter",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 701,
+      "token": "Chalil",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 702,
+      "token": "al",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 703,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 704,
+      "token": "Hayya",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 705,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 706,
+      "token": "an",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 707,
+      "token": ".",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 708,
+      "token": "Nach",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 709,
+      "token": "Angaben",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 710,
+      "token": "der",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 711,
+      "token": "Hamas",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 712,
+      "token": "wurden",
+      "author_id": 4,
+      "author": "Tohma"
+    },
+    {
+      "position": 713,
+      "token": "sechs",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 714,
+      "token": "Menschen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 715,
+      "token": "getötet",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 716,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 717,
+      "token": "davon",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 718,
+      "token": "keiner",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 719,
+      "token": "der",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 720,
+      "token": "Hamas",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 721,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 722,
+      "token": "Führer",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 723,
+      "token": ".",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 724,
+      "token": "Bei",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 725,
+      "token": "den",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 726,
+      "token": "Todesopfern",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 727,
+      "token": "handelte",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 728,
+      "token": "es",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 729,
+      "token": "sich",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 730,
+      "token": "um",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 731,
+      "token": "al",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 732,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 733,
+      "token": "Hayyas",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 734,
+      "token": "Sohn",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 735,
+      "token": "Humam",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 736,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 737,
+      "token": "seinen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 738,
+      "token": "Büroleiter",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 739,
+      "token": "Dschihad",
+      "author_id": 16,
+      "author": "Machtes"
+    },
+    {
+      "position": 740,
+      "token": "Abu",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 741,
+      "token": "Labal",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 742,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 743,
+      "token": "drei",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 744,
+      "token": "Berater",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 745,
+      "token": "oder",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 746,
+      "token": "Leibwächter",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 747,
+      "token": "und",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 748,
+      "token": "einen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 749,
+      "token": "Lance",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 750,
+      "token": "Corporal",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 751,
+      "token": "der",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 752,
+      "token": "katarischen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 753,
+      "token": "Sicherheitskräfte",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 754,
+      "token": ".",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 755,
+      "token": "Weitere",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 756,
+      "token": "katarische",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 757,
+      "token": "Sicherheitsbeamte",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 758,
+      "token": "wurden",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 759,
+      "token": "verletzt",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 760,
+      "token": ".",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 761,
+      "token": "Auch",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 762,
+      "token": "mehrere",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 763,
+      "token": "Zivilisten",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 764,
+      "token": "wurden",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 765,
+      "token": "verletzt",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 766,
+      "token": ",",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 767,
+      "token": "darunter",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 768,
+      "token": "die",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 769,
+      "token": "Ehefrauen",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 770,
+      "token": "des",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 771,
+      "token": "älteren",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 772,
+      "token": "und",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 773,
+      "token": "des",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 774,
+      "token": "jüngeren",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 775,
+      "token": "al",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 776,
+      "token": "-",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 777,
+      "token": "Hayya",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 778,
+      "token": "sowie",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 779,
+      "token": "weitere",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 780,
+      "token": "Familienangehörige",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 781,
+      "token": ".",
+      "author_id": 25,
+      "author": "Falkmart"
+    },
+    {
+      "position": 782,
+      "token": "Am",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 783,
+      "token": "9",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 784,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 785,
+      "token": "Oktober",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 786,
+      "token": "2025",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 787,
+      "token": "erklärte",
+      "author_id": 5,
+      "author": "Aka"
+    },
+    {
+      "position": 788,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 789,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 790,
+      "token": "Hayya",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 791,
+      "token": "nach",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 792,
+      "token": "Verhandlungen",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 793,
+      "token": "seiner",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 794,
+      "token": "Delegation",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 795,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 796,
+      "token": "Vertretern",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 797,
+      "token": "Trumps",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 798,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 799,
+      "token": "Scharm",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 800,
+      "token": "al",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 801,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 802,
+      "token": "Scheich",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 803,
+      "token": "den",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 804,
+      "token": "Krieg",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 805,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 806,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 807,
+      "token": "für",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 808,
+      "token": "beendet",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 809,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 810,
+      "token": "Unter",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 811,
+      "token": "anderem",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 812,
+      "token": "war",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 813,
+      "token": "auch",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 814,
+      "token": "ein",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 815,
+      "token": "Geiselaustausch",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 816,
+      "token": "vereinbart",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 817,
+      "token": "worden",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 818,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 819,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 820,
+      "token": "chief",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 821,
+      "token": "declares",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 822,
+      "token": "Gaza",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 823,
+      "token": "war",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 824,
+      "token": "over",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 825,
+      "token": ",",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 826,
+      "token": "says",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 827,
+      "token": "terror",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 828,
+      "token": "group",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 829,
+      "token": "confident",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 830,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 831,
+      "token": "Trump",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 832,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 833,
+      "token": "brokered",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 834,
+      "token": "cease",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 835,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 836,
+      "token": "fire",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 837,
+      "token": ".",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 838,
+      "token": "Waffenruhe",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 839,
+      "token": "in",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 840,
+      "token": "Gaza",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 841,
+      "token": ":",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 842,
+      "token": "200",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 843,
+      "token": "US",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 844,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 845,
+      "token": "Soldaten",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 846,
+      "token": "als",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 847,
+      "token": "Sicherheitsgarantie",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 848,
+      "token": "–",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 849,
+      "token": "aber",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 850,
+      "token": "reicht",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 851,
+      "token": "das",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 852,
+      "token": "?",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 853,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 854,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 855,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 856,
+      "token": "Person",
+      "author_id": 9,
+      "author": "Prüm"
+    },
+    {
+      "position": 857,
+      "token": "im",
+      "author_id": 9,
+      "author": "Prüm"
+    },
+    {
+      "position": 858,
+      "token": "Krieg",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 859,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 860,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 861,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 862,
+      "token": "Gaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 863,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 864,
+      "token": "2023",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 865,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 866,
+      "token": ":",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 867,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 868,
+      "token": "-",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 869,
+      "token": "Mitglied",
+      "author_id": 1,
+      "author": "Bernd Rohlfs"
+    },
+    {
+      "position": 870,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 871,
+      "token": ":",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 872,
+      "token": "Geboren",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 873,
+      "token": "1960",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 874,
+      "token": "Kategorie",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 875,
+      "token": ":",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 876,
+      "token": "Mann",
+      "author_id": 2,
+      "author": "M2k~dewiki"
+    }
+  ]
+}

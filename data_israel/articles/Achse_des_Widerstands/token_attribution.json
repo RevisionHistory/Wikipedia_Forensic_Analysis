@@ -1,0 +1,4649 @@
+{
+  "total_tokens": 774,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "„",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": "Achse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 2,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 3,
+      "token": "Widerstands",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 4,
+      "token": "“",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 5,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 6,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 7,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 8,
+      "token": "2004",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 9,
+      "token": "von",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 10,
+      "token": "pro",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 11,
+      "token": "-",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 12,
+      "token": "iranischen",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 13,
+      "token": "Publizisten",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 14,
+      "token": "verwendete",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": "Bezeichnung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 17,
+      "token": "ein",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 18,
+      "token": "primär",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 19,
+      "token": "antiwestlich",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 20,
+      "token": "und",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 21,
+      "token": "antiisraelisch",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 22,
+      "token": "ausgerichtetes",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 23,
+      "token": "lockeres",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 24,
+      "token": "Bündnis",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 25,
+      "token": "von",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 26,
+      "token": "primär",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 27,
+      "token": "schiitischen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 28,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 29,
+      "token": "ihnen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 30,
+      "token": "nahestehenden",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 31,
+      "token": ",",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 32,
+      "token": "aber",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 33,
+      "token": "auch",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 34,
+      "token": "sunnitischen",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 35,
+      "token": "Kräften",
+      "author_id": 4,
+      "author": "46.114.2.36"
+    },
+    {
+      "position": 36,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 37,
+      "token": "arabischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 38,
+      "token": "Ländern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 39,
+      "token": "unter",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 40,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 41,
+      "token": "inoffiziellen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 42,
+      "token": "Führung",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 43,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 44,
+      "token": "Förderung",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 45,
+      "token": "der",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 46,
+      "token": "iranischen",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 47,
+      "token": "Regierung",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 48,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 49,
+      "token": "Nach",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 50,
+      "token": "dem",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 51,
+      "token": "Terrorangriff",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 52,
+      "token": "der",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 53,
+      "token": "Hamas",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 54,
+      "token": "auf",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 55,
+      "token": "Israel",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 56,
+      "token": "2023",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 57,
+      "token": "ergriffen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 58,
+      "token": "verschiedene",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 59,
+      "token": "Fraktionen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 60,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 61,
+      "token": "Achse",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 62,
+      "token": "militärisch",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 63,
+      "token": "Partei",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 64,
+      "token": "für",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 65,
+      "token": "die",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 66,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 67,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 68,
+      "token": "Die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 69,
+      "token": "militärische",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 70,
+      "token": "Bedeutung",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 71,
+      "token": "und",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 72,
+      "token": "der",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 73,
+      "token": "politische",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 74,
+      "token": "Zusammenhalt",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 75,
+      "token": "des",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 76,
+      "token": "Bündnisses",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 77,
+      "token": "wurden",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 78,
+      "token": "verstärkt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 79,
+      "token": "diskutiert",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 80,
+      "token": ".",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 81,
+      "token": "Wortherkunft",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 82,
+      "token": "Das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 83,
+      "token": "Schlagwort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 84,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 85,
+      "token": "geprägt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 86,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 87,
+      "token": "Antwort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 88,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 89,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 90,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 91,
+      "token": "George",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 92,
+      "token": "W",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 93,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 94,
+      "token": "Bush",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 95,
+      "token": "postulierte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 96,
+      "token": "„",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 97,
+      "token": "Achse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 98,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 99,
+      "token": "Bösen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 100,
+      "token": "“",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 101,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 102,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 103,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 104,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 105,
+      "token": "unter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 106,
+      "token": "anderem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 107,
+      "token": "die",
+      "author_id": 20,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 108,
+      "token": "Islamische",
+      "author_id": 20,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 109,
+      "token": "Republik",
+      "author_id": 20,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 110,
+      "token": "Iran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 111,
+      "token": "zählte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 112,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 113,
+      "token": "Bündnispartner",
+      "author_id": 15,
+      "author": "Di3-Fi3d3l"
+    },
+    {
+      "position": 114,
+      "token": "Die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 115,
+      "token": "Achse",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 116,
+      "token": "umfasst",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 117,
+      "token": "neben",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 118,
+      "token": "dem",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 119,
+      "token": "Iran",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 120,
+      "token": "Milizen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 121,
+      "token": "in",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 122,
+      "token": "Syrien",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 123,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 124,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 125,
+      "token": "Irak",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 126,
+      "token": ",",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 127,
+      "token": "die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 128,
+      "token": "Hisbollah",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 129,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 130,
+      "token": "Libanon",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 131,
+      "token": ",",
+      "author_id": 8,
+      "author": "2A02:3037:20A:E3CA:C9AB:6D52:63E8:F9F3"
+    },
+    {
+      "position": 132,
+      "token": "die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 133,
+      "token": "Huthi",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 134,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 135,
+      "token": "Jemen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 136,
+      "token": ",",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 137,
+      "token": "die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 138,
+      "token": "Hamas",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 139,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 140,
+      "token": "weitere",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 141,
+      "token": "palästinensische",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 142,
+      "token": "Milizen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 143,
+      "token": "sowie",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 144,
+      "token": "die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 145,
+      "token": "Al",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 146,
+      "token": "-",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 147,
+      "token": "Ashtar",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 148,
+      "token": "-",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 149,
+      "token": "Brigaden",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 150,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 151,
+      "token": "Bahrain",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 152,
+      "token": ".",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 153,
+      "token": "Bis",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 154,
+      "token": "zu",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 155,
+      "token": "dessen",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 156,
+      "token": "Sturz",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 157,
+      "token": "gehörte",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 158,
+      "token": "das",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 159,
+      "token": "Assad",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 160,
+      "token": "-",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 161,
+      "token": "Regime",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 162,
+      "token": "in",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 163,
+      "token": "Syrien",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 164,
+      "token": "ebenfalls",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 165,
+      "token": "dazu",
+      "author_id": 17,
+      "author": "79.220.156.199"
+    },
+    {
+      "position": 166,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 167,
+      "token": "Unterstützt",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 168,
+      "token": "wird",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 169,
+      "token": "das",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 170,
+      "token": "Bündnis",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 171,
+      "token": "unter",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 172,
+      "token": "anderem",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 173,
+      "token": "von",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 174,
+      "token": "Nordkorea",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 175,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 176,
+      "token": "Venezuela",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 177,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 178,
+      "token": "Neben",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 179,
+      "token": "israelischen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 180,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 181,
+      "token": "anderen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 182,
+      "token": "westlichen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 183,
+      "token": "Kräften",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 184,
+      "token": "bekämpfen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 185,
+      "token": "Mitglieder",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 186,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 187,
+      "token": "Achse",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 188,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 189,
+      "token": "aktiv",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 190,
+      "token": "sunnitische",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 191,
+      "token": "Kräfte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 192,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 193,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 194,
+      "token": "Ländern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 195,
+      "token": "ihrer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 196,
+      "token": "Aktivität",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 197,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 198,
+      "token": "insbesondere",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 199,
+      "token": "im",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 200,
+      "token": "Bürgerkrieg",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 201,
+      "token": "in",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 202,
+      "token": "Syrien",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 203,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 204,
+      "token": "im",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 205,
+      "token": "Bürgerkrieg",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 206,
+      "token": "im",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 207,
+      "token": "Jemen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 208,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 209,
+      "token": "Andererseits",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 210,
+      "token": "leistet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 211,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 212,
+      "token": "Achse",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 213,
+      "token": "aber",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 214,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 215,
+      "token": "direkte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 216,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 217,
+      "token": "indirekte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 218,
+      "token": "Unterstützung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 219,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 220,
+      "token": "sunnitische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 221,
+      "token": "Milizen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 222,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 223,
+      "token": "Kampf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 224,
+      "token": "gegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 225,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 226,
+      "token": "angenommenen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 227,
+      "token": "Hauptfeinde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 228,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 229,
+      "token": "namentlich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 230,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 231,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 232,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 233,
+      "token": "ihrem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 234,
+      "token": "Kampf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 235,
+      "token": "gegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 236,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 237,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 238,
+      "token": "Seit",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 239,
+      "token": "den",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 240,
+      "token": "frühen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 241,
+      "token": "2000ern",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 242,
+      "token": "unterstützt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 243,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 244,
+      "token": "Iran",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 245,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 246,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 247,
+      "token": "wesentlich",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 248,
+      "token": "finanziell",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 249,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 250,
+      "token": "mit",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 251,
+      "token": "Waffentechnik",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 252,
+      "token": ",",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 253,
+      "token": "weshalb",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 254,
+      "token": "sie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 255,
+      "token": "ebenfalls",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 256,
+      "token": "zur",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 257,
+      "token": "Achse",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 258,
+      "token": "gezählt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 259,
+      "token": "wurde",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 260,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 261,
+      "token": "Im",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 262,
+      "token": "syrischen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 263,
+      "token": "Bürgerkrieg",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 264,
+      "token": "ab",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 265,
+      "token": "2011",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 266,
+      "token": "stellte",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 267,
+      "token": "sich",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 268,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 269,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 270,
+      "token": "aber",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 271,
+      "token": "gegen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 272,
+      "token": "Assads",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 273,
+      "token": "brutales",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 274,
+      "token": "Vorgehen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 275,
+      "token": "gegen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 276,
+      "token": "sunnitische",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 277,
+      "token": "Aufständische",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 278,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 279,
+      "token": "bezog",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 280,
+      "token": "damit",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 281,
+      "token": "Position",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 282,
+      "token": "gegen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 283,
+      "token": "ein",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 284,
+      "token": "Achsenmitglied",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 285,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 286,
+      "token": "Ab",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 287,
+      "token": "2021",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 288,
+      "token": "intensivierte",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 289,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 290,
+      "token": "Iran",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 291,
+      "token": "seine",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 292,
+      "token": "Beziehungen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 293,
+      "token": "zur",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 294,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 295,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 296,
+      "token": "sorgte",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 297,
+      "token": "für",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 298,
+      "token": "eine",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 299,
+      "token": "Annäherung",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 300,
+      "token": "mit",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 301,
+      "token": "Damaskus",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 302,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 303,
+      "token": "Im",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 304,
+      "token": "Oktober",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 305,
+      "token": "2022",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 306,
+      "token": "legten",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 307,
+      "token": "Syrien",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 308,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 309,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 310,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 311,
+      "token": "offiziell",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 312,
+      "token": "den",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 313,
+      "token": "Konflikt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 314,
+      "token": "bei",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 315,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 316,
+      "token": "Zum",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 317,
+      "token": "Terrorangriff",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 318,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 319,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 320,
+      "token": "auf",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 321,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 322,
+      "token": "2023",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 323,
+      "token": "wurde",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 324,
+      "token": "medial",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 325,
+      "token": "teils",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 326,
+      "token": "kommentiert",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 327,
+      "token": ",",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 328,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 329,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 330,
+      "token": "habe",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 331,
+      "token": "den",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 332,
+      "token": "Überfall",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 333,
+      "token": "auch",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 334,
+      "token": "vor",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 335,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 336,
+      "token": "Achse",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 337,
+      "token": "geheim",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 338,
+      "token": "gehalten",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 339,
+      "token": ",",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 340,
+      "token": "nach",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 341,
+      "token": "welcher",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 342,
+      "token": "Interpretation",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 343,
+      "token": "sie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 344,
+      "token": "also",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 345,
+      "token": "nicht",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 346,
+      "token": "in",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 347,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 348,
+      "token": "selbige",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 349,
+      "token": "inkludiert",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 350,
+      "token": "wurde",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 351,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 352,
+      "token": "Seitdem",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 353,
+      "token": "wird",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 354,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 355,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 356,
+      "token": "aber",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 357,
+      "token": "konsequent",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 358,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 359,
+      "token": "Achse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 360,
+      "token": "gezählt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 361,
+      "token": ".",
+      "author_id": 20,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 362,
+      "token": "Militärische",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 363,
+      "token": "Konflikte",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 364,
+      "token": "seit",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 365,
+      "token": "2023",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 366,
+      "token": "und",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 367,
+      "token": "Gültigkeitsfrage",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 368,
+      "token": "Verstärkte",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 369,
+      "token": "Aufmerksamkeit",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 370,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 371,
+      "token": "internationalen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 372,
+      "token": "Medien",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 373,
+      "token": "erhielt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 374,
+      "token": "das",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 375,
+      "token": "Bündnis",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 376,
+      "token": "durch",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 377,
+      "token": "den",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 378,
+      "token": "Terrorangriff",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 379,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 380,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 381,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 382,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 383,
+      "token": "2023",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 384,
+      "token": "ab",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 385,
+      "token": "7",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 386,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 387,
+      "token": "Oktober",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 388,
+      "token": "2023",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 389,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 390,
+      "token": "Dieser",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 391,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 392,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 393,
+      "token": "Vertretern",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 394,
+      "token": "des",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 395,
+      "token": "Bündnisses",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 396,
+      "token": "gelobt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 397,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 398,
+      "token": "verherrlicht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 399,
+      "token": ";",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 400,
+      "token": "es",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 401,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 402,
+      "token": "aber",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 403,
+      "token": "gemäß",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 404,
+      "token": "Bekundungen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 405,
+      "token": "ihrer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 406,
+      "token": "Vertreter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 407,
+      "token": "daran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 408,
+      "token": "nicht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 409,
+      "token": "beteiligt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 410,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 411,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 412,
+      "token": "nicht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 413,
+      "token": "informiert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 414,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 415,
+      "token": "Diese",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 416,
+      "token": "Einschätzung",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 417,
+      "token": "wird",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 418,
+      "token": "auch",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 419,
+      "token": "von",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 420,
+      "token": "westlichen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 421,
+      "token": "Geheimdiensten",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 422,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 423,
+      "token": "Nahostexperten",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 424,
+      "token": "geteilt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 425,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 426,
+      "token": "In",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 427,
+      "token": "Folge",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 428,
+      "token": "schalteten",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 429,
+      "token": "sich",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 430,
+      "token": "aber",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 431,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 432,
+      "token": "Hisbollah",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 433,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 434,
+      "token": "die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 435,
+      "token": "Huthi",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 436,
+      "token": "mit",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 437,
+      "token": "Raketenangriffen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 438,
+      "token": "in",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 439,
+      "token": "den",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 440,
+      "token": "Krieg",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 441,
+      "token": "ein",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 442,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 443,
+      "token": "Zunächst",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 444,
+      "token": "feuerten",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 445,
+      "token": "beide",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 446,
+      "token": "auf",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 447,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 448,
+      "token": ".",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 449,
+      "token": "Die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 450,
+      "token": "Hisbollah",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 451,
+      "token": "wurde",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 452,
+      "token": "teilweise",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 453,
+      "token": "aus",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 454,
+      "token": "Israel",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 455,
+      "token": "zurück",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 456,
+      "token": "angegriffen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 457,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 458,
+      "token": "Die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 459,
+      "token": "Huthi",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 460,
+      "token": "griffen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 461,
+      "token": "später",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 462,
+      "token": "auch",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 463,
+      "token": "Handelsschiffe",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 464,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 465,
+      "token": "Roten",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 466,
+      "token": "Meer",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 467,
+      "token": "an",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 468,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 469,
+      "token": "wurden",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 470,
+      "token": "daraufhin",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 471,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 472,
+      "token": "Januar",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 473,
+      "token": "2024",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 474,
+      "token": "von",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 475,
+      "token": "den",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 476,
+      "token": "USA",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 477,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 478,
+      "token": "dem",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 479,
+      "token": "Vereinigten",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 480,
+      "token": "Königreich",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 481,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 482,
+      "token": "Jemen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 483,
+      "token": "beschossen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 484,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 485,
+      "token": "Zuvor",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 486,
+      "token": "waren",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 487,
+      "token": "bereits",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 488,
+      "token": "auch",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 489,
+      "token": "die",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 490,
+      "token": "amerikanischen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 491,
+      "token": "Basen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 492,
+      "token": "im",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 493,
+      "token": "Irak",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 494,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 495,
+      "token": "in",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 496,
+      "token": "Syrien",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 497,
+      "token": "verstärkten",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 498,
+      "token": "Drohnen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 499,
+      "token": "-",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 500,
+      "token": "und",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 501,
+      "token": "Raketenangriffen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 502,
+      "token": "von",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 503,
+      "token": "Milizen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 504,
+      "token": "des",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 505,
+      "token": "Bündnisses",
+      "author_id": 5,
+      "author": "46.114.3.212"
+    },
+    {
+      "position": 506,
+      "token": "ausgesetzt",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 507,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 508,
+      "token": "Am",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 509,
+      "token": "15",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 510,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 511,
+      "token": "/",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 512,
+      "token": "16",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 513,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 514,
+      "token": "Januar",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 515,
+      "token": "2024",
+      "author_id": 9,
+      "author": "M Huhn"
+    },
+    {
+      "position": 516,
+      "token": "schoss",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 517,
+      "token": "der",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 518,
+      "token": "Iran",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 519,
+      "token": "innerhalb",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 520,
+      "token": "von",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 521,
+      "token": "weniger",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 522,
+      "token": "als",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 523,
+      "token": "24",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 524,
+      "token": "Stunden",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 525,
+      "token": "aus",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 526,
+      "token": "verschiedenen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 527,
+      "token": "Gründen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 528,
+      "token": "mehrere",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 529,
+      "token": "Raketen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 530,
+      "token": "auf",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 531,
+      "token": "Syrien",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 532,
+      "token": ",",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 533,
+      "token": "Kurdistan",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 534,
+      "token": "im",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 535,
+      "token": "Nordirak",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 536,
+      "token": "und",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 537,
+      "token": "Pakistan",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 538,
+      "token": "ab",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 539,
+      "token": "und",
+      "author_id": 9,
+      "author": "M Huhn"
+    },
+    {
+      "position": 540,
+      "token": "tötete",
+      "author_id": 9,
+      "author": "M Huhn"
+    },
+    {
+      "position": 541,
+      "token": "zahlreiche",
+      "author_id": 9,
+      "author": "M Huhn"
+    },
+    {
+      "position": 542,
+      "token": "Zivilisten",
+      "author_id": 9,
+      "author": "M Huhn"
+    },
+    {
+      "position": 543,
+      "token": "in",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 544,
+      "token": "den",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 545,
+      "token": "betroffenen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 546,
+      "token": "Ländern",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 547,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 548,
+      "token": "Die",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 549,
+      "token": "Angriffe",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 550,
+      "token": "wurden",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 551,
+      "token": "international",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 552,
+      "token": "verurteilt",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 553,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 554,
+      "token": "Zwei",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 555,
+      "token": "Tage",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 556,
+      "token": "später",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 557,
+      "token": "schoss",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 558,
+      "token": "Pakistan",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 559,
+      "token": "zurück",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 560,
+      "token": ",",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 561,
+      "token": "was",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 562,
+      "token": "ebenfalls",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 563,
+      "token": "Todesfälle",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 564,
+      "token": "verursachte",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 565,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 566,
+      "token": "zeit",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 567,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 568,
+      "token": "de",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 569,
+      "token": ",",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 570,
+      "token": "abgerufen",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 571,
+      "token": "am",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 572,
+      "token": "18",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 573,
+      "token": ".",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 574,
+      "token": "Januar",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 575,
+      "token": "2024",
+      "author_id": 6,
+      "author": "Vergänglichkeit"
+    },
+    {
+      "position": 576,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 577,
+      "token": "Als",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 578,
+      "token": "der",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 579,
+      "token": "Iran",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 580,
+      "token": "im",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 581,
+      "token": "Juni",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 582,
+      "token": "2025",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 583,
+      "token": "von",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 584,
+      "token": "Israel",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 585,
+      "token": "angegriffen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 586,
+      "token": "wurde",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 587,
+      "token": "und",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 588,
+      "token": "der",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 589,
+      "token": "Israelisch",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 590,
+      "token": "-",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 591,
+      "token": "Iranische",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 592,
+      "token": "Krieg",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 593,
+      "token": "ausbrach",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 594,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 595,
+      "token": "reagierten",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 596,
+      "token": "die",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 597,
+      "token": "inoffiziellen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 598,
+      "token": "Bündnispartner",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 599,
+      "token": "Hisbollah",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 600,
+      "token": "und",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 601,
+      "token": "Hamas",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 602,
+      "token": "kaum",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 603,
+      "token": "oder",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 604,
+      "token": "gar",
+      "author_id": 19,
+      "author": "Doc.Heintz"
+    },
+    {
+      "position": 605,
+      "token": "nicht",
+      "author_id": 19,
+      "author": "Doc.Heintz"
+    },
+    {
+      "position": 606,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 607,
+      "token": "da",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 608,
+      "token": "sie",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 609,
+      "token": "durch",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 610,
+      "token": "den",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 611,
+      "token": "Krieg",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 612,
+      "token": "in",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 613,
+      "token": "Israel",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 614,
+      "token": "und",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 615,
+      "token": "Gaza",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 616,
+      "token": "seit",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 617,
+      "token": "2023",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 618,
+      "token": "und",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 619,
+      "token": "dem",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 620,
+      "token": "Krieg",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 621,
+      "token": "in",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 622,
+      "token": "Libanon",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 623,
+      "token": "bereits",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 624,
+      "token": "äußerst",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 625,
+      "token": "geschwächt",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 626,
+      "token": "waren",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 627,
+      "token": ".",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 628,
+      "token": "Auch",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 629,
+      "token": "die",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 630,
+      "token": "Huthis",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 631,
+      "token": "blieben",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 632,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 633,
+      "token": "von",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 634,
+      "token": "wenigen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 635,
+      "token": "Angriffsversuchen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 636,
+      "token": "abgesehen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 637,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 638,
+      "token": "weitestgehend",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 639,
+      "token": "teilnahmslos",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 640,
+      "token": ".",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 641,
+      "token": "Vor",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 642,
+      "token": "dem",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 643,
+      "token": "Hintergrund",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 644,
+      "token": "dieser",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 645,
+      "token": "Inaktivität",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 646,
+      "token": "bzw",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 647,
+      "token": ".",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 648,
+      "token": "militärischen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 649,
+      "token": "Schwäche",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 650,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 651,
+      "token": "die",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 652,
+      "token": "sich",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 653,
+      "token": "auch",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 654,
+      "token": "bei",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 655,
+      "token": "den",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 656,
+      "token": "iranischen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 657,
+      "token": "Streitkräften",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 658,
+      "token": "und",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 659,
+      "token": "den",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 660,
+      "token": "iranischen",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 661,
+      "token": "Revolutionsgarden",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 662,
+      "token": "offenbarte",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 663,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 664,
+      "token": "wurde",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 665,
+      "token": "die",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 666,
+      "token": "Frage",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 667,
+      "token": "gestellt",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 668,
+      "token": ",",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 669,
+      "token": "ob",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 670,
+      "token": "die",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 671,
+      "token": "sogenannte",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 672,
+      "token": "„",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 673,
+      "token": "Achse",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 674,
+      "token": "des",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 675,
+      "token": "Widerstands",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 676,
+      "token": "“",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 677,
+      "token": "noch",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 678,
+      "token": "ihre",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 679,
+      "token": "Gültigkeit",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 680,
+      "token": "hat",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 681,
+      "token": ".",
+      "author_id": 18,
+      "author": "2003:E4:BF05:3700:6CEF:376A:5A5A:78C1"
+    },
+    {
+      "position": 682,
+      "token": "Weblinks",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 683,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 684,
+      "token": "«",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 685,
+      "token": "Achse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 686,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 687,
+      "token": "Widerstands",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 688,
+      "token": "»",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 689,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 690,
+      "token": "NZZ",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 691,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 692,
+      "token": "7",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 693,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 694,
+      "token": "Mai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 695,
+      "token": "2016",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 696,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 697,
+      "token": "»",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 698,
+      "token": "Achse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 699,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 700,
+      "token": "Widerstands",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 701,
+      "token": "«",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 702,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 703,
+      "token": "Irans",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 704,
+      "token": "Expansion",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 705,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 706,
+      "token": "Nahen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 707,
+      "token": "Osten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 708,
+      "token": "stößt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 709,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 710,
+      "token": "Grenzen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 711,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 712,
+      "token": "SWP",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 713,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 714,
+      "token": "2",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 715,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 716,
+      "token": "Juli",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 717,
+      "token": "2021",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 718,
+      "token": "Irans",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 719,
+      "token": "«",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 720,
+      "token": "Achse",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 721,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 722,
+      "token": "Widerstands",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 723,
+      "token": "»",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 724,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 725,
+      "token": "Droht",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 726,
+      "token": "jetzt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 727,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 728,
+      "token": "Flächenbrand",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 729,
+      "token": "?",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 730,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 731,
+      "token": "SRF",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 732,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 733,
+      "token": "2",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 734,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 735,
+      "token": "November",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 736,
+      "token": "2023",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 737,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 738,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 739,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 740,
+      "token": "Politisches",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 741,
+      "token": "Schlagwort",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 742,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 743,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 744,
+      "token": "Außenpolitik",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 745,
+      "token": "(",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 746,
+      "token": "Iran",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 747,
+      "token": ")",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 748,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 749,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 750,
+      "token": "Außenpolitik",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 751,
+      "token": "(",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 752,
+      "token": "Syrien",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 753,
+      "token": ")",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 754,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 755,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 756,
+      "token": "Hisbollah",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 757,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 758,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 759,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 760,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 761,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 762,
+      "token": "Irak",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 763,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 764,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 765,
+      "token": "Jemen",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 766,
+      "token": "Kategorie",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 767,
+      "token": ":",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 768,
+      "token": "Terrorangriff",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 769,
+      "token": "der",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 770,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 771,
+      "token": "auf",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 772,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "KnightMove"
+    },
+    {
+      "position": 773,
+      "token": "2023",
+      "author_id": 1,
+      "author": "KnightMove"
+    }
+  ]
+}

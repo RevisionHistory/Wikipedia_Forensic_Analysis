@@ -1,0 +1,8675 @@
+{
+  "total_tokens": 1445,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "mini",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 1,
+      "token": "|",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 2,
+      "token": "Eine",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 3,
+      "token": "Shahed",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 4,
+      "token": "136",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 5,
+      "token": "auf",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 6,
+      "token": "einer",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 7,
+      "token": "Ausstellung",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 8,
+      "token": "in",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 9,
+      "token": "Qom",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 10,
+      "token": ",",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 11,
+      "token": "2023",
+      "author_id": 87,
+      "author": "Michael32710"
+    },
+    {
+      "position": 12,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": "Shahed",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 14,
+      "token": "136",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": "(",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 16,
+      "token": ")",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 17,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 18,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 19,
+      "token": "unbemanntes",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 20,
+      "token": "Luftfahrzeug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 21,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 22,
+      "token": "iranischen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 23,
+      "token": "Firma",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 24,
+      "token": "Iran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 25,
+      "token": "Aircraft",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 26,
+      "token": "Manufacturing",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 27,
+      "token": "Industrial",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 28,
+      "token": "Company",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 29,
+      "token": "(",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 30,
+      "token": "HESA",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 31,
+      "token": ")",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 32,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 33,
+      "token": "Es",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 34,
+      "token": "handelt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 35,
+      "token": "sich",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 36,
+      "token": "um",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 37,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 38,
+      "token": "Einweg",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 39,
+      "token": "-",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 40,
+      "token": "Drohne",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 41,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 42,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 43,
+      "token": "aufgrund",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 44,
+      "token": "ihrer",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 45,
+      "token": "einfachen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 46,
+      "token": "Konstruktion",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 47,
+      "token": "und",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 48,
+      "token": "geringen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 49,
+      "token": "Kosten",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 50,
+      "token": "in",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 51,
+      "token": "großen",
+      "author_id": 28,
+      "author": "2A01:598:80B1:8943:3154:9271:F58B:6387"
+    },
+    {
+      "position": 52,
+      "token": "Mengen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 53,
+      "token": "eingesetzt",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 54,
+      "token": "wird",
+      "author_id": 34,
+      "author": "Kalorie"
+    },
+    {
+      "position": 55,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 56,
+      "token": "allerdings",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 57,
+      "token": "nach",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 58,
+      "token": "dem",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 59,
+      "token": "Start",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 60,
+      "token": "nicht",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 61,
+      "token": "mehr",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 62,
+      "token": "zurückgerufen",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 63,
+      "token": "werden",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 64,
+      "token": "kann",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 65,
+      "token": ".",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 66,
+      "token": "Geschichte",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 67,
+      "token": "Es",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 68,
+      "token": "gibt",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 69,
+      "token": "Hinweise",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 70,
+      "token": "darauf",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 71,
+      "token": ",",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 72,
+      "token": "dass",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 73,
+      "token": "die",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 74,
+      "token": "von",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 75,
+      "token": "Dornier",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 76,
+      "token": "gefertigte",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 77,
+      "token": "Drohne",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 78,
+      "token": "DAR",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 79,
+      "token": "als",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 80,
+      "token": "Muster",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 81,
+      "token": "für",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 82,
+      "token": "die",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 83,
+      "token": "iranische",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 84,
+      "token": "Entwicklung",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 85,
+      "token": "gelten",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 86,
+      "token": "könnte",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 87,
+      "token": ".",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 88,
+      "token": "Optisch",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 89,
+      "token": "sehen",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 90,
+      "token": "sich",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 91,
+      "token": "beide",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 92,
+      "token": "Drohnen",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 93,
+      "token": "extrem",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 94,
+      "token": "ähnlich",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 95,
+      "token": ",",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 96,
+      "token": "zumal",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 97,
+      "token": "sich",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 98,
+      "token": "auch",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 99,
+      "token": "die",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 100,
+      "token": "Funktionsweise",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 101,
+      "token": "gleicht",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 102,
+      "token": ".",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 103,
+      "token": "Die",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 104,
+      "token": "Entwicklung",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 105,
+      "token": "von",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 106,
+      "token": "Dornier",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 107,
+      "token": "stammt",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 108,
+      "token": "aus",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 109,
+      "token": "den",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 110,
+      "token": "1980er",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 111,
+      "token": "-",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 112,
+      "token": "Jahren",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 113,
+      "token": "und",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 114,
+      "token": "wurde",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 115,
+      "token": "nach",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 116,
+      "token": "dem",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 117,
+      "token": "Ende",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 118,
+      "token": "des",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 119,
+      "token": "Kalten",
+      "author_id": 40,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 120,
+      "token": "Krieges",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 121,
+      "token": "nicht",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 122,
+      "token": "weitergeführt",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 123,
+      "token": ".",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 124,
+      "token": "Eine",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 125,
+      "token": "funktionell",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 126,
+      "token": "und",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 127,
+      "token": "äußerlich",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 128,
+      "token": "ähnliche",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 129,
+      "token": "Einweg",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 130,
+      "token": "-",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 131,
+      "token": "Drohne",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 132,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 133,
+      "token": "die",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 134,
+      "token": "israelische",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 135,
+      "token": "IAI",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 136,
+      "token": "Harpy",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 137,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 138,
+      "token": "fand",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 139,
+      "token": "in",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 140,
+      "token": "den",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 141,
+      "token": "2000er",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 142,
+      "token": "/",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 143,
+      "token": "2010er",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 144,
+      "token": "-",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 145,
+      "token": "Jahren",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 146,
+      "token": "große",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 147,
+      "token": "Verbreitung",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 148,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 149,
+      "token": "die",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 150,
+      "token": "Entwicklerfirma",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 151,
+      "token": "wurde",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 152,
+      "token": "später",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 153,
+      "token": "von",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 154,
+      "token": "China",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 155,
+      "token": "erworben",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 156,
+      "token": ".",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 157,
+      "token": "Danach",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 158,
+      "token": "erfolgte",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 159,
+      "token": "dort",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 160,
+      "token": "die",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 161,
+      "token": "Produktion",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 162,
+      "token": "von",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 163,
+      "token": "Drohnen",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 164,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 165,
+      "token": "die",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 166,
+      "token": "dem",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 167,
+      "token": "Harpy",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 168,
+      "token": "-",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 169,
+      "token": "System",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 170,
+      "token": "ähnelten",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 171,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 172,
+      "token": "Die",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 173,
+      "token": "Harpy",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 174,
+      "token": "soll",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 175,
+      "token": "schließlich",
+      "author_id": 40,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 176,
+      "token": "vom",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 177,
+      "token": "Iran",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 178,
+      "token": "kopiert",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 179,
+      "token": "worden",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 180,
+      "token": "sein",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 181,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 182,
+      "token": "um",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 183,
+      "token": "die",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 184,
+      "token": "Shahed",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 185,
+      "token": "136",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 186,
+      "token": "zu",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 187,
+      "token": "entwickeln",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 188,
+      "token": ".",
+      "author_id": 97,
+      "author": "80.147.27.54"
+    },
+    {
+      "position": 189,
+      "token": "\"",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 190,
+      "token": "Europe",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 191,
+      "token": "comes",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 192,
+      "token": "full",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 193,
+      "token": "circle",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 194,
+      "token": "on",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 195,
+      "token": "loitering",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 196,
+      "token": "munitions",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 197,
+      "token": "\"",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 198,
+      "token": "iiaa",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 199,
+      "token": ".",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 200,
+      "token": "org",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 201,
+      "token": "vom",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 202,
+      "token": "2",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 203,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 204,
+      "token": "Februar",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 205,
+      "token": "2024",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 206,
+      "token": "\"",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 207,
+      "token": "First",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 208,
+      "token": "Shahed",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 209,
+      "token": "-",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 210,
+      "token": "136",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 211,
+      "token": "Prototype",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 212,
+      "token": "was",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 213,
+      "token": "Created",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 214,
+      "token": "in",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 215,
+      "token": "Germany",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 216,
+      "token": "in",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 217,
+      "token": "the",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 218,
+      "token": "1980s",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 219,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 220,
+      "token": "and",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 221,
+      "token": "It",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 222,
+      "token": "was",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 223,
+      "token": "Called",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 224,
+      "token": "DAR",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 225,
+      "token": "\"",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 226,
+      "token": "defence",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 227,
+      "token": "-",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 228,
+      "token": "ua",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 229,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 230,
+      "token": "com",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 231,
+      "token": "vom",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 232,
+      "token": "2",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 233,
+      "token": ".",
+      "author_id": 40,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 234,
+      "token": "Februar",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 235,
+      "token": "2024",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 236,
+      "token": "Charakteristik",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 237,
+      "token": "Die",
+      "author_id": 14,
+      "author": "Matthias Knoll"
+    },
+    {
+      "position": 238,
+      "token": "Shahed",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 239,
+      "token": "136",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 240,
+      "token": "ist",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 241,
+      "token": "ein",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 242,
+      "token": "relativ",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 243,
+      "token": "langsamer",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 244,
+      "token": "Deltaflügler",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 245,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 246,
+      "token": "der",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 247,
+      "token": "von",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 248,
+      "token": "einem",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 249,
+      "token": "Schub",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 250,
+      "token": "-",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 251,
+      "token": "Propeller",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 252,
+      "token": "am",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 253,
+      "token": "Heck",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 254,
+      "token": "mit",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 255,
+      "token": "Zweitaktmotor",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 256,
+      "token": "angetrieben",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 257,
+      "token": "wird",
+      "author_id": 73,
+      "author": "RoBri"
+    },
+    {
+      "position": 258,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 259,
+      "token": "Die",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 260,
+      "token": "Drohne",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 261,
+      "token": "fliegt",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 262,
+      "token": "nach",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 263,
+      "token": "dem",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 264,
+      "token": "Start",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 265,
+      "token": "autonom",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 266,
+      "token": ",",
+      "author_id": 75,
+      "author": "X-angel"
+    },
+    {
+      "position": 267,
+      "token": "ist",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 268,
+      "token": "im",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 269,
+      "token": "Flug",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 270,
+      "token": "„",
+      "author_id": 34,
+      "author": "Kalorie"
+    },
+    {
+      "position": 271,
+      "token": "taub",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 272,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 273,
+      "token": "blind",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 274,
+      "token": "“",
+      "author_id": 34,
+      "author": "Kalorie"
+    },
+    {
+      "position": 275,
+      "token": "Porträt",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 276,
+      "token": "eines",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 277,
+      "token": "Märtyrers",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 278,
+      "token": "am",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 279,
+      "token": "Himmel",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 280,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 281,
+      "token": "Ukraine",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 282,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 283,
+      "token": "Nowaja",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 284,
+      "token": "gaseta",
+      "author_id": 67,
+      "author": "Hüttentom"
+    },
+    {
+      "position": 285,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 286,
+      "token": "Europa",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 287,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 288,
+      "token": "21",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 289,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 290,
+      "token": "Oktober",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 291,
+      "token": "2022",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 292,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 293,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 294,
+      "token": "nicht",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 295,
+      "token": "mehr",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 296,
+      "token": "beeinflussbar",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 297,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 298,
+      "token": "Beim",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 299,
+      "token": "Start",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 300,
+      "token": "wird",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 301,
+      "token": "die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 302,
+      "token": "Drohne",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 303,
+      "token": "von",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 304,
+      "token": "einer",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 305,
+      "token": "Rakete",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 306,
+      "token": "unterstützt",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 307,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 308,
+      "token": "die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 309,
+      "token": "kurz",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 310,
+      "token": "danach",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 311,
+      "token": "abgeworfen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 312,
+      "token": "wird",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 313,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 314,
+      "token": "Die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 315,
+      "token": "Drohne",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 316,
+      "token": "trägt",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 317,
+      "token": "eine",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 318,
+      "token": "Sprengladung",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 319,
+      "token": "von",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 320,
+      "token": "bis",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 321,
+      "token": "zu",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 322,
+      "token": "60",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 323,
+      "token": "kg",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 324,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 325,
+      "token": "die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 326,
+      "token": "beim",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 327,
+      "token": "Einschlag",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 328,
+      "token": "im",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 329,
+      "token": "Ziel",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 330,
+      "token": "detoniert",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 331,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 332,
+      "token": "Die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 333,
+      "token": "Shahed",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 334,
+      "token": "136",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 335,
+      "token": "verwendet",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 336,
+      "token": "kommerzielle",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 337,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 338,
+      "token": "preisgünstige",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 339,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 340,
+      "token": "zivile",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 341,
+      "token": "GPS",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 342,
+      "token": "-",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 343,
+      "token": "Empfänger",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 344,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 345,
+      "token": "wie",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 346,
+      "token": "sie",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 347,
+      "token": "in",
+      "author_id": 77,
+      "author": "RM2026"
+    },
+    {
+      "position": 348,
+      "token": "Onlineshops",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 349,
+      "token": "und",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 350,
+      "token": "im",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 351,
+      "token": "stationären",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 352,
+      "token": "Handel",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 353,
+      "token": "vieler",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 354,
+      "token": "Länder",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 355,
+      "token": "verkauft",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 356,
+      "token": "werden",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 357,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 358,
+      "token": "The",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 359,
+      "token": "Avionist",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 360,
+      "token": ":",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 361,
+      "token": "Shahed",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 362,
+      "token": "136",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 363,
+      "token": "'",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 364,
+      "token": "Kamikaze",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 365,
+      "token": "'",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 366,
+      "token": "Drone",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 367,
+      "token": "Caught",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 368,
+      "token": "Seconds",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 369,
+      "token": "Before",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 370,
+      "token": "Hitting",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 371,
+      "token": "Target",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 372,
+      "token": "In",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 373,
+      "token": "Ukraine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 374,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 375,
+      "token": "17",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 376,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 377,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 378,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 379,
+      "token": "Bei",
+      "author_id": 86,
+      "author": "IrishCream"
+    },
+    {
+      "position": 380,
+      "token": "der",
+      "author_id": 86,
+      "author": "IrishCream"
+    },
+    {
+      "position": 381,
+      "token": "russischen",
+      "author_id": 88,
+      "author": "Ralf Roletschek"
+    },
+    {
+      "position": 382,
+      "token": "Version",
+      "author_id": 86,
+      "author": "IrishCream"
+    },
+    {
+      "position": 383,
+      "token": "wird",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 384,
+      "token": "das",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 385,
+      "token": "Navigationssystem",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 386,
+      "token": "durch",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 387,
+      "token": "Einbau",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 388,
+      "token": "russischer",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 389,
+      "token": "GLONASS",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 390,
+      "token": "-",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 391,
+      "token": "Empfänger",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 392,
+      "token": "aufgewertet",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 393,
+      "token": ",",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 394,
+      "token": "die",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 395,
+      "token": "eine",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 396,
+      "token": "größere",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 397,
+      "token": "Resistenz",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 398,
+      "token": "gegen",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 399,
+      "token": "Störsender",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 400,
+      "token": "haben",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 401,
+      "token": ".",
+      "author_id": 83,
+      "author": "2003:EB:F19:4700:C511:1CC:4111:172E"
+    },
+    {
+      "position": 402,
+      "token": "Zudem",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 403,
+      "token": "wird",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 404,
+      "token": "die",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 405,
+      "token": "Zielführung",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 406,
+      "token": "durch",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 407,
+      "token": "die",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 408,
+      "token": "Verwendung",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 409,
+      "token": "von",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 410,
+      "token": "Trägheitsnavigationssystemen",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 411,
+      "token": "unterstützt",
+      "author_id": 33,
+      "author": "2003:D4:4F13:EA00:5DC9:6F88:BD8E:A236"
+    },
+    {
+      "position": 412,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 413,
+      "token": "Die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 414,
+      "token": "Drohne",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 415,
+      "token": "hat",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 416,
+      "token": "keine",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 417,
+      "token": "intelligente",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 418,
+      "token": "Zielerfassung",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 419,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 420,
+      "token": "sondern",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 421,
+      "token": "steuert",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 422,
+      "token": "lediglich",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 423,
+      "token": "eine",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 424,
+      "token": "vordefinierte",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 425,
+      "token": "Position",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 426,
+      "token": "an",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 427,
+      "token": "und",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 428,
+      "token": "kann",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 429,
+      "token": "somit",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 430,
+      "token": "nur",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 431,
+      "token": "stationäre",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 432,
+      "token": "Ziele",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 433,
+      "token": "anfliegen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 434,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 435,
+      "token": "Die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 436,
+      "token": "Drohnen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 437,
+      "token": "können",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 438,
+      "token": "mehrere",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 439,
+      "token": "Stunden",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 440,
+      "token": "in",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 441,
+      "token": "der",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 442,
+      "token": "Luft",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 443,
+      "token": "bleiben",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 444,
+      "token": ";",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 445,
+      "token": "sie",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 446,
+      "token": "haben",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 447,
+      "token": "eine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 448,
+      "token": "geringe",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 449,
+      "token": "Radarsignatur",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 450,
+      "token": "und",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 451,
+      "token": "eine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 452,
+      "token": "schwache",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 453,
+      "token": "thermische",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 454,
+      "token": "Signatur",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 455,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 456,
+      "token": "was",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 457,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 458,
+      "token": "Bekämpfung",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 459,
+      "token": "mit",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 460,
+      "token": "MANPADS",
+      "author_id": 74,
+      "author": "WikiPimpi"
+    },
+    {
+      "position": 461,
+      "token": "erschwert",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 462,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 463,
+      "token": "The",
+      "author_id": 45,
+      "author": "Atirador"
+    },
+    {
+      "position": 464,
+      "token": "Economist",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 465,
+      "token": ":",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 466,
+      "token": "Will",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 467,
+      "token": "Russia",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 468,
+      "token": "’",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 469,
+      "token": "s",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 470,
+      "token": "drone",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 471,
+      "token": "attacks",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 472,
+      "token": "change",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 473,
+      "token": "the",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 474,
+      "token": "war",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 475,
+      "token": "in",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 476,
+      "token": "Ukraine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 477,
+      "token": "?",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 478,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 479,
+      "token": "19",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 480,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 481,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 482,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 483,
+      "token": "Die",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 484,
+      "token": "Angaben",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 485,
+      "token": "über",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 486,
+      "token": "die",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 487,
+      "token": "Kosten",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 488,
+      "token": "schwanken",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 489,
+      "token": "enorm",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 490,
+      "token": ".",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 491,
+      "token": "Während",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 492,
+      "token": "eine",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 493,
+      "token": "Quelle",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 494,
+      "token": "Produktionskosten",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 495,
+      "token": "von",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 496,
+      "token": "ca",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 497,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 498,
+      "token": "20",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 499,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 500,
+      "token": "000",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 501,
+      "token": "US",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 502,
+      "token": "-",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 503,
+      "token": "Dollar",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 504,
+      "token": "angibtCristian",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 505,
+      "token": "Segura",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 506,
+      "token": ":",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 507,
+      "token": "Iranian",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 508,
+      "token": "‘",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 509,
+      "token": "suicide",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 510,
+      "token": "’",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 511,
+      "token": "drones",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 512,
+      "token": ":",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 513,
+      "token": "Russia",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 514,
+      "token": "’",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 515,
+      "token": "s",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 516,
+      "token": "new",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 517,
+      "token": "favorite",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 518,
+      "token": "weapon",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 519,
+      "token": "in",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 520,
+      "token": "Ukraine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 521,
+      "token": "war",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 522,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 523,
+      "token": "In",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 524,
+      "token": ":",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 525,
+      "token": "El",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 526,
+      "token": "País",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 527,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 528,
+      "token": "12",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 529,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 530,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 531,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 532,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 533,
+      "token": ",",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 534,
+      "token": "sollen",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 535,
+      "token": "andere",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 536,
+      "token": "Dokumente",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 537,
+      "token": "belegen",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 538,
+      "token": ",",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 539,
+      "token": "dass",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 540,
+      "token": "Russland",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 541,
+      "token": "bei",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 542,
+      "token": "einer",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 543,
+      "token": "Abnahmemenge",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 544,
+      "token": "von",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 545,
+      "token": "6000",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 546,
+      "token": "Shahed",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 547,
+      "token": "136",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 548,
+      "token": "einen",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 549,
+      "token": "Kaufpreis",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 550,
+      "token": "von",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 551,
+      "token": "193",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 552,
+      "token": ".",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 553,
+      "token": "000",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 554,
+      "token": "US",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 555,
+      "token": "-",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 556,
+      "token": "Dollar",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 557,
+      "token": "pro",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 558,
+      "token": "Stück",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 559,
+      "token": "bezahlt",
+      "author_id": 95,
+      "author": "2A0A:A540:1451:0:48B2:8A0E:B932:A745"
+    },
+    {
+      "position": 560,
+      "token": ".",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 561,
+      "token": "Sie",
+      "author_id": 92,
+      "author": "Tsungam"
+    },
+    {
+      "position": 562,
+      "token": "könne",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 563,
+      "token": "aber",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 564,
+      "token": "effektiv",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 565,
+      "token": "und",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 566,
+      "token": "vor",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 567,
+      "token": "allem",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 568,
+      "token": "kostengünstig",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 569,
+      "token": "von",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 570,
+      "token": "kanonengestützten",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 571,
+      "token": "Flugabwehrsystemen",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 572,
+      "token": "bekämpft",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 573,
+      "token": "werden",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 574,
+      "token": "(",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 575,
+      "token": "wie",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 576,
+      "token": "z",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 577,
+      "token": ".",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 578,
+      "token": "B",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 579,
+      "token": ".",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 580,
+      "token": "den",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 581,
+      "token": "deutschen",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 582,
+      "token": "Gepard",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 583,
+      "token": ")",
+      "author_id": 90,
+      "author": "Sheepdog85"
+    },
+    {
+      "position": 584,
+      "token": ".",
+      "author_id": 55,
+      "author": "178.203.108.170"
+    },
+    {
+      "position": 585,
+      "token": "Technische",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 586,
+      "token": "Daten",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 587,
+      "token": "Kenngröße",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 588,
+      "token": "Daten",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 589,
+      "token": "Spannweite",
+      "author_id": 2,
+      "author": "Rjh"
+    },
+    {
+      "position": 590,
+      "token": "2",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 591,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 592,
+      "token": "5",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 593,
+      "token": "m",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 594,
+      "token": "Gewicht",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 595,
+      "token": "200",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 596,
+      "token": "kg",
+      "author_id": 18,
+      "author": "IPille"
+    },
+    {
+      "position": 597,
+      "token": "Gefechtskopf",
+      "author_id": 18,
+      "author": "IPille"
+    },
+    {
+      "position": 598,
+      "token": "40",
+      "author_id": 18,
+      "author": "IPille"
+    },
+    {
+      "position": 599,
+      "token": "kg",
+      "author_id": 64,
+      "author": "Albrecht62"
+    },
+    {
+      "position": 600,
+      "token": "bis",
+      "author_id": 64,
+      "author": "Albrecht62"
+    },
+    {
+      "position": 601,
+      "token": "60",
+      "author_id": 64,
+      "author": "Albrecht62"
+    },
+    {
+      "position": 602,
+      "token": "kg",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 603,
+      "token": "Marschgeschwindigkeit",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 604,
+      "token": "150",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 605,
+      "token": "mph",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 606,
+      "token": "(",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 607,
+      "token": "entspricht",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 608,
+      "token": "etwa",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 609,
+      "token": "240",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 610,
+      "token": "km",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 611,
+      "token": "/",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 612,
+      "token": "h",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 613,
+      "token": ")",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 614,
+      "token": ",",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 615,
+      "token": "nach",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 616,
+      "token": "anderen",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 617,
+      "token": "Angaben",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 618,
+      "token": "114",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 619,
+      "token": "mph",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 620,
+      "token": "=",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 621,
+      "token": "185",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 622,
+      "token": "km",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 623,
+      "token": "/",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 624,
+      "token": "hEinsatzradiusNach",
+      "author_id": 30,
+      "author": "32 Fuß-Freak"
+    },
+    {
+      "position": 625,
+      "token": "Herstellerangaben",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 626,
+      "token": "bis",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 627,
+      "token": "zu",
+      "author_id": 21,
+      "author": "2003:D4:4F14:4D00:577:2D9C:DC3A:A0E8"
+    },
+    {
+      "position": 628,
+      "token": "2",
+      "author_id": 21,
+      "author": "2003:D4:4F14:4D00:577:2D9C:DC3A:A0E8"
+    },
+    {
+      "position": 629,
+      "token": ".",
+      "author_id": 21,
+      "author": "2003:D4:4F14:4D00:577:2D9C:DC3A:A0E8"
+    },
+    {
+      "position": 630,
+      "token": "000",
+      "author_id": 21,
+      "author": "2003:D4:4F14:4D00:577:2D9C:DC3A:A0E8"
+    },
+    {
+      "position": 631,
+      "token": "Kilometer",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 632,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 633,
+      "token": "westliche",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 634,
+      "token": "Militärexperten",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 635,
+      "token": "schätzen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 636,
+      "token": "die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 637,
+      "token": "Reichweite",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 638,
+      "token": "auf",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 639,
+      "token": "realistisch",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 640,
+      "token": "„",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 641,
+      "token": "maximal",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 642,
+      "token": "mehrere",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 643,
+      "token": "Hundert",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 644,
+      "token": "Flugkilometer",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 645,
+      "token": "“",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 646,
+      "token": "MotorMado",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 647,
+      "token": "MD",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 648,
+      "token": "550National",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 649,
+      "token": "Aerospace",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 650,
+      "token": "Exhibition",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 651,
+      "token": "2014",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 652,
+      "token": ":",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 653,
+      "token": "Mado",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 654,
+      "token": "Powerplants",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 655,
+      "token": ",",
+      "author_id": 22,
+      "author": "Christof46"
+    },
+    {
+      "position": 656,
+      "token": "Abruf",
+      "author_id": 22,
+      "author": "Christof46"
+    },
+    {
+      "position": 657,
+      "token": "18",
+      "author_id": 22,
+      "author": "Christof46"
+    },
+    {
+      "position": 658,
+      "token": ".",
+      "author_id": 22,
+      "author": "Christof46"
+    },
+    {
+      "position": 659,
+      "token": "Oktober",
+      "author_id": 22,
+      "author": "Christof46"
+    },
+    {
+      "position": 660,
+      "token": "2022",
+      "author_id": 22,
+      "author": "Christof46"
+    },
+    {
+      "position": 661,
+      "token": "(",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 662,
+      "token": "Nachbau",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 663,
+      "token": "Limbach",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 664,
+      "token": "L",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 665,
+      "token": "550",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 666,
+      "token": "E",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 667,
+      "token": ")",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 668,
+      "token": ",",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 669,
+      "token": "50",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 670,
+      "token": "PS",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 671,
+      "token": "4",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 672,
+      "token": "-",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 673,
+      "token": "Zyl",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 674,
+      "token": ".",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 675,
+      "token": "2",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 676,
+      "token": "-",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 677,
+      "token": "Takt",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 678,
+      "token": "-",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 679,
+      "token": "Boxermotor",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 680,
+      "token": ",",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 681,
+      "token": "548",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 682,
+      "token": "cm³",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 683,
+      "token": ",",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 684,
+      "token": "16",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 685,
+      "token": "kgPahpad",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 686,
+      "token": "AB",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 687,
+      "token": "-",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 688,
+      "token": "3",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 689,
+      "token": "UAV",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 690,
+      "token": "powerplant",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 691,
+      "token": ",",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 692,
+      "token": "Abruf",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 693,
+      "token": "18",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 694,
+      "token": ".",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 695,
+      "token": "Oktober",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 696,
+      "token": "2022Limbach",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 697,
+      "token": "Flugmotoren",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 698,
+      "token": ":",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 699,
+      "token": "Typ",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 700,
+      "token": "Limbach",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 701,
+      "token": "L",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 702,
+      "token": "550",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 703,
+      "token": "E",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 704,
+      "token": ",",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 705,
+      "token": "Abruf",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 706,
+      "token": "18",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 707,
+      "token": ".",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 708,
+      "token": "Oktober",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 709,
+      "token": "2022",
+      "author_id": 20,
+      "author": "Ｔｏｍ"
+    },
+    {
+      "position": 710,
+      "token": "Einsatz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 711,
+      "token": "mini",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 712,
+      "token": "|",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 713,
+      "token": "Bruchteil",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 714,
+      "token": "der",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 715,
+      "token": "(",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 716,
+      "token": "rechten",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 717,
+      "token": ")",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 718,
+      "token": "Tragfläche",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 719,
+      "token": "einer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 720,
+      "token": "Shahed",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 721,
+      "token": "-",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 722,
+      "token": "136",
+      "author_id": 6,
+      "author": "FridoDeluxe"
+    },
+    {
+      "position": 723,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 724,
+      "token": "Drohne",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 725,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 726,
+      "token": "nach",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 727,
+      "token": "Beschuss",
+      "author_id": 85,
+      "author": "W like wiki"
+    },
+    {
+      "position": 728,
+      "token": "nahe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 729,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 730,
+      "token": "ukrainischen",
+      "author_id": 85,
+      "author": "W like wiki"
+    },
+    {
+      "position": 731,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 732,
+      "token": "Kupjansk",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 733,
+      "token": "zu",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 734,
+      "token": "Boden",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 735,
+      "token": "gefallen",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 736,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 737,
+      "token": "Am",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 738,
+      "token": "(",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 739,
+      "token": "seitlichen",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 740,
+      "token": ")",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 741,
+      "token": "Seitenleitwerk",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 742,
+      "token": "Aufschrift",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 743,
+      "token": "in",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 744,
+      "token": "Russisch",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 745,
+      "token": ":",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 746,
+      "token": "„",
+      "author_id": 9,
+      "author": "Aka"
+    },
+    {
+      "position": 747,
+      "token": "M214",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 748,
+      "token": "ГЕPAНЬ",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 749,
+      "token": "-",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 750,
+      "token": "2",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 751,
+      "token": "“",
+      "author_id": 9,
+      "author": "Aka"
+    },
+    {
+      "position": 752,
+      "token": "(",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 753,
+      "token": "Geran",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 754,
+      "token": "=",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 755,
+      "token": "dt",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 756,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 757,
+      "token": "Geranie",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 758,
+      "token": ")",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 759,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 760,
+      "token": "Bild",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 761,
+      "token": "von",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 762,
+      "token": "Ukraine",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 763,
+      "token": "am",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 764,
+      "token": "13",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 765,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 766,
+      "token": "September",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 767,
+      "token": "2022",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 768,
+      "token": "freigegeben",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 769,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 770,
+      "token": "Shahed",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 771,
+      "token": "-",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 772,
+      "token": "136",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 773,
+      "token": "-",
+      "author_id": 6,
+      "author": "FridoDeluxe"
+    },
+    {
+      "position": 774,
+      "token": "Drohnen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 775,
+      "token": "werden",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 776,
+      "token": "„",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 777,
+      "token": "aufgrund",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 778,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 779,
+      "token": "mangelnden",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 780,
+      "token": "Zuverlässigkeit",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 781,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 782,
+      "token": "Präzision",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 783,
+      "token": "“",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 784,
+      "token": "oft",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 785,
+      "token": "in",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 786,
+      "token": "größeren",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 787,
+      "token": "Stückzahlen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 788,
+      "token": "„",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 789,
+      "token": "im",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 790,
+      "token": "Schwarm",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 791,
+      "token": "“",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 792,
+      "token": "eingesetzt",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 793,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 794,
+      "token": "dies",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 795,
+      "token": "auch",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 796,
+      "token": ",",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 797,
+      "token": "um",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 798,
+      "token": "die",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 799,
+      "token": "gegnerische",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 800,
+      "token": "Flugabwehr",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 801,
+      "token": "bezüglich",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 802,
+      "token": "der",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 803,
+      "token": "vorhandenen",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 804,
+      "token": "Abwehrraketen",
+      "author_id": 96,
+      "author": "93.229.87.92"
+    },
+    {
+      "position": 805,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 806,
+      "token": "überfordern",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 807,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 808,
+      "token": "in",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 809,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 810,
+      "token": "Hoffnung",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 811,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 812,
+      "token": "dass",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 813,
+      "token": "einige",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 814,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 815,
+      "token": "Drohnen",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 816,
+      "token": "so",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 817,
+      "token": "ihr",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 818,
+      "token": "Ziel",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 819,
+      "token": "erreichen",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 820,
+      "token": ".",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 821,
+      "token": "Die",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 822,
+      "token": "iranische",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 823,
+      "token": "Kamikaze",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 824,
+      "token": "-",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 825,
+      "token": "Drohne",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 826,
+      "token": "–",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 827,
+      "token": "was",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 828,
+      "token": "sie",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 829,
+      "token": "kann",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 830,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 831,
+      "token": "wie",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 832,
+      "token": "sie",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 833,
+      "token": "funktioniert",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 834,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 835,
+      "token": "Watson",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 836,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 837,
+      "token": "18",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 838,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 839,
+      "token": "Oktober",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 840,
+      "token": "2022",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 841,
+      "token": "Die",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 842,
+      "token": "Drohnen",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 843,
+      "token": "werden",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 844,
+      "token": "meist",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 845,
+      "token": "von",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 846,
+      "token": "einem",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 847,
+      "token": "transportablen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 848,
+      "token": "(",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 849,
+      "token": "auf",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 850,
+      "token": "Pritschenwagen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 851,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 852,
+      "token": "Schiff",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 853,
+      "token": "etc",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 854,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 855,
+      "token": ")",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 856,
+      "token": "Gestell",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 857,
+      "token": "gestartet",
+      "author_id": 17,
+      "author": "2A02:810B:103F:F2B8:3CE8:FD3:88FE:2C8E"
+    },
+    {
+      "position": 858,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 859,
+      "token": "das",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 860,
+      "token": "fünf",
+      "author_id": 34,
+      "author": "Kalorie"
+    },
+    {
+      "position": 861,
+      "token": "Drohnen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 862,
+      "token": "vorhält",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 863,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 864,
+      "token": "Einsatz",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 865,
+      "token": "durch",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 866,
+      "token": "den",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 867,
+      "token": "Iran",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 868,
+      "token": "und",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 869,
+      "token": "dessen",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 870,
+      "token": "Verbündete",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 871,
+      "token": "Die",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 872,
+      "token": "US",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 873,
+      "token": "-",
+      "author_id": 9,
+      "author": "Aka"
+    },
+    {
+      "position": 874,
+      "token": "Regierung",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 875,
+      "token": "vermutet",
+      "author_id": 28,
+      "author": "2A01:598:80B1:8943:3154:9271:F58B:6387"
+    },
+    {
+      "position": 876,
+      "token": ",",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 877,
+      "token": "dass",
+      "author_id": 9,
+      "author": "Aka"
+    },
+    {
+      "position": 878,
+      "token": "beim",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 879,
+      "token": "Angriff",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 880,
+      "token": "auf",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 881,
+      "token": "Abqaiq",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 882,
+      "token": "und",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 883,
+      "token": "Churais",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 884,
+      "token": "im",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 885,
+      "token": "Jahr",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 886,
+      "token": "2019",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 887,
+      "token": "ein",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 888,
+      "token": "Vorgängermodell",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 889,
+      "token": "der",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 890,
+      "token": "Shahed",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 891,
+      "token": "136",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 892,
+      "token": ",",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 893,
+      "token": "designiert",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 894,
+      "token": "als",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 895,
+      "token": "IRN",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 896,
+      "token": "-",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 897,
+      "token": "05",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 898,
+      "token": ",",
+      "author_id": 9,
+      "author": "Aka"
+    },
+    {
+      "position": 899,
+      "token": "verwendet",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 900,
+      "token": "wurde",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 901,
+      "token": ".",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 902,
+      "token": "Der",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 903,
+      "token": "Angriff",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 904,
+      "token": "erfolgte",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 905,
+      "token": "aus",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 906,
+      "token": "dem",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 907,
+      "token": "Norden",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 908,
+      "token": ".",
+      "author_id": 23,
+      "author": "2003:D4:4F13:9000:34B2:A827:F8EB:9310"
+    },
+    {
+      "position": 909,
+      "token": "Es",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 910,
+      "token": "wird",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 911,
+      "token": "zudem",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 912,
+      "token": "spekuliert",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 913,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 914,
+      "token": "dass",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 915,
+      "token": "beim",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 916,
+      "token": "Zwischenfall",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 917,
+      "token": "im",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 918,
+      "token": "Arabischen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 919,
+      "token": "Meer",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 920,
+      "token": "2021",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 921,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 922,
+      "token": "bei",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 923,
+      "token": "dem",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 924,
+      "token": "zwei",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 925,
+      "token": "unbekannte",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 926,
+      "token": "Deltaflügel",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 927,
+      "token": "-",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 928,
+      "token": "Drohnen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 929,
+      "token": "das",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 930,
+      "token": "Tankschiff",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 931,
+      "token": "M",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 932,
+      "token": "/",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 933,
+      "token": "V",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 934,
+      "token": "Mercer",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 935,
+      "token": "Street",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 936,
+      "token": "trafen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 937,
+      "token": ",",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 938,
+      "token": "Shahed",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 939,
+      "token": "-",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 940,
+      "token": "136",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 941,
+      "token": "-",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 942,
+      "token": "Drohnen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 943,
+      "token": "eingesetzt",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 944,
+      "token": "wurden",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 945,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 946,
+      "token": "Nach",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 947,
+      "token": "Angaben",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 948,
+      "token": "der",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 949,
+      "token": "Jerusalem",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 950,
+      "token": "Post",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 951,
+      "token": "wurden",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 952,
+      "token": "2021",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 953,
+      "token": "im",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 954,
+      "token": "Jemen",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 955,
+      "token": "im",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 956,
+      "token": "Gouvernement",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 957,
+      "token": "al",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 958,
+      "token": "-",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 959,
+      "token": "Dschauf",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 960,
+      "token": "Shahed",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 961,
+      "token": "-",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 962,
+      "token": "136",
+      "author_id": 6,
+      "author": "FridoDeluxe"
+    },
+    {
+      "position": 963,
+      "token": "-",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 964,
+      "token": "Drohnen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 965,
+      "token": "durch",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 966,
+      "token": "Huthi",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 967,
+      "token": "-",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 968,
+      "token": "Rebellen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 969,
+      "token": "eingesetzt",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 970,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 971,
+      "token": "Im",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 972,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 973,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 974,
+      "token": "verwendete",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 975,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 976,
+      "token": "Iranische",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 977,
+      "token": "Revolutionsgarde",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 978,
+      "token": "im",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 979,
+      "token": "Iran",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 980,
+      "token": "-",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 981,
+      "token": "PJAK",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 982,
+      "token": "-",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 983,
+      "token": "Konflikt",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 984,
+      "token": "mehrere",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 985,
+      "token": "Shahed",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 986,
+      "token": "136",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 987,
+      "token": "für",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 988,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 989,
+      "token": "Bombardierung",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 990,
+      "token": "eines",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 991,
+      "token": "Stützpunktes",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 992,
+      "token": "der",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 993,
+      "token": "Rebellen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 994,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 995,
+      "token": "Einsatz",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 996,
+      "token": "durch",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 997,
+      "token": "Russland",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 998,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 999,
+      "token": "Sommer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1000,
+      "token": "2022",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1001,
+      "token": "erwarb",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1002,
+      "token": "Russland",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1003,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1004,
+      "token": "Kontext",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1005,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1006,
+      "token": "Überfalls",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1007,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1008,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1009,
+      "token": "Ukraine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1010,
+      "token": "Drohnen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1011,
+      "token": "aus",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1012,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1013,
+      "token": "Iran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1014,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1015,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1016,
+      "token": "Shahed",
+      "author_id": 3,
+      "author": "Quezon95"
+    },
+    {
+      "position": 1017,
+      "token": "136",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1018,
+      "token": "werden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1019,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1020,
+      "token": "Russland",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1021,
+      "token": "unter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1022,
+      "token": "der",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1023,
+      "token": "Bezeichnung",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1024,
+      "token": "„",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1025,
+      "token": "Geran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1026,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1027,
+      "token": "2",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1028,
+      "token": "“",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1029,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1030,
+      "token": "russisch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1031,
+      "token": "„",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1032,
+      "token": "герань",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1033,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1034,
+      "token": "2",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1035,
+      "token": "“",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1036,
+      "token": ",",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1037,
+      "token": "dt",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1038,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1039,
+      "token": "Geranie",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1040,
+      "token": "-",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1041,
+      "token": "2",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1042,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1043,
+      "token": "eingesetzt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1044,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1045,
+      "token": "Später",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 1046,
+      "token": "gab",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 1047,
+      "token": "die",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 1048,
+      "token": "Ukraine",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 1049,
+      "token": "an",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 1050,
+      "token": ",",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1051,
+      "token": "dass",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1052,
+      "token": "Russland",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1053,
+      "token": "2400",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1054,
+      "token": "Drohnen",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1055,
+      "token": "aus",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1056,
+      "token": "dem",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1057,
+      "token": "Iran",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1058,
+      "token": "erworben",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1059,
+      "token": "habe",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1060,
+      "token": ".",
+      "author_id": 8,
+      "author": "130.180.18.14"
+    },
+    {
+      "position": 1061,
+      "token": "Sowohl",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1062,
+      "token": "der",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1063,
+      "token": "Iran",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1064,
+      "token": "als",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1065,
+      "token": "auch",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1066,
+      "token": "Russland",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1067,
+      "token": "bestritten",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1068,
+      "token": "offiziell",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1069,
+      "token": "den",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1070,
+      "token": "Verkauf",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1071,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1072,
+      "token": "auch",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1073,
+      "token": "nachdem",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1074,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1075,
+      "token": "Einsätze",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1076,
+      "token": "längst",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1077,
+      "token": "bekannt",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1078,
+      "token": "waren",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1079,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1080,
+      "token": "Russian",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1081,
+      "token": "Offensive",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1082,
+      "token": "Campaign",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1083,
+      "token": "Assessment",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1084,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1085,
+      "token": "October",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1086,
+      "token": "20",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1087,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1088,
+      "token": "ISWRussen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1089,
+      "token": "-",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1090,
+      "token": "Experte",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1091,
+      "token": "verplappert",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1092,
+      "token": "sich",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1093,
+      "token": "über",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1094,
+      "token": "iranische",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1095,
+      "token": "Drohnen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1096,
+      "token": "im",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1097,
+      "token": "TV",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1098,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1099,
+      "token": "focus",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1100,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1101,
+      "token": "21",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1102,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1103,
+      "token": "Oktober",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1104,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1105,
+      "token": "Vermutlich",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1106,
+      "token": "ab",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1107,
+      "token": "13",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1108,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1109,
+      "token": "September",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1110,
+      "token": "2022",
+      "author_id": 76,
+      "author": "2001:9E8:32D8:1400:153B:84DC:8F45:1A43"
+    },
+    {
+      "position": 1111,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1112,
+      "token": "Russia",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1113,
+      "token": "uses",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1114,
+      "token": "Iranian",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1115,
+      "token": "Shahed",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1116,
+      "token": "drones",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1117,
+      "token": "to",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1118,
+      "token": "sow",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1119,
+      "token": "terror",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1120,
+      "token": "in",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1121,
+      "token": "Ukraine",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1122,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1123,
+      "token": "Le",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1124,
+      "token": "Monde",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1125,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1126,
+      "token": "17",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1127,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1128,
+      "token": "Oktober",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1129,
+      "token": "2022",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1130,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1131,
+      "token": "sicher",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1132,
+      "token": "aber",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1133,
+      "token": "ab",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1134,
+      "token": "5",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1135,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1136,
+      "token": "Oktober",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1137,
+      "token": "2022",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1138,
+      "token": "wurden",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1139,
+      "token": "die",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1140,
+      "token": "Shahed",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1141,
+      "token": "136",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1142,
+      "token": "gegen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1143,
+      "token": "Ziele",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1144,
+      "token": "u",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1145,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1146,
+      "token": "a",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1147,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1148,
+      "token": "in",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1149,
+      "token": "den",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 1150,
+      "token": "ukrainischen",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1151,
+      "token": "Städten",
+      "author_id": 29,
+      "author": "Hannes Kuhnert"
+    },
+    {
+      "position": 1152,
+      "token": "Saporischschja",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1153,
+      "token": "und",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1154,
+      "token": "Odessa",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1155,
+      "token": "eingesetzt",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1156,
+      "token": ".",
+      "author_id": 1,
+      "author": "Politikundwirtschaft"
+    },
+    {
+      "position": 1157,
+      "token": "Die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1158,
+      "token": "russische",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1159,
+      "token": "und",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1160,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1161,
+      "token": "iranische",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1162,
+      "token": "Regierung",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1163,
+      "token": "einigten",
+      "author_id": 43,
+      "author": "Georg Hügler"
+    },
+    {
+      "position": 1164,
+      "token": "sich",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1165,
+      "token": "laut",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1166,
+      "token": "Presseberichten",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1167,
+      "token": "Anfang",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1168,
+      "token": "November",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1169,
+      "token": "2022",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1170,
+      "token": "darauf",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1171,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1172,
+      "token": "Shahed",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1173,
+      "token": "-",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1174,
+      "token": "Drohnen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1175,
+      "token": "auf",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1176,
+      "token": "russischem",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1177,
+      "token": "Boden",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1178,
+      "token": "zu",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1179,
+      "token": "produzieren",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1180,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1181,
+      "token": "Das",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1182,
+      "token": "European",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1183,
+      "token": "Council",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1184,
+      "token": "on",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1185,
+      "token": "Foreign",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1186,
+      "token": "Relations",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1187,
+      "token": "hob",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1188,
+      "token": "neben",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1189,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1190,
+      "token": "eigentlichen",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1191,
+      "token": "Waffenwirkung",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1192,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1193,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1194,
+      "token": "Möglichkeit",
+      "author_id": 78,
+      "author": "Godapol"
+    },
+    {
+      "position": 1195,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1196,
+      "token": "die",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1197,
+      "token": "Bevölkerung",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1198,
+      "token": "zu",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1199,
+      "token": "terrorisieren",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1200,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1201,
+      "token": "auch",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1202,
+      "token": "die",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1203,
+      "token": "Taktik",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1204,
+      "token": "hervor",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1205,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1206,
+      "token": "im",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1207,
+      "token": "ganzen",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1208,
+      "token": "Land",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1209,
+      "token": "ukrainische",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1210,
+      "token": "Flugabwehrsysteme",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1211,
+      "token": "und",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1212,
+      "token": "Soldaten",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1213,
+      "token": "zu",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1214,
+      "token": "binden",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1215,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1216,
+      "token": "Iranische",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1217,
+      "token": "Billig",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1218,
+      "token": "-",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1219,
+      "token": "Drohne",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1220,
+      "token": "in",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1221,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1222,
+      "token": "Ukraine",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1223,
+      "token": ":",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1224,
+      "token": "Wird",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1225,
+      "token": "sie",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1226,
+      "token": "zur",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1227,
+      "token": "«",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1228,
+      "token": "Kalaschnikow",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1229,
+      "token": "der",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1230,
+      "token": "Lüfte",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1231,
+      "token": "»",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1232,
+      "token": "?",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1233,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1234,
+      "token": "NZZ",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1235,
+      "token": ",",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1236,
+      "token": "25",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1237,
+      "token": ".",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1238,
+      "token": "Oktober",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1239,
+      "token": "2022",
+      "author_id": 31,
+      "author": "Anidaat"
+    },
+    {
+      "position": 1240,
+      "token": ".",
+      "author_id": 59,
+      "author": "Helium4"
+    },
+    {
+      "position": 1241,
+      "token": "Im",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1242,
+      "token": "Laufe",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1243,
+      "token": "des",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1244,
+      "token": "Frühjahrs",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1245,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1246,
+      "token": "erlangte",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1247,
+      "token": "die",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1248,
+      "token": "ukrainische",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1249,
+      "token": "Flugabwehr",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1250,
+      "token": "jedoch",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1251,
+      "token": "eine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1252,
+      "token": "zunehmend",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1253,
+      "token": "hohe",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1254,
+      "token": "Abschussrate",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1255,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1256,
+      "token": "so",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1257,
+      "token": "gelang",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1258,
+      "token": "es",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1259,
+      "token": "laut",
+      "author_id": 80,
+      "author": "AltesHasenhaus"
+    },
+    {
+      "position": 1260,
+      "token": "der",
+      "author_id": 80,
+      "author": "AltesHasenhaus"
+    },
+    {
+      "position": 1261,
+      "token": "ukrainischen",
+      "author_id": 80,
+      "author": "AltesHasenhaus"
+    },
+    {
+      "position": 1262,
+      "token": "Luftwaffe",
+      "author_id": 80,
+      "author": "AltesHasenhaus"
+    },
+    {
+      "position": 1263,
+      "token": "beispielsweise",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1264,
+      "token": "am",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1265,
+      "token": "8",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1266,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1267,
+      "token": "Mai",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1268,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1269,
+      "token": "in",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1270,
+      "token": "einer",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1271,
+      "token": "Welle",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1272,
+      "token": "von",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1273,
+      "token": "35",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1274,
+      "token": "Drohnen",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1275,
+      "token": "alle",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1276,
+      "token": "zu",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1277,
+      "token": "zerstören",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1278,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1279,
+      "token": "Diese",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1280,
+      "token": "Aussage",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1281,
+      "token": "konnte",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1282,
+      "token": "jedoch",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1283,
+      "token": "nicht",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1284,
+      "token": "verifiziert",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1285,
+      "token": "werden",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1286,
+      "token": ".",
+      "author_id": 89,
+      "author": "Hubertl"
+    },
+    {
+      "position": 1287,
+      "token": "Politico",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1288,
+      "token": ":",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1289,
+      "token": "Russia",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1290,
+      "token": "hits",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1291,
+      "token": "Ukraine",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1292,
+      "token": "with",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1293,
+      "token": "huge",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1294,
+      "token": "barrage",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1295,
+      "token": "of",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1296,
+      "token": "Iranian",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1297,
+      "token": "-",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1298,
+      "token": "made",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1299,
+      "token": "drones",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1300,
+      "token": "-",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1301,
+      "token": "Kyiv",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1302,
+      "token": "says",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1303,
+      "token": "its",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1304,
+      "token": "air",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1305,
+      "token": "defense",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1306,
+      "token": "system",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1307,
+      "token": "fended",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1308,
+      "token": "off",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1309,
+      "token": "the",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1310,
+      "token": "new",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1311,
+      "token": "Russian",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1312,
+      "token": "assault",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1313,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1314,
+      "token": ",",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1315,
+      "token": "8",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1316,
+      "token": ".",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1317,
+      "token": "Mai",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1318,
+      "token": "2023",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1319,
+      "token": "(",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1320,
+      "token": "englisch",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1321,
+      "token": ")",
+      "author_id": 7,
+      "author": "Stauffen"
+    },
+    {
+      "position": 1322,
+      "token": "Im",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1323,
+      "token": "Dezember",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1324,
+      "token": "2023",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1325,
+      "token": "wurde",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1326,
+      "token": "der",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1327,
+      "token": "Umfang",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1328,
+      "token": "der",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1329,
+      "token": "von",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1330,
+      "token": "Russland",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1331,
+      "token": "in",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1332,
+      "token": "Jelabuga",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1333,
+      "token": "zur",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1334,
+      "token": "Geran",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1335,
+      "token": "-",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1336,
+      "token": "Drohnenproduktion",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1337,
+      "token": "gebauten",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1338,
+      "token": "Anlagen",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1339,
+      "token": "bekannt",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1340,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1341,
+      "token": "Weiter",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1342,
+      "token": "sollen",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1343,
+      "token": "neuere",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1344,
+      "token": "russische",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1345,
+      "token": "Drohnenmuster",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1346,
+      "token": "der",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1347,
+      "token": "Geran",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1348,
+      "token": "-",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1349,
+      "token": "2",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1350,
+      "token": "mit",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1351,
+      "token": "ukrainischen",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1352,
+      "token": "4G",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1353,
+      "token": "-",
+      "author_id": 98,
+      "author": "Mosbatho"
+    },
+    {
+      "position": 1354,
+      "token": "SIM",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1355,
+      "token": "-",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1356,
+      "token": "Karten",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1357,
+      "token": "ausgerüstet",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1358,
+      "token": "sein",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1359,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1360,
+      "token": "so",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1361,
+      "token": "dass",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1362,
+      "token": "sie",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1363,
+      "token": "sich",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1364,
+      "token": "notfalls",
+      "author_id": 93,
+      "author": "AxelHH"
+    },
+    {
+      "position": 1365,
+      "token": "auch",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1366,
+      "token": "anhand",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1367,
+      "token": "der",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1368,
+      "token": "Funkmasten",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1369,
+      "token": "orientieren",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1370,
+      "token": "können",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1371,
+      "token": ",",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1372,
+      "token": "wenn",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1373,
+      "token": "die",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1374,
+      "token": "Verbindung",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1375,
+      "token": "zu",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1376,
+      "token": "Navigationssatelliten",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1377,
+      "token": "gestört",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1378,
+      "token": "ist",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1379,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1380,
+      "token": "Artur",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1381,
+      "token": "Lebedew",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1382,
+      "token": "und",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1383,
+      "token": "Thomas",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1384,
+      "token": "Stölzel",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1385,
+      "token": ":",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1386,
+      "token": "\"",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1387,
+      "token": "Hier",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1388,
+      "token": "baut",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1389,
+      "token": "Russland",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1390,
+      "token": "seine",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1391,
+      "token": "Drohnenproduktion",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1392,
+      "token": "aus",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1393,
+      "token": "–",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1394,
+      "token": "mit",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1395,
+      "token": "iranischer",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1396,
+      "token": "Hilfe",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1397,
+      "token": "\"",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1398,
+      "token": "WiWo",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1399,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1400,
+      "token": "de",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1401,
+      "token": "vom",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1402,
+      "token": "16",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1403,
+      "token": ".",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1404,
+      "token": "Dezember",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1405,
+      "token": "2023",
+      "author_id": 91,
+      "author": "Alexpl"
+    },
+    {
+      "position": 1406,
+      "token": "Weblinks",
+      "author_id": 93,
+      "author": "AxelHH"
+    },
+    {
+      "position": 1407,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1408,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1409,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1410,
+      "token": "Aufklärungs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1411,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1412,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1413,
+      "token": "Militärdrohne",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1414,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1415,
+      "token": "Iran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1416,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1417,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1418,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1419,
+      "token": "Unbemanntes",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1420,
+      "token": "Fluggerät",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1421,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1422,
+      "token": "Iran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1423,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1424,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1425,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1426,
+      "token": "Unbemanntes",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1427,
+      "token": "Fluggerät",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1428,
+      "token": "(",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1429,
+      "token": "Russland",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1430,
+      "token": ")",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1431,
+      "token": "Kategorie",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1432,
+      "token": ":",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1433,
+      "token": "Militärluftfahrzeug",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1434,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1435,
+      "token": "Iran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1436,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1437,
+      "token": "Kategorie",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1438,
+      "token": ":",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1439,
+      "token": "Russischer",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1440,
+      "token": "Überfall",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1441,
+      "token": "auf",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1442,
+      "token": "die",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1443,
+      "token": "Ukraine",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    },
+    {
+      "position": 1444,
+      "token": "2022",
+      "author_id": 56,
+      "author": "Urmelbeauftragter"
+    }
+  ]
+}

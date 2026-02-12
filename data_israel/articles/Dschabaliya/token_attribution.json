@@ -1,0 +1,9629 @@
+{
+  "total_tokens": 1604,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "Dschabaliya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1,
+      "token": ",",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 2,
+      "token": "auch",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 3,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 4,
+      "token": "Dschabalija",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 5,
+      "token": "oder",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 6,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 7,
+      "token": "transkribiert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 8,
+      "token": "(",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 9,
+      "token": ",",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 10,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 11,
+      "token": ",",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 12,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 14,
+      "token": "palästinensische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 15,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 17,
+      "token": "Gouvernement",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 18,
+      "token": "Nordgaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 19,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 20,
+      "token": "Sie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 21,
+      "token": "liegt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 22,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 23,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 24,
+      "token": "Nordosten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 25,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 26,
+      "token": "Gazastreifens",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 27,
+      "token": "zu",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 28,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 29,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 30,
+      "token": "etwa",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 31,
+      "token": "4",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 32,
+      "token": "km",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 33,
+      "token": "nördlich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 34,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 35,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 36,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 37,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 38,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 39,
+      "token": "Drei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 40,
+      "token": "Kilometer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 41,
+      "token": "nördlich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 42,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 43,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 44,
+      "token": "befindet",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 45,
+      "token": "sich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 46,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 47,
+      "token": "gleichnamige",
+      "author_id": 12,
+      "author": "Atirador"
+    },
+    {
+      "position": 48,
+      "token": "Flüchtlingslager",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 49,
+      "token": "Dschabaliya",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 50,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 51,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 52,
+      "token": "nahe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 53,
+      "token": "gelegene",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 54,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 55,
+      "token": "Nazla",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 56,
+      "token": "ist",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 57,
+      "token": "Teil",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 58,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 59,
+      "token": "Gemeinde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 60,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 61,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 62,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 63,
+      "token": "hatte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 64,
+      "token": "2017",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 65,
+      "token": "laut",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 66,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 67,
+      "token": "Palästinensischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 68,
+      "token": "Zentralamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 69,
+      "token": "für",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 70,
+      "token": "Statistik",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 71,
+      "token": "172",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 72,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 73,
+      "token": "704",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 74,
+      "token": "Einwohner",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 75,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 76,
+      "token": "Demografie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 77,
+      "token": "Bei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 78,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 79,
+      "token": "Volkszählung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 80,
+      "token": "Palästinas",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 81,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 82,
+      "token": "Jahr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 83,
+      "token": "1922",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 84,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 85,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 86,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 87,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 88,
+      "token": "britischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 89,
+      "token": "Mandatsbehörden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 90,
+      "token": "durchgeführt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 91,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 92,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 93,
+      "token": "hatte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 94,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 95,
+      "token": "eine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 96,
+      "token": "Bevölkerung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 97,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 98,
+      "token": "1",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 99,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 100,
+      "token": "775",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 101,
+      "token": "Einwohnern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 102,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 103,
+      "token": "alle",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 104,
+      "token": "Muslime",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 105,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 106,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 107,
+      "token": "stieg",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 108,
+      "token": "bei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 109,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 110,
+      "token": "Volkszählung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 111,
+      "token": "1931",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 112,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 113,
+      "token": "2",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 114,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 115,
+      "token": "425",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 116,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 117,
+      "token": "immer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 118,
+      "token": "noch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 119,
+      "token": "alle",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 120,
+      "token": "Muslime",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 121,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 122,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 123,
+      "token": "631",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 124,
+      "token": "Häusern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 125,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 126,
+      "token": "Laut",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 127,
+      "token": "Statistik",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 128,
+      "token": "von",
+      "author_id": 5,
+      "author": "Aka"
+    },
+    {
+      "position": 129,
+      "token": "1945",
+      "author_id": 5,
+      "author": "Aka"
+    },
+    {
+      "position": 130,
+      "token": "hatte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 131,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 132,
+      "token": "eine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 133,
+      "token": "Bevölkerung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 134,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 135,
+      "token": "3",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 136,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 137,
+      "token": "520",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 138,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 139,
+      "token": "allesamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 140,
+      "token": "Muslime",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 141,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 142,
+      "token": "Government",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 143,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 144,
+      "token": "Palestine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 145,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 146,
+      "token": "Department",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 147,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 148,
+      "token": "Statistics",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 149,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 150,
+      "token": "Village",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 151,
+      "token": "Statistics",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 152,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 153,
+      "token": "April",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 154,
+      "token": "1945",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 155,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 156,
+      "token": "Quoted",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 157,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 158,
+      "token": "Hadawi",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 159,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 160,
+      "token": "1970",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 161,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 162,
+      "token": "S",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 163,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 164,
+      "token": "137",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 165,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 166,
+      "token": "11",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 167,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 168,
+      "token": "497",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 169,
+      "token": "Dunam",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 170,
+      "token": "Land",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 171,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 172,
+      "token": "Davon",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 173,
+      "token": "entfielen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 174,
+      "token": "138",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 175,
+      "token": "Dunam",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 176,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 177,
+      "token": "Zitrusfrüchte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 178,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 179,
+      "token": "Bananen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 180,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 181,
+      "token": "1",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 182,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 183,
+      "token": "009",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 184,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 185,
+      "token": "Plantagen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 186,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 187,
+      "token": "bewässerbares",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 188,
+      "token": "Land",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 189,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 190,
+      "token": "1",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 191,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 192,
+      "token": "036",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 193,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 194,
+      "token": "Getreide",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 195,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 196,
+      "token": "101",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 197,
+      "token": "Dunam",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 198,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 199,
+      "token": "bebautes",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 200,
+      "token": "Land",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 201,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 202,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 203,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 204,
+      "token": "hatte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 205,
+      "token": "2017",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 206,
+      "token": "laut",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 207,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 208,
+      "token": "Palästinensischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 209,
+      "token": "Zentralamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 210,
+      "token": "für",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 211,
+      "token": "Statistik",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 212,
+      "token": "172",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 213,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 214,
+      "token": "704",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 215,
+      "token": "Einwohner",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 216,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 217,
+      "token": "Archäologie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 218,
+      "token": "In",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 219,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 220,
+      "token": "Nähe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 221,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 222,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 223,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 224,
+      "token": "ein",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 225,
+      "token": "großer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 226,
+      "token": "Friedhof",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 227,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 228,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 229,
+      "token": "8",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 230,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 231,
+      "token": "Jahrhundert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 232,
+      "token": "n",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 233,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 234,
+      "token": "Chr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 235,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 236,
+      "token": "gefunden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 237,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 238,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 239,
+      "token": "handwerkliche",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 240,
+      "token": "Arbeit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 241,
+      "token": "weist",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 242,
+      "token": "darauf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 243,
+      "token": "hin",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 244,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 245,
+      "token": "dass",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 246,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 247,
+      "token": "christliche",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 248,
+      "token": "Gemeinschaft",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 249,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 250,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 251,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 252,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 253,
+      "token": "frühen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 254,
+      "token": "islamischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 255,
+      "token": "Ära",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 256,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 257,
+      "token": "Herrschaft",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 258,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 259,
+      "token": "Palästina",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 260,
+      "token": "noch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 261,
+      "token": "sehr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 262,
+      "token": "gut",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 263,
+      "token": "existierte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 264,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 265,
+      "token": "zu",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 266,
+      "token": "künstlerischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 267,
+      "token": "Leistungen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 268,
+      "token": "fähig",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 269,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 270,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 271,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 272,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 273,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 274,
+      "token": "Ikonoklasmus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 275,
+      "token": "verschonten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 276,
+      "token": "Überreste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 277,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 278,
+      "token": "Bürgersteigs",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 279,
+      "token": "zeigen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 280,
+      "token": "Darstellungen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 281,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 282,
+      "token": "Wild",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 283,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 284,
+      "token": "Vögeln",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 285,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 286,
+      "token": "ländlichen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 287,
+      "token": "Szenen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 288,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 289,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 290,
+      "token": "späte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 291,
+      "token": "Datierung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 292,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 293,
+      "token": "Mosaikpflasters",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 294,
+      "token": "beweist",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 295,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 296,
+      "token": "dass",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 297,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 298,
+      "token": "Eingreifen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 299,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 300,
+      "token": "Bilderstürmer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 301,
+      "token": "nach",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 302,
+      "token": "750",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 303,
+      "token": "später",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 304,
+      "token": "erfolgte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 305,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 306,
+      "token": "bisher",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 307,
+      "token": "angenommen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 308,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 309,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 310,
+      "token": "abbasidischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 311,
+      "token": "Konservativen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 312,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 313,
+      "token": "Verbindung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 314,
+      "token": "gebracht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 315,
+      "token": "wird",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 316,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 317,
+      "token": "Bei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 318,
+      "token": "Arbeiten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 319,
+      "token": "an",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 320,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 321,
+      "token": "Salah",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 322,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 323,
+      "token": "al",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 324,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 325,
+      "token": "Din",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 326,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 327,
+      "token": "Straße",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 328,
+      "token": "entdeckten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 329,
+      "token": "Arbeiter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 330,
+      "token": "ein",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 331,
+      "token": "Kloster",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 332,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 333,
+      "token": "byzantinischer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 334,
+      "token": "Zeit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 335,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 336,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 337,
+      "token": "Stätte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 338,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 339,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 340,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 341,
+      "token": "palästinensischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 342,
+      "token": "Antikenbehörde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 343,
+      "token": "ausgegraben",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 344,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 345,
+      "token": "Jetzt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 346,
+      "token": "sind",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 347,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 348,
+      "token": "atemberaubenden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 349,
+      "token": "byzantinischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 350,
+      "token": "Mosaike",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 351,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 352,
+      "token": "Klosters",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 353,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 354,
+      "token": "Sand",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 355,
+      "token": "bedeckt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 356,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 357,
+      "token": "um",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 358,
+      "token": "sie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 359,
+      "token": "vor",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 360,
+      "token": "Erosion",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 361,
+      "token": "durch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 362,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 363,
+      "token": "direkten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 364,
+      "token": "Einfluss",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 365,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 366,
+      "token": "Winterregens",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 367,
+      "token": "zu",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 368,
+      "token": "schützen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 369,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 370,
+      "token": "Es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 371,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 372,
+      "token": "auch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 373,
+      "token": "byzantinische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 374,
+      "token": "Keramik",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 375,
+      "token": "gefunden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 376,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 377,
+      "token": "Im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 378,
+      "token": "Jahr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 379,
+      "token": "2022",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 380,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 381,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 382,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 383,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 384,
+      "token": "französischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 385,
+      "token": "Organisation",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 386,
+      "token": "Premiere",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 387,
+      "token": "Urgence",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 388,
+      "token": "Internationale",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 389,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 390,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 391,
+      "token": "British",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 392,
+      "token": "Council",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 393,
+      "token": "durchgeführte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 394,
+      "token": "Restaurierung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 395,
+      "token": "einer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 396,
+      "token": "byzantinischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 397,
+      "token": "Kirche",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 398,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 399,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 400,
+      "token": "5",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 401,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 402,
+      "token": "Jahrhundert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 403,
+      "token": "abgeschlossen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 404,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 405,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 406,
+      "token": "Kirche",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 407,
+      "token": "ist",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 408,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 409,
+      "token": "Mosaiken",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 410,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 411,
+      "token": "religiösen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 412,
+      "token": "Texten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 413,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 414,
+      "token": "griechischer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 415,
+      "token": "Sprache",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 416,
+      "token": "geschmückt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 417,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 418,
+      "token": "mini",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 419,
+      "token": "|",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 420,
+      "token": "404x404px",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 421,
+      "token": "|",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 422,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 423,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 424,
+      "token": "Gouvernement",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 425,
+      "token": "Nordgaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 426,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 427,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 428,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 429,
+      "token": "befindet",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 430,
+      "token": "sich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 431,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 432,
+      "token": "Norden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 433,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 434,
+      "token": "Gazastreifens",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 435,
+      "token": "Geschichte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 436,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 437,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 438,
+      "token": "für",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 439,
+      "token": "seinen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 440,
+      "token": "fruchtbaren",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 441,
+      "token": "Boden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 442,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 443,
+      "token": "seine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 444,
+      "token": "Zitrusbäume",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 445,
+      "token": "bekannt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 446,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 447,
+      "token": "Der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 448,
+      "token": "Mamluken",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 449,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 450,
+      "token": "Gouverneur",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 451,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 452,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 453,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 454,
+      "token": "Sandschar",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 455,
+      "token": "al",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 456,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 457,
+      "token": "Dschawli",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 458,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 459,
+      "token": "regierte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 460,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 461,
+      "token": "Gebiet",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 462,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 463,
+      "token": "frühen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 464,
+      "token": "14",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 465,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 466,
+      "token": "Jahrhundert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 467,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 468,
+      "token": "schenkte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 469,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 470,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 471,
+      "token": "ihm",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 472,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 473,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 474,
+      "token": "errichteten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 475,
+      "token": "al",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 476,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 477,
+      "token": "Shamah",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 478,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 479,
+      "token": "Moschee",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 480,
+      "token": "einen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 481,
+      "token": "Teil",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 482,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 483,
+      "token": "Landes",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 484,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 485,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 486,
+      "token": "Bis",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 487,
+      "token": "2014",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 488,
+      "token": "gab",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 489,
+      "token": "es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 490,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 491,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 492,
+      "token": "auch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 493,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 494,
+      "token": "alte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 495,
+      "token": "Omari",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 496,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 497,
+      "token": "Moschee",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 498,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 499,
+      "token": "Es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 500,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 501,
+      "token": "angenommen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 502,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 503,
+      "token": "dass",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 504,
+      "token": "sich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 505,
+      "token": "an",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 506,
+      "token": "diesem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 507,
+      "token": "Ort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 508,
+      "token": "seit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 509,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 510,
+      "token": "siebten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 511,
+      "token": "Jahrhundert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 512,
+      "token": "eine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 513,
+      "token": "Moschee",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 514,
+      "token": "befand",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 515,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 516,
+      "token": "Der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 517,
+      "token": "Portikus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 518,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 519,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 520,
+      "token": "Minarett",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 521,
+      "token": "stammen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 522,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 523,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 524,
+      "token": "14",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 525,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 526,
+      "token": "Jahrhundert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 527,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 528,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 529,
+      "token": "Omari",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 530,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 531,
+      "token": "jedoch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 532,
+      "token": "2014",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 533,
+      "token": "durch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 534,
+      "token": "israelische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 535,
+      "token": "Bombenangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 536,
+      "token": "zerstört",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 537,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 538,
+      "token": "Der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 539,
+      "token": "Portikus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 540,
+      "token": "besteht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 541,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 542,
+      "token": "drei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 543,
+      "token": "Arkaden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 544,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 545,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 546,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 547,
+      "token": "vier",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 548,
+      "token": "Steinsäulen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 549,
+      "token": "getragen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 550,
+      "token": "werden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 551,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 552,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 553,
+      "token": "Arkaden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 554,
+      "token": "haben",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 555,
+      "token": "Spitzbögen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 556,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 557,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 558,
+      "token": "Portikus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 559,
+      "token": "ist",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 560,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 561,
+      "token": "Vierungsgewölben",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 562,
+      "token": "bedeckt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 563,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 564,
+      "token": "Osmanische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 565,
+      "token": "Zeit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 566,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 567,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 568,
+      "token": "1517",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 569,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 570,
+      "token": "ganz",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 571,
+      "token": "Palästina",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 572,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 573,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 574,
+      "token": "Osmanische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 575,
+      "token": "Reich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 576,
+      "token": "eingegliedert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 577,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 578,
+      "token": "erschien",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 579,
+      "token": "1596",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 580,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 581,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 582,
+      "token": "Steuerregistern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 583,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 584,
+      "token": "Teil",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 585,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 586,
+      "token": "Nahiya",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 587,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 588,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 589,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 590,
+      "token": "Sandschak",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 591,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 592,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 593,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 594,
+      "token": "Es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 595,
+      "token": "hatte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 596,
+      "token": "eine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 597,
+      "token": "Bevölkerung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 598,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 599,
+      "token": "331",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 600,
+      "token": "Haushalten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 601,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 602,
+      "token": "allesamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 603,
+      "token": "Muslime",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 604,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 605,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 606,
+      "token": "Steuern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 607,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 608,
+      "token": "Weizen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 609,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 610,
+      "token": "Gerste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 611,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 612,
+      "token": "Weingärten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 613,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 614,
+      "token": "Obstbäume",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 615,
+      "token": "zahlten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 616,
+      "token": ";",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 617,
+      "token": "insgesamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 618,
+      "token": "37",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 619,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 620,
+      "token": "640",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 621,
+      "token": "Akçe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 622,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 623,
+      "token": "2",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 624,
+      "token": "/",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 625,
+      "token": "3",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 626,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 627,
+      "token": "Einnahmen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 628,
+      "token": "gingen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 629,
+      "token": "an",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 630,
+      "token": "einen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 631,
+      "token": "Waqf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 632,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 633,
+      "token": "Im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 634,
+      "token": "Jahr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 635,
+      "token": "1838",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 636,
+      "token": "erwähnte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 637,
+      "token": "Edward",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 638,
+      "token": "Robinson",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 639,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 640,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 641,
+      "token": "muslimisches",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 642,
+      "token": "Dorf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 643,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 644,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 645,
+      "token": "Umgebung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 646,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 647,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 648,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 649,
+      "token": "1863",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 650,
+      "token": "fand",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 651,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 652,
+      "token": "französische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 653,
+      "token": "Entdecker",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 654,
+      "token": "Victor",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 655,
+      "token": "Guérin",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 656,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 657,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 658,
+      "token": "Moschee",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 659,
+      "token": "Fragmente",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 660,
+      "token": "alter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 661,
+      "token": "Bauten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 662,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 663,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 664,
+      "token": "Brunnen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 665,
+      "token": "einige",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 666,
+      "token": "zerbrochene",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 667,
+      "token": "Säulen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 668,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 669,
+      "token": "Guérin",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 670,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 671,
+      "token": "1869",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 672,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 673,
+      "token": "pp",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 674,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 675,
+      "token": "175",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 676,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 677,
+      "token": "176",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 678,
+      "token": ";",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 679,
+      "token": "as",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 680,
+      "token": "referred",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 681,
+      "token": "by",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 682,
+      "token": "Conder",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 683,
+      "token": "and",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 684,
+      "token": "Kitchener",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 685,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 686,
+      "token": "1883",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 687,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 688,
+      "token": "SWP",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 689,
+      "token": "III",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 690,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 691,
+      "token": "p",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 692,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 693,
+      "token": "251",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 694,
+      "token": "Eine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 695,
+      "token": "osmanische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 696,
+      "token": "Dorfliste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 697,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 698,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 699,
+      "token": "Jahr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 700,
+      "token": "1870",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 701,
+      "token": "ergab",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 702,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 703,
+      "token": "dass",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 704,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 705,
+      "token": "Dorf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 706,
+      "token": "828",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 707,
+      "token": "Einwohner",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 708,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 709,
+      "token": "insgesamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 710,
+      "token": "254",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 711,
+      "token": "Häusern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 712,
+      "token": "hatte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 713,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 714,
+      "token": "obwohl",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 715,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 716,
+      "token": "Bevölkerungszahl",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 717,
+      "token": "nur",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 718,
+      "token": "Männer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 719,
+      "token": "umfasste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 720,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 721,
+      "token": "Im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 722,
+      "token": "Survey",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 723,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 724,
+      "token": "Western",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 725,
+      "token": "Palestine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 726,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 727,
+      "token": "Palestine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 728,
+      "token": "Exploration",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 729,
+      "token": "Fund",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 730,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 731,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 732,
+      "token": "Jahr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 733,
+      "token": "1883",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 734,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 735,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 736,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 737,
+      "token": "großes",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 738,
+      "token": "Lehmziegeldorf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 739,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 740,
+      "token": "Gärten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 741,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 742,
+      "token": "einem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 743,
+      "token": "Brunnen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 744,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 745,
+      "token": "Nordwesten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 746,
+      "token": "beschrieben",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 747,
+      "token": ".",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 748,
+      "token": "Es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 749,
+      "token": "gab",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 750,
+      "token": "eine",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 751,
+      "token": "Moschee",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 752,
+      "token": "namens",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 753,
+      "token": "Jamia",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 754,
+      "token": "Abu",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 755,
+      "token": "Berjas",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 756,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 757,
+      "token": "Erster",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 758,
+      "token": "Weltkrieg",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 759,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 760,
+      "token": "Britisches",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 761,
+      "token": "Mandat",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 762,
+      "token": "Palästina",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 763,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 764,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 765,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 766,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 767,
+      "token": "Umgebung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 768,
+      "token": "wurden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 769,
+      "token": "während",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 770,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 771,
+      "token": "Ersten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 772,
+      "token": "Weltkriegs",
+      "author_id": 4,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 773,
+      "token": "durch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 774,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 775,
+      "token": "Briten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 776,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 777,
+      "token": "Rahmen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 778,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 779,
+      "token": "Sinai",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 780,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 781,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 782,
+      "token": "Palästina",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 783,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 784,
+      "token": "Kampagne",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 785,
+      "token": "besetzt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 786,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 787,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 788,
+      "token": "Schlachten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 789,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 790,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 791,
+      "token": "fanden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 792,
+      "token": "zwischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 793,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 794,
+      "token": "Alliierten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 795,
+      "token": "unter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 796,
+      "token": "britischer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 797,
+      "token": "Führung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 798,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 799,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 800,
+      "token": "osmanischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 801,
+      "token": "Truppen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 802,
+      "token": "statt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 803,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 804,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 805,
+      "token": "Erste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 806,
+      "token": "Schlacht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 807,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 808,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 809,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 810,
+      "token": "März",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 811,
+      "token": "1917",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 812,
+      "token": "sah",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 813,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 814,
+      "token": "Briten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 815,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 816,
+      "token": "dem",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 817,
+      "token": "Bestreben",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 818,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 819,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 820,
+      "token": "Umgebung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 821,
+      "token": "einzunehmen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 822,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 823,
+      "token": "jedoch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 824,
+      "token": "scheiterten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 825,
+      "token": "sie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 826,
+      "token": "aufgrund",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 827,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 828,
+      "token": "Kommunikationsproblemen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 829,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 830,
+      "token": "schlechter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 831,
+      "token": "Truppenkoordination",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 832,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 833,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 834,
+      "token": "osmanischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 835,
+      "token": "Truppen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 836,
+      "token": "konnten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 837,
+      "token": "erfolgreich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 838,
+      "token": "ihre",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 839,
+      "token": "Verteidigung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 840,
+      "token": "aufrechterhalten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 841,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 842,
+      "token": "Im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 843,
+      "token": "Zuge",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 844,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 845,
+      "token": "Zweiten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 846,
+      "token": "Schlacht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 847,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 848,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 849,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 850,
+      "token": "April",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 851,
+      "token": "1917",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 852,
+      "token": "unternahmen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 853,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 854,
+      "token": "Alliierten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 855,
+      "token": "einen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 856,
+      "token": "erneuten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 857,
+      "token": "Angriff",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 858,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 859,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 860,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 861,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 862,
+      "token": "Obwohl",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 863,
+      "token": "es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 864,
+      "token": "gelang",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 865,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 866,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 867,
+      "token": "osmanischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 868,
+      "token": "Verteidigungsstellungen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 869,
+      "token": "zu",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 870,
+      "token": "durchbrechen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 871,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 872,
+      "token": "versäumten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 873,
+      "token": "es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 874,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 875,
+      "token": "britischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 876,
+      "token": "Truppen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 877,
+      "token": "aufgrund",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 878,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 879,
+      "token": "Fehlern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 880,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 881,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 882,
+      "token": "Nachverfolgung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 883,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 884,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 885,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 886,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 887,
+      "token": "Umgebung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 888,
+      "token": "vollständig",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 889,
+      "token": "einzunehmen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 890,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 891,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 892,
+      "token": "Dritte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 893,
+      "token": "Schlacht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 894,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 895,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 896,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 897,
+      "token": "Oktober",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 898,
+      "token": "1917",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 899,
+      "token": "markierte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 900,
+      "token": "einen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 901,
+      "token": "weiteren",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 902,
+      "token": "Angriff",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 903,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 904,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 905,
+      "token": "Umgebung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 906,
+      "token": "unter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 907,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 908,
+      "token": "Kommando",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 909,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 910,
+      "token": "General",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 911,
+      "token": "Edmund",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 912,
+      "token": "Allenby",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 913,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 914,
+      "token": "Der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 915,
+      "token": "Angriff",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 916,
+      "token": "führte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 917,
+      "token": "schließlich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 918,
+      "token": "dazu",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 919,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 920,
+      "token": "dass",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 921,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 922,
+      "token": "Briten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 923,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 924,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 925,
+      "token": "Umgebung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 926,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 927,
+      "token": "7",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 928,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 929,
+      "token": "November",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 930,
+      "token": "1917",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 931,
+      "token": "einnahmen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 932,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 933,
+      "token": "Dieser",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 934,
+      "token": "Erfolg",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 935,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 936,
+      "token": "entscheidend",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 937,
+      "token": "für",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 938,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 939,
+      "token": "Verlauf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 940,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 941,
+      "token": "Sinai",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 942,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 943,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 944,
+      "token": "Palästina",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 945,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 946,
+      "token": "Kampagne",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 947,
+      "token": "während",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 948,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 949,
+      "token": "Ersten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 950,
+      "token": "Weltkriegs",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 951,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 952,
+      "token": "legte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 953,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 954,
+      "token": "Grundstein",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 955,
+      "token": "für",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 956,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 957,
+      "token": "weiteren",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 958,
+      "token": "Entwicklungen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 959,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 960,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 961,
+      "token": "Region",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 962,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 963,
+      "token": "Erste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 964,
+      "token": "Intifada",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 965,
+      "token": "bis",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 966,
+      "token": "Palästinensische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 967,
+      "token": "Verwaltung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 968,
+      "token": "mini",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 969,
+      "token": "|",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 970,
+      "token": "Dschabalia",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 971,
+      "token": "nach",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 972,
+      "token": "dem",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 973,
+      "token": "Gaza",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 974,
+      "token": "-",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 975,
+      "token": "Krieg",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 976,
+      "token": "2009",
+      "author_id": 20,
+      "author": "Jefunky"
+    },
+    {
+      "position": 977,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 978,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 979,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 980,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 981,
+      "token": "Sechstagekrieg",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 982,
+      "token": "1967",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 983,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 984,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 985,
+      "token": "besetzt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 986,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 987,
+      "token": "Seit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 988,
+      "token": "1994",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 989,
+      "token": "untersteht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 990,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 991,
+      "token": "Ort",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 992,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 993,
+      "token": "Selbstverwaltung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 994,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 995,
+      "token": "Palästinensischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 996,
+      "token": "Autonomiebehörde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 997,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 998,
+      "token": "2005",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 999,
+      "token": "endete",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1000,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1001,
+      "token": "militärische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1002,
+      "token": "Besetzung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1003,
+      "token": "durch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1004,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1005,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1006,
+      "token": "In",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1007,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1008,
+      "token": "ersten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1009,
+      "token": "Monaten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1010,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1011,
+      "token": "Ersten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1012,
+      "token": "Intifada",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1013,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1014,
+      "token": "27",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1015,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1016,
+      "token": "März",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1017,
+      "token": "1989",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1018,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1019,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1020,
+      "token": "50",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1021,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1022,
+      "token": "jährige",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1023,
+      "token": "Fares",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1024,
+      "token": "S",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1025,
+      "token": "'",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1026,
+      "token": "aid",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1027,
+      "token": "Falcha",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1028,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1029,
+      "token": "israelischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1030,
+      "token": "Soldaten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1031,
+      "token": "geschlagen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1032,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1033,
+      "token": "Er",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1034,
+      "token": "starb",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1035,
+      "token": "drei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1036,
+      "token": "Wochen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1037,
+      "token": "später",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1038,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1039,
+      "token": "Makassed",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1040,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1041,
+      "token": "Krankenhaus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1042,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1043,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1044,
+      "token": "Ermittler",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1045,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1046,
+      "token": "Militärpolizei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1047,
+      "token": "erstellten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1048,
+      "token": "einen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1049,
+      "token": "Bericht",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1050,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1051,
+      "token": "übermittelten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1052,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1053,
+      "token": "Einzelheiten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1054,
+      "token": "an",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1055,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1056,
+      "token": "Generalstaatsanwalt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1057,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1058,
+      "token": "Talmor",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1059,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1060,
+      "token": "Ronny",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1061,
+      "token": "(",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1062,
+      "token": "translated",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1063,
+      "token": "by",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1064,
+      "token": "Ralph",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1065,
+      "token": "Mandel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1066,
+      "token": ")",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1067,
+      "token": "(",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1068,
+      "token": "1990",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1069,
+      "token": ")",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1070,
+      "token": "The",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1071,
+      "token": "Use",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1072,
+      "token": "of",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1073,
+      "token": "Firearms",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1074,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1075,
+      "token": "By",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1076,
+      "token": "the",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1077,
+      "token": "Security",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1078,
+      "token": "Forces",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1079,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1080,
+      "token": "the",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1081,
+      "token": "Occupied",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1082,
+      "token": "Territories",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1083,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1084,
+      "token": "B",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1085,
+      "token": "’",
+      "author_id": 9,
+      "author": "Trustable"
+    },
+    {
+      "position": 1086,
+      "token": "Tselem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1087,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1088,
+      "token": "download",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1089,
+      "token": "p",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1090,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1091,
+      "token": "75",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1092,
+      "token": "MK",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1093,
+      "token": "Yair",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1094,
+      "token": "Tsaban",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1095,
+      "token": "to",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1096,
+      "token": "defence",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1097,
+      "token": "ministers",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1098,
+      "token": "Yitzhak",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1099,
+      "token": "Rabin",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1100,
+      "token": "&",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1101,
+      "token": "Yitzhak",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1102,
+      "token": "Shamir",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1103,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1104,
+      "token": "S",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1105,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1106,
+      "token": "81",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1107,
+      "token": "Rabin",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1108,
+      "token": "'",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1109,
+      "token": "s",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1110,
+      "token": "reply",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1111,
+      "token": "Ende",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1112,
+      "token": "2006",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1113,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1114,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1115,
+      "token": "Schauplatz",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1116,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1117,
+      "token": "Massenprotesten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1118,
+      "token": "gegen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1119,
+      "token": "israelische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1120,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1121,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1122,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1123,
+      "token": "Häuser",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1124,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1125,
+      "token": "Einwohnern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1126,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1127,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1128,
+      "token": "Nachbarschaft",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1129,
+      "token": "reagierte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1130,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1131,
+      "token": "indem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1132,
+      "token": "sie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1133,
+      "token": "Häußer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1134,
+      "token": "besetzen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1135,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1136,
+      "token": "damit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1137,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1138,
+      "token": "Abriss",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1139,
+      "token": "durch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1140,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1141,
+      "token": "erfolgreich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1142,
+      "token": "aufhielten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1143,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1144,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1145,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1146,
+      "token": "Gazakrieg",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1147,
+      "token": "2023",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1148,
+      "token": "mini",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1149,
+      "token": "|",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1150,
+      "token": "284x284px",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1151,
+      "token": "|",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1152,
+      "token": "Palästinenser",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1153,
+      "token": "transportieren",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1154,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1155,
+      "token": "Verletzten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1156,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1157,
+      "token": "9",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1158,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1159,
+      "token": "Oktober",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1160,
+      "token": "2023",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1161,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1162,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1163,
+      "token": "indonesische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1164,
+      "token": "Krankenhaus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1165,
+      "token": "nördlich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1166,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1167,
+      "token": "Gazastreifens",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1168,
+      "token": "Das",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1169,
+      "token": "Flüchtlingslager",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1170,
+      "token": "Dschabalia",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1171,
+      "token": ",",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1172,
+      "token": "das",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1173,
+      "token": "während",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1174,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1175,
+      "token": "Israel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1176,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1177,
+      "token": "Gaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1178,
+      "token": "Krieges",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1179,
+      "token": "2023",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1180,
+      "token": "seit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1181,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1182,
+      "token": "9",
+      "author_id": 5,
+      "author": "Aka"
+    },
+    {
+      "position": 1183,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1184,
+      "token": "Oktober",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1185,
+      "token": "Ziel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1186,
+      "token": "mehrerer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1187,
+      "token": "israelischer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1188,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1189,
+      "token": "war",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1190,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1191,
+      "token": "wurde",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1192,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1193,
+      "token": "31",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1194,
+      "token": ".",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1195,
+      "token": "Oktober",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1196,
+      "token": "erneut",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1197,
+      "token": "angegriffen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1198,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1199,
+      "token": "Bei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1200,
+      "token": "dem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1201,
+      "token": "israelischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1202,
+      "token": "Luftangriff",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1203,
+      "token": "wurden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1204,
+      "token": "mindestens",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1205,
+      "token": "50",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1206,
+      "token": "Palästinenser",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1207,
+      "token": "getötet",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1208,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1209,
+      "token": "mehr",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1210,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1211,
+      "token": "hundert",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1212,
+      "token": "unter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1213,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1214,
+      "token": "Trümmern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1215,
+      "token": "eingeschlossen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1216,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1217,
+      "token": "Nach",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1218,
+      "token": "Angaben",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1219,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1220,
+      "token": "indonesischen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1221,
+      "token": "Krankenhauses",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1222,
+      "token": "in",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1223,
+      "token": "Beit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1224,
+      "token": "Lahiya",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1225,
+      "token": "handelte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1226,
+      "token": "es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1227,
+      "token": "sich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1228,
+      "token": "bei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1229,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1230,
+      "token": "meisten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1231,
+      "token": "Opfern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1232,
+      "token": "um",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1233,
+      "token": "Frauen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1234,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1235,
+      "token": "Kinder",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1236,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1237,
+      "token": "Das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1238,
+      "token": "Innenministerium",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1239,
+      "token": "gab",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1240,
+      "token": "an",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1241,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1242,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1243,
+      "token": "Lager",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1244,
+      "token": "sei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1245,
+      "token": "„",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1246,
+      "token": "vollständig",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1247,
+      "token": "zerstört",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1248,
+      "token": "“",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1249,
+      "token": "worden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1250,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1251,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1252,
+      "token": "vorläufigen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1253,
+      "token": "Schätzungen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1254,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1255,
+      "token": "etwa",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1256,
+      "token": "400",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1257,
+      "token": "Verwundeten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1258,
+      "token": "oder",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1259,
+      "token": "Toten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1260,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1261,
+      "token": "Angesichts",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1262,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1263,
+      "token": "hohen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1264,
+      "token": "Zahl",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1265,
+      "token": "ziviler",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1266,
+      "token": "Opfer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1267,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1268,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1269,
+      "token": "Ausmaßes",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1270,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1271,
+      "token": "Zerstörung",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1272,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1273,
+      "token": "handelt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1274,
+      "token": "es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1275,
+      "token": "sich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1276,
+      "token": "höchstwahrscheinlich",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1277,
+      "token": "um",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1278,
+      "token": "ein",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1279,
+      "token": "Kriegsverbrechen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1280,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1281,
+      "token": "Flüchtlingslager",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1282,
+      "token": "Dschabaliya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1283,
+      "token": "Nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1284,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1285,
+      "token": "Palästinakrieg",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1286,
+      "token": "(",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1287,
+      "token": "1948",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1288,
+      "token": ")",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1289,
+      "token": "errichtete",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1290,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1291,
+      "token": "Hilfswerk",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1292,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1293,
+      "token": "Vereinten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1294,
+      "token": "Nationen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1295,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1296,
+      "token": "Palästina",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1297,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1298,
+      "token": "Flüchtlinge",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1299,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1300,
+      "token": "Nahen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1301,
+      "token": "Osten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1302,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1303,
+      "token": "UNRWA",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1304,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1305,
+      "token": "für",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1306,
+      "token": "etwa",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1307,
+      "token": "35",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1308,
+      "token": ".",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1309,
+      "token": "000",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1310,
+      "token": "Menschen",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1311,
+      "token": "das",
+      "author_id": 1,
+      "author": "Mx4rg"
+    },
+    {
+      "position": 1312,
+      "token": "1",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1313,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1314,
+      "token": "4",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1315,
+      "token": "km²",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1316,
+      "token": "große",
+      "author_id": 1,
+      "author": "Mx4rg"
+    },
+    {
+      "position": 1317,
+      "token": "Lager",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1318,
+      "token": "für",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1319,
+      "token": "palästinensische",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1320,
+      "token": "Flüchtlinge",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1321,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1322,
+      "token": "Die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1323,
+      "token": "meisten",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1324,
+      "token": "davon",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1325,
+      "token": "waren",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1326,
+      "token": "während",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1327,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1328,
+      "token": "Nakba",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1329,
+      "token": "aus",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1330,
+      "token": "Dörfern",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1331,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1332,
+      "token": "Süden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1333,
+      "token": "Palästinas",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1334,
+      "token": "geflohen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1335,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1336,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1337,
+      "token": "Jahr",
+      "author_id": 9,
+      "author": "Trustable"
+    },
+    {
+      "position": 1338,
+      "token": "2023",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1339,
+      "token": "waren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1340,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1341,
+      "token": "dem",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1342,
+      "token": "Flüchtlingslager",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1343,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1344,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1345,
+      "token": "seit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1346,
+      "token": "damals",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1347,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1348,
+      "token": "einer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1349,
+      "token": "Stadt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1350,
+      "token": "ausgebaut",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1351,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1352,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1353,
+      "token": "116",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1354,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1355,
+      "token": "011",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1356,
+      "token": "Menschen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1357,
+      "token": "registriert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1358,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1359,
+      "token": "Es",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1360,
+      "token": "ist",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1361,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1362,
+      "token": "größte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1363,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1364,
+      "token": "insgesamt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1365,
+      "token": "8",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1366,
+      "token": "Flüchtlingslager",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1367,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1368,
+      "token": "Gazastreifen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1369,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1370,
+      "token": "Im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1371,
+      "token": "Dezember",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1372,
+      "token": "1987",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1373,
+      "token": "nahm",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1374,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1375,
+      "token": "Erste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1376,
+      "token": "Intifada",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1377,
+      "token": "hier",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1378,
+      "token": "ihren",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1379,
+      "token": "Ausgang",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1380,
+      "token": ",",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1381,
+      "token": "nachdem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1382,
+      "token": "ein",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1383,
+      "token": "israelischer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1384,
+      "token": "Fahrer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1385,
+      "token": "mit",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1386,
+      "token": "einem",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1387,
+      "token": "Zivilauto",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1388,
+      "token": "in",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1389,
+      "token": "das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1390,
+      "token": "Flüchtlingslager",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1391,
+      "token": "kollidierte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1392,
+      "token": "und",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1393,
+      "token": "dabei",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1394,
+      "token": "vier",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1395,
+      "token": "palästinensische",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1396,
+      "token": "Arbeiter",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1397,
+      "token": "tötete",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1398,
+      "token": ".",
+      "author_id": 3,
+      "author": "Eandré"
+    },
+    {
+      "position": 1399,
+      "token": "Das",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1400,
+      "token": "Flüchtlingslager",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1401,
+      "token": "Dschabaliya",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1402,
+      "token": "wurde",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1403,
+      "token": "während",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1404,
+      "token": "des",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1405,
+      "token": "Gazakrieges",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1406,
+      "token": "2023",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1407,
+      "token": "/",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1408,
+      "token": "24",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1409,
+      "token": "Ziel",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1410,
+      "token": "mehrerer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1411,
+      "token": "kontroverser",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1412,
+      "token": "israelischer",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1413,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1414,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1415,
+      "token": "Besonders",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1416,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1417,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1418,
+      "token": "vom",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1419,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1420,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1421,
+      "token": "9",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1422,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1423,
+      "token": "Oktober",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1424,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1425,
+      "token": "den",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1426,
+      "token": "Markt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1427,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1428,
+      "token": "Luftangriffe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1429,
+      "token": "auf",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1430,
+      "token": "die",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1431,
+      "token": "UNRWA",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1432,
+      "token": "Al",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1433,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1434,
+      "token": "Fakhoura",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1435,
+      "token": "-",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1436,
+      "token": "Schule",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1437,
+      "token": "am",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1438,
+      "token": "4",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1439,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1440,
+      "token": "November",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1441,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1442,
+      "token": "18",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1443,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1444,
+      "token": "November",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1445,
+      "token": "wurden",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1446,
+      "token": "von",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1447,
+      "token": "unterschiedlichen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1448,
+      "token": "Organisationen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1449,
+      "token": "wie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1450,
+      "token": "Amnesty",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1451,
+      "token": "International",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1452,
+      "token": "und",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1453,
+      "token": "Human",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1454,
+      "token": "Rights",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1455,
+      "token": "Watch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1456,
+      "token": "als",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1457,
+      "token": "Kriegsverbrechen",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1458,
+      "token": "bezeichnet",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1459,
+      "token": ".",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1460,
+      "token": "Persönlichkeiten",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1461,
+      "token": "Anas",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1462,
+      "token": "Al",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1463,
+      "token": "-",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1464,
+      "token": "Sharif",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1465,
+      "token": "(",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1466,
+      "token": "1996",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1467,
+      "token": "–",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1468,
+      "token": "2025",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1469,
+      "token": ")",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1470,
+      "token": ",",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1471,
+      "token": "Journalist",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1472,
+      "token": "und",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1473,
+      "token": "Videoreporter",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1474,
+      "token": "des",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1475,
+      "token": "arabischsprachigen",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1476,
+      "token": "Senders",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1477,
+      "token": "Al",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1478,
+      "token": "Jazeera",
+      "author_id": 18,
+      "author": "Scholless"
+    },
+    {
+      "position": 1479,
+      "token": "Verkehr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1480,
+      "token": "Dschabalija",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1481,
+      "token": "lag",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1482,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1483,
+      "token": "1916",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1484,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1485,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1486,
+      "token": "Stilllegung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1487,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1488,
+      "token": "betreffenden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1489,
+      "token": "Abschnitts",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1490,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1491,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1492,
+      "token": "1970er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1493,
+      "token": "oder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1494,
+      "token": "1980er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1495,
+      "token": "Jahren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1496,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1497,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1498,
+      "token": "Sinai",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1499,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1500,
+      "token": "Bahn",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1501,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1502,
+      "token": "Beirut",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1503,
+      "token": "über",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1504,
+      "token": "Lod",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1505,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1506,
+      "token": "Kairo",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1507,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1508,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1509,
+      "token": "1967",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1510,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1511,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1512,
+      "token": "Heute",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1513,
+      "token": "sind",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1514,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1515,
+      "token": "Gleise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1516,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1517,
+      "token": "Eisenbahn",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1518,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1519,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1520,
+      "token": "größtenteils",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1521,
+      "token": "abgebaut",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1522,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1523,
+      "token": "Städtepartnerschaften",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1524,
+      "token": "Dschabalija",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1525,
+      "token": "besitzt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1526,
+      "token": "folgende",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1527,
+      "token": "Städtepartnerschaften",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1528,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1529,
+      "token": "StadtLandseitÜmraniye2012",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1530,
+      "token": "Siehe",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1531,
+      "token": "auch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1532,
+      "token": "Gouvernement",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1533,
+      "token": "Nordgaza",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1534,
+      "token": "Liste",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1535,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1536,
+      "token": "Städte",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1537,
+      "token": "im",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1538,
+      "token": "Staat",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1539,
+      "token": "Palästina",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1540,
+      "token": "Dschuhor",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1541,
+      "token": "ad",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1542,
+      "token": "-",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1543,
+      "token": "Dik",
+      "author_id": 6,
+      "author": "Nennglas"
+    },
+    {
+      "position": 1544,
+      "token": "Weblinks",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1545,
+      "token": "Offizielle",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1546,
+      "token": "Website",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1547,
+      "token": "der",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1548,
+      "token": "Stadt",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1549,
+      "token": "(",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1550,
+      "token": "arabisch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1551,
+      "token": ")",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1552,
+      "token": "UNRWA",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1553,
+      "token": "Website",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1554,
+      "token": "zum",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1555,
+      "token": "Flüchtlingslager",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1556,
+      "token": "Dschabaliya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1557,
+      "token": "(",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1558,
+      "token": "englisch",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1559,
+      "token": ")",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1560,
+      "token": "Peter",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1561,
+      "token": "Beaumont",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1562,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1563,
+      "token": "Malak",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1564,
+      "token": "A",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1565,
+      "token": "Tantesh",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1566,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1567,
+      "token": "Kaamil",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1568,
+      "token": "Ahmed",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1569,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1570,
+      "token": "‘",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1571,
+      "token": "Everything",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1572,
+      "token": "is",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1573,
+      "token": "gone",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1574,
+      "token": "’",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1575,
+      "token": ":",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1576,
+      "token": "how",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1577,
+      "token": "Israeli",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1578,
+      "token": "forces",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1579,
+      "token": "destroyed",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1580,
+      "token": "Jabaliya",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1581,
+      "token": "refugee",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1582,
+      "token": "camp",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1583,
+      "token": "The",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1584,
+      "token": "Guardian",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1585,
+      "token": ",",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1586,
+      "token": "18",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1587,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1588,
+      "token": "Dezember",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1589,
+      "token": "2024",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1590,
+      "token": ".",
+      "author_id": 17,
+      "author": "Babel fish"
+    },
+    {
+      "position": 1591,
+      "token": "Einzelnachweise",
+      "author_id": 4,
+      "author": "Invisigoth67"
+    },
+    {
+      "position": 1592,
+      "token": "Kategorie",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1593,
+      "token": ":",
+      "author_id": 10,
+      "author": "Bigles"
+    },
+    {
+      "position": 1594,
+      "token": "Ort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1595,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1596,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1597,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1598,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1599,
+      "token": "Gouvernement",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1600,
+      "token": "Nordgaza",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 1601,
+      "token": "Kategorie",
+      "author_id": 14,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 1602,
+      "token": ":",
+      "author_id": 14,
+      "author": "Über-Blick"
+    },
+    {
+      "position": 1603,
+      "token": "Intifada",
+      "author_id": 14,
+      "author": "Über-Blick"
+    }
+  ]
+}

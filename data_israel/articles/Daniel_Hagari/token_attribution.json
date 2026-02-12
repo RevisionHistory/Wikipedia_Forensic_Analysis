@@ -1,0 +1,5009 @@
+{
+  "total_tokens": 834,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "mini",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 1,
+      "token": "|",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 2,
+      "token": "Daniel",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 3,
+      "token": "Hagari",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 4,
+      "token": "(",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 5,
+      "token": "2023",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 6,
+      "token": ")",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 7,
+      "token": "Daniel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 8,
+      "token": "„",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 9,
+      "token": "Dani",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 10,
+      "token": "“",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 11,
+      "token": "Hagari",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 12,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 13,
+      "token": ";",
+      "author_id": 1,
+      "author": "Habakus"
+    },
+    {
+      "position": 14,
+      "token": "*",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 15,
+      "token": "1976",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 16,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 17,
+      "token": "Tel",
+      "author_id": 14,
+      "author": "Haver12"
+    },
+    {
+      "position": 18,
+      "token": "Aviv",
+      "author_id": 14,
+      "author": "Haver12"
+    },
+    {
+      "position": 19,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 20,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 21,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 22,
+      "token": "israelischer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 23,
+      "token": "Flottillenadmiral",
+      "author_id": 17,
+      "author": "RoBri"
+    },
+    {
+      "position": 24,
+      "token": "(",
+      "author_id": 9,
+      "author": "DerwahreStinkstiefel"
+    },
+    {
+      "position": 25,
+      "token": "Tat",
+      "author_id": 9,
+      "author": "DerwahreStinkstiefel"
+    },
+    {
+      "position": 26,
+      "token": "-",
+      "author_id": 9,
+      "author": "DerwahreStinkstiefel"
+    },
+    {
+      "position": 27,
+      "token": "Aluf",
+      "author_id": 9,
+      "author": "DerwahreStinkstiefel"
+    },
+    {
+      "position": 28,
+      "token": ")",
+      "author_id": 9,
+      "author": "DerwahreStinkstiefel"
+    },
+    {
+      "position": 29,
+      "token": ".",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 30,
+      "token": "Er",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 31,
+      "token": "war",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 32,
+      "token": "von",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 33,
+      "token": "2023",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 34,
+      "token": "bis",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 35,
+      "token": "2025",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 36,
+      "token": "Sprecher",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 37,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 38,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 39,
+      "token": "Streitkräfte",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 40,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 41,
+      "token": "Karriere",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 42,
+      "token": "Hagari",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 43,
+      "token": "erwarb",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 44,
+      "token": "einen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 45,
+      "token": "Bachelor",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 46,
+      "token": "in",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 47,
+      "token": "Philosophie",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 48,
+      "token": "und",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 49,
+      "token": "einen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 50,
+      "token": "Master",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 51,
+      "token": "-",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 52,
+      "token": "Abschluss",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 53,
+      "token": "in",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 54,
+      "token": "Diplomatie",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 55,
+      "token": "und",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 56,
+      "token": "Verteidigung",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 57,
+      "token": "an",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 58,
+      "token": "der",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 59,
+      "token": "Universität",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 60,
+      "token": "Tel",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 61,
+      "token": "Aviv",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 62,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 63,
+      "token": "Er",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 64,
+      "token": "trat",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 65,
+      "token": "1995",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 66,
+      "token": "in",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 67,
+      "token": "die",
+      "author_id": 23,
+      "author": "2A03:7845:362:101:4565:BFD:D912:9CB9"
+    },
+    {
+      "position": 68,
+      "token": "israelischen",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 69,
+      "token": "Streitkräfte",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 70,
+      "token": "(",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 71,
+      "token": "IDF",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 72,
+      "token": ")",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 73,
+      "token": "ein",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 74,
+      "token": "und",
+      "author_id": 23,
+      "author": "2A03:7845:362:101:4565:BFD:D912:9CB9"
+    },
+    {
+      "position": 75,
+      "token": "meldete",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 76,
+      "token": "sich",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 77,
+      "token": "freiwillig",
+      "author_id": 23,
+      "author": "2A03:7845:362:101:4565:BFD:D912:9CB9"
+    },
+    {
+      "position": 78,
+      "token": "für",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 79,
+      "token": "den",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 80,
+      "token": "Dienst",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 81,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 82,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 83,
+      "token": "Spezialeinheit",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 84,
+      "token": "Schajetet",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 85,
+      "token": "13",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 86,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 87,
+      "token": "israelischen",
+      "author_id": 25,
+      "author": "X-angel"
+    },
+    {
+      "position": 88,
+      "token": "Marine",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 89,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 90,
+      "token": "Von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 91,
+      "token": "2012",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 92,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 93,
+      "token": "2014",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 94,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 95,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 96,
+      "token": "Büroleiter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 97,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 98,
+      "token": "Generalstabschefs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 99,
+      "token": "Benny",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 100,
+      "token": "Gantz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 101,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 102,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 103,
+      "token": "2016",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 104,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 105,
+      "token": "2019",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 106,
+      "token": "Assistent",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 107,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 108,
+      "token": "Generalstabschefs",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 109,
+      "token": "Gadi",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 110,
+      "token": "Eizenkot",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 111,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 112,
+      "token": "Später",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 113,
+      "token": "kehrte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 114,
+      "token": "er",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 115,
+      "token": "in",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 116,
+      "token": "den",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 117,
+      "token": "Dienst",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 118,
+      "token": "bei",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 119,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 120,
+      "token": "Marine",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 121,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 122,
+      "token": "Kommandeur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 123,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 124,
+      "token": "Einheit",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 125,
+      "token": "Schajetet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 126,
+      "token": "13",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 127,
+      "token": "zurück",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 128,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 129,
+      "token": "Hagari",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 130,
+      "token": "wurde",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 131,
+      "token": "später",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 132,
+      "token": "Chef",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 133,
+      "token": "für",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 134,
+      "token": "Marine",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 135,
+      "token": "-",
+      "author_id": 20,
+      "author": "Aka"
+    },
+    {
+      "position": 136,
+      "token": "Operationen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 137,
+      "token": "im",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 138,
+      "token": "Generalstab",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 139,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 140,
+      "token": "Marine",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 141,
+      "token": ".",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 142,
+      "token": "Im",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 143,
+      "token": "Oktober",
+      "author_id": 5,
+      "author": "Bahnmoeller"
+    },
+    {
+      "position": 144,
+      "token": "2023",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 145,
+      "token": "wurde",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 146,
+      "token": "Hagari",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 147,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 148,
+      "token": "Generalstabschef",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 149,
+      "token": "Herzi",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 150,
+      "token": "Halewi",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 151,
+      "token": "als",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 152,
+      "token": "Nachfolger",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 153,
+      "token": "von",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 154,
+      "token": "Brigadegeneral",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 155,
+      "token": "Ran",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 156,
+      "token": "Kochav",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 157,
+      "token": "zum",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 158,
+      "token": "IDF",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 159,
+      "token": "-",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 160,
+      "token": "Pressesprecher",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 161,
+      "token": "ernannt",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 162,
+      "token": ".",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 163,
+      "token": "Hagaris",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 164,
+      "token": "Ernennung",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 165,
+      "token": "entspricht",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 166,
+      "token": "der",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 167,
+      "token": "israelischen",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 168,
+      "token": "Praxis",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 169,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 170,
+      "token": "nach",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 171,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 172,
+      "token": "hochrangige",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 173,
+      "token": "Militärs",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 174,
+      "token": "und",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 175,
+      "token": "nicht",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 176,
+      "token": "zivile",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 177,
+      "token": "Journalisten",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 178,
+      "token": "die",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 179,
+      "token": "IDF",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 180,
+      "token": "-",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 181,
+      "token": "Kommunikationseinheit",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 182,
+      "token": "leiten",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 183,
+      "token": ".",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 184,
+      "token": "In",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 185,
+      "token": "Hagaris",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 186,
+      "token": "Zeit",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 187,
+      "token": "als",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 188,
+      "token": "IDF",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 189,
+      "token": "-",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 190,
+      "token": "Sprecher",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 191,
+      "token": "fiel",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 192,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 193,
+      "token": "Terrorangriff",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 194,
+      "token": "der",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 195,
+      "token": "Hamas",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 196,
+      "token": "vom",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 197,
+      "token": "Oktober",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 198,
+      "token": "2023",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 199,
+      "token": "und",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 200,
+      "token": "der",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 201,
+      "token": "darauffolgende",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 202,
+      "token": "Gaza",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 203,
+      "token": "-",
+      "author_id": 20,
+      "author": "Aka"
+    },
+    {
+      "position": 204,
+      "token": "Krieg",
+      "author_id": 10,
+      "author": "Brettchenweber"
+    },
+    {
+      "position": 205,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 206,
+      "token": "Im",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 207,
+      "token": "Juni",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 208,
+      "token": "2024",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 209,
+      "token": "tat",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 210,
+      "token": "Hagari",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 211,
+      "token": "seine",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 212,
+      "token": "Meinung",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 213,
+      "token": "kund",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 214,
+      "token": ",",
+      "author_id": 36,
+      "author": "AFBorchert"
+    },
+    {
+      "position": 215,
+      "token": "die",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 216,
+      "token": "Hamas",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 217,
+      "token": "sei",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 218,
+      "token": "eine",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 219,
+      "token": "Idee",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 220,
+      "token": ",",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 221,
+      "token": "welche",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 222,
+      "token": "sich",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 223,
+      "token": "nicht",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 224,
+      "token": "zum",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 225,
+      "token": "Verschwinden",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 226,
+      "token": "bringen",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 227,
+      "token": "lasse",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 228,
+      "token": ".",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 229,
+      "token": "(",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 230,
+      "token": "“",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 231,
+      "token": "Hamas",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 232,
+      "token": "is",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 233,
+      "token": "an",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 234,
+      "token": "idea",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 235,
+      "token": ",",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 236,
+      "token": "(",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 237,
+      "token": "…",
+      "author_id": 48,
+      "author": "DaWalda"
+    },
+    {
+      "position": 238,
+      "token": ")",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 239,
+      "token": "Whoever",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 240,
+      "token": "thinks",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 241,
+      "token": "that",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 242,
+      "token": "it",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 243,
+      "token": "'",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 244,
+      "token": "s",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 245,
+      "token": "possible",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 246,
+      "token": "to",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 247,
+      "token": "make",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 248,
+      "token": "it",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 249,
+      "token": "disappear",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 250,
+      "token": "is",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 251,
+      "token": "mistaken",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 252,
+      "token": ".",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 253,
+      "token": "”",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 254,
+      "token": ")",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 255,
+      "token": "Auch",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 256,
+      "token": "sei",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 257,
+      "token": "es",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 258,
+      "token": "nicht",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 259,
+      "token": "möglich",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 260,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 261,
+      "token": "alle",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 262,
+      "token": "israelischen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 263,
+      "token": "Geiseln",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 264,
+      "token": "der",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 265,
+      "token": "Hamas",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 266,
+      "token": "durch",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 267,
+      "token": "Militäroperationen",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 268,
+      "token": "zu",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 269,
+      "token": "retten",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 270,
+      "token": ".",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 271,
+      "token": "Die",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 272,
+      "token": "Hamas",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 273,
+      "token": "sei",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 274,
+      "token": "nicht",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 275,
+      "token": "nur",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 276,
+      "token": "eine",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 277,
+      "token": "islamistische",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 278,
+      "token": "Terrormiliz",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 279,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 280,
+      "token": "sondern",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 281,
+      "token": "als",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 282,
+      "token": "Idee",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 283,
+      "token": "und",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 284,
+      "token": "Partei",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 285,
+      "token": "in",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 286,
+      "token": "den",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 287,
+      "token": "Herzen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 288,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 289,
+      "token": "Menschen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 290,
+      "token": "verwurzelt",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 291,
+      "token": ".",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 292,
+      "token": "„",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 293,
+      "token": "Wer",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 294,
+      "token": "glaubt",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 295,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 296,
+      "token": "wir",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 297,
+      "token": "könnten",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 298,
+      "token": "die",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 299,
+      "token": "Hamas",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 300,
+      "token": "ausschalten",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 301,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 302,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 303,
+      "token": "irrt",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 304,
+      "token": "sich",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 305,
+      "token": ".",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 306,
+      "token": "“",
+      "author_id": 19,
+      "author": "Mondra Diamond"
+    },
+    {
+      "position": 307,
+      "token": "Israelischer",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 308,
+      "token": "Armeesprecher",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 309,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 310,
+      "token": "\"",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 311,
+      "token": "Wer",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 312,
+      "token": "glaubt",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 313,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 314,
+      "token": "wir",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 315,
+      "token": "könnten",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 316,
+      "token": "die",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 317,
+      "token": "Hamas",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 318,
+      "token": "ausschalten",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 319,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 320,
+      "token": "irrt",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 321,
+      "token": "\"",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 322,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 323,
+      "token": "Tagesschau",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 324,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 325,
+      "token": "de",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 326,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 327,
+      "token": "20",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 328,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 329,
+      "token": "Juni",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 330,
+      "token": "2024",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 331,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 332,
+      "token": "Wenn",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 333,
+      "token": "die",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 334,
+      "token": "israelischen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 335,
+      "token": "Verantwortlichen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 336,
+      "token": "keinen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 337,
+      "token": "Plan",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 338,
+      "token": "hätten",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 339,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 340,
+      "token": "wie",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 341,
+      "token": "der",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 342,
+      "token": "Gazastreifen",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 343,
+      "token": "nach",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 344,
+      "token": "dem",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 345,
+      "token": "Kriegsende",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 346,
+      "token": "regiert",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 347,
+      "token": "und",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 348,
+      "token": "versorgt",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 349,
+      "token": "werden",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 350,
+      "token": "solle",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 351,
+      "token": ",",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 352,
+      "token": "„",
+      "author_id": 19,
+      "author": "Mondra Diamond"
+    },
+    {
+      "position": 353,
+      "token": "werden",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 354,
+      "token": "wir",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 355,
+      "token": "im",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 356,
+      "token": "Endeffekt",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 357,
+      "token": "die",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 358,
+      "token": "Hamas",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 359,
+      "token": "haben",
+      "author_id": 18,
+      "author": "LevHalumni"
+    },
+    {
+      "position": 360,
+      "token": "“",
+      "author_id": 19,
+      "author": "Mondra Diamond"
+    },
+    {
+      "position": 361,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 362,
+      "token": "Im",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 363,
+      "token": "Dezember",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 364,
+      "token": "2024",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 365,
+      "token": "wurde",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 366,
+      "token": "Hagari",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 367,
+      "token": "von",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 368,
+      "token": "Generalstabschef",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 369,
+      "token": "Herzl",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 370,
+      "token": "Halevi",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 371,
+      "token": "wegen",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 372,
+      "token": "Überschreitung",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 373,
+      "token": "seiner",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 374,
+      "token": "Befugnisse",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 375,
+      "token": "bei",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 376,
+      "token": "einem",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 377,
+      "token": "Pressebriefing",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 378,
+      "token": "gerügt",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 379,
+      "token": ".",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 380,
+      "token": "Hagari",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 381,
+      "token": "hatte",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 382,
+      "token": "einen",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 383,
+      "token": "im",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 384,
+      "token": "Anschluss",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 385,
+      "token": "an",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 386,
+      "token": "die",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 387,
+      "token": "in",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 388,
+      "token": "Israel",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 389,
+      "token": "als",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 390,
+      "token": "„",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 391,
+      "token": "BibiLeaks",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 392,
+      "token": "“",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 393,
+      "token": "bekannte",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 394,
+      "token": "Bild",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 395,
+      "token": "-",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 396,
+      "token": "Zeitungs",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 397,
+      "token": "-",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 398,
+      "token": "Affäre",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 399,
+      "token": "erstellten",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 400,
+      "token": "Gesetzesentwurf",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 401,
+      "token": "in",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 402,
+      "token": "der",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 403,
+      "token": "Knesset",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 404,
+      "token": "kritisiert",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 405,
+      "token": ",",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 406,
+      "token": "der",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 407,
+      "token": "Militärmitarbeitern",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 408,
+      "token": ",",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 409,
+      "token": "die",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 410,
+      "token": "geheime",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 411,
+      "token": "Informationen",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 412,
+      "token": "an",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 413,
+      "token": "den",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 414,
+      "token": "Premierminister",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 415,
+      "token": "weitergeben",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 416,
+      "token": ",",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 417,
+      "token": "Immunität",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 418,
+      "token": "gewähren",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 419,
+      "token": "würde",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 420,
+      "token": ",",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 421,
+      "token": "und",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 422,
+      "token": "dies",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 423,
+      "token": "als",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 424,
+      "token": "Gefahr",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 425,
+      "token": "für",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 426,
+      "token": "die",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 427,
+      "token": "Staatssicherheit",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 428,
+      "token": "und",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 429,
+      "token": "die",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 430,
+      "token": "israelischen",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 431,
+      "token": "Streitkräfte",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 432,
+      "token": "bezeichnet",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 433,
+      "token": ".",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 434,
+      "token": "Hagari",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 435,
+      "token": "entschuldigte",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 436,
+      "token": "sich",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 437,
+      "token": "später",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 438,
+      "token": ".",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 439,
+      "token": "Am",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 440,
+      "token": "9",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 441,
+      "token": ".",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 442,
+      "token": "März",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 443,
+      "token": "2025",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 444,
+      "token": "trat",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 445,
+      "token": "Hagari",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 446,
+      "token": "von",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 447,
+      "token": "seinem",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 448,
+      "token": "Posten",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 449,
+      "token": "zurück",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 450,
+      "token": ".",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 451,
+      "token": "tagesschau",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 452,
+      "token": ".",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 453,
+      "token": "de",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 454,
+      "token": ":",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 455,
+      "token": "Differenzen",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 456,
+      "token": "mit",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 457,
+      "token": "Regierung",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 458,
+      "token": ".",
+      "author_id": 28,
+      "author": "At40mha"
+    },
+    {
+      "position": 459,
+      "token": "Israels",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 460,
+      "token": "Militärsprecher",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 461,
+      "token": "Hagari",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 462,
+      "token": "tritt",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 463,
+      "token": "ab",
+      "author_id": 27,
+      "author": "178.203.113.60"
+    },
+    {
+      "position": 464,
+      "token": "Nach",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 465,
+      "token": "dem",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 466,
+      "token": "Angriff",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 467,
+      "token": "auf",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 468,
+      "token": "den",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 469,
+      "token": "Iran",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 470,
+      "token": "im",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 471,
+      "token": "Juni",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 472,
+      "token": "2025",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 473,
+      "token": "kehrte",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 474,
+      "token": "er",
+      "author_id": 42,
+      "author": "Jayen466"
+    },
+    {
+      "position": 475,
+      "token": "temporär",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 476,
+      "token": "zum",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 477,
+      "token": "Sprecherbüro",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 478,
+      "token": "zurück",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 479,
+      "token": ",",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 480,
+      "token": "trat",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 481,
+      "token": "aber",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 482,
+      "token": "nicht",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 483,
+      "token": "öffentlich",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 484,
+      "token": "in",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 485,
+      "token": "Erscheinung",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 486,
+      "token": ".",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 487,
+      "token": "Comeback",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 488,
+      "token": ":",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 489,
+      "token": "Daniel",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 490,
+      "token": "Hagari",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 491,
+      "token": "kehrt",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 492,
+      "token": "drei",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 493,
+      "token": "Monate",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 494,
+      "token": "nach",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 495,
+      "token": "Beendigung",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 496,
+      "token": "seines",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 497,
+      "token": "Amtes",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 498,
+      "token": "in",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 499,
+      "token": "Uniform",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 500,
+      "token": "zurück",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 501,
+      "token": ",",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 502,
+      "token": "16",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 503,
+      "token": ".",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 504,
+      "token": "Juni",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 505,
+      "token": "2025Reinforcements",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 506,
+      "token": "are",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 507,
+      "token": "here",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 508,
+      "token": ":",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 509,
+      "token": "Hagari",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 510,
+      "token": "returns",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 511,
+      "token": "to",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 512,
+      "token": "IDF",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 513,
+      "token": "Spokesperson",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 514,
+      "token": "'",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 515,
+      "token": "s",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 516,
+      "token": "Unit",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 517,
+      "token": "amid",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 518,
+      "token": "war",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 519,
+      "token": "with",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 520,
+      "token": "Iran",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 521,
+      "token": ",",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 522,
+      "token": "15",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 523,
+      "token": ".",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 524,
+      "token": "Juni",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 525,
+      "token": "2025",
+      "author_id": 41,
+      "author": "Anidaat"
+    },
+    {
+      "position": 526,
+      "token": "Der",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 527,
+      "token": "Zeit",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 528,
+      "token": "-",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 529,
+      "token": "Redakteur",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 530,
+      "token": "Paul",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 531,
+      "token": "Middelhoff",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 532,
+      "token": "überschrieb",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 533,
+      "token": "sein",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 534,
+      "token": "Porträt",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 535,
+      "token": "über",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 536,
+      "token": "Hagari",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 537,
+      "token": "im",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 538,
+      "token": "April",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 539,
+      "token": "2024",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 540,
+      "token": "mit",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 541,
+      "token": "den",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 542,
+      "token": "Worten",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 543,
+      "token": "„",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 544,
+      "token": "Das",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 545,
+      "token": "Gesicht",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 546,
+      "token": "des",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 547,
+      "token": "Krieges",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 548,
+      "token": "“",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 549,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 550,
+      "token": "Hagari",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 551,
+      "token": "habe",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 552,
+      "token": "als",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 553,
+      "token": "Militärsprecher",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 554,
+      "token": "der",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 555,
+      "token": "Welt",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 556,
+      "token": "Israels",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 557,
+      "token": "Blick",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 558,
+      "token": "auf",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 559,
+      "token": "den",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 560,
+      "token": "Krieg",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 561,
+      "token": "präsentiert",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 562,
+      "token": "und",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 563,
+      "token": "einen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 564,
+      "token": "Teil",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 565,
+      "token": "seiner",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 566,
+      "token": "Aufgabe",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 567,
+      "token": "darin",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 568,
+      "token": "gesehen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 569,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 570,
+      "token": "das",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 571,
+      "token": "Vertrauen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 572,
+      "token": "der",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 573,
+      "token": "Israelis",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 574,
+      "token": "durch",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 575,
+      "token": "Medienarbeit",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 576,
+      "token": "wiederzugewinnen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 577,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 578,
+      "token": "nachdem",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 579,
+      "token": "es",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 580,
+      "token": "der",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 581,
+      "token": "Armee",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 582,
+      "token": "nicht",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 583,
+      "token": "gelungen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 584,
+      "token": "sei",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 585,
+      "token": ",",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 586,
+      "token": "das",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 587,
+      "token": "Land",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 588,
+      "token": "vor",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 589,
+      "token": "dem",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 590,
+      "token": "Terrorangriff",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 591,
+      "token": "der",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 592,
+      "token": "Hamas",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 593,
+      "token": "zu",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 594,
+      "token": "schützen",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 595,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 596,
+      "token": "Laut",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 597,
+      "token": "tagesschau",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 598,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 599,
+      "token": "de",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 600,
+      "token": "war",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 601,
+      "token": "er",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 602,
+      "token": "„",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 603,
+      "token": "für",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 604,
+      "token": "viele",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 605,
+      "token": "die",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 606,
+      "token": "zuverlässigste",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 607,
+      "token": "Quelle",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 608,
+      "token": "für",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 609,
+      "token": "Informationen",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 610,
+      "token": "über",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 611,
+      "token": "den",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 612,
+      "token": "Kriegsverlauf",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 613,
+      "token": "“",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 614,
+      "token": ".",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 615,
+      "token": "In",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 616,
+      "token": "einem",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 617,
+      "token": "Meinungsbeitrag",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 618,
+      "token": "in",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 619,
+      "token": "Haaretz",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 620,
+      "token": "schrieb",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 621,
+      "token": "Gideon",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 622,
+      "token": "Levy",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 623,
+      "token": "am",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 624,
+      "token": "9",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 625,
+      "token": ".",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 626,
+      "token": "März",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 627,
+      "token": ",",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 628,
+      "token": "die",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 629,
+      "token": "Aufgabe",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 630,
+      "token": "der",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 631,
+      "token": "Armeesprecher",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 632,
+      "token": "und",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 633,
+      "token": "namentlich",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 634,
+      "token": "die",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 635,
+      "token": "von",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 636,
+      "token": "Hagari",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 637,
+      "token": "sei",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 638,
+      "token": ",",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 639,
+      "token": "„",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 640,
+      "token": "die",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 641,
+      "token": "Verbrechen",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 642,
+      "token": "der",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 643,
+      "token": "Armee",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 644,
+      "token": "zu",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 645,
+      "token": "vertuschen",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 646,
+      "token": "“",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 647,
+      "token": ".",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 648,
+      "token": "Jahrzehntelang",
+      "author_id": 20,
+      "author": "Aka"
+    },
+    {
+      "position": 649,
+      "token": "habe",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 650,
+      "token": "er",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 651,
+      "token": ",",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 652,
+      "token": "Levy",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 653,
+      "token": ",",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 654,
+      "token": "nicht",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 655,
+      "token": "eine",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 656,
+      "token": "ehrliche",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 657,
+      "token": "Antwort",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 658,
+      "token": "von",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 659,
+      "token": "ihnen",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 660,
+      "token": "erhalten",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 661,
+      "token": ",",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 662,
+      "token": "und",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 663,
+      "token": "Hagari",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 664,
+      "token": "habe",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 665,
+      "token": "ebenso",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 666,
+      "token": "exzellent",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 667,
+      "token": "geleugnet",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 668,
+      "token": "und",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 669,
+      "token": "gelogen",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 670,
+      "token": "wie",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 671,
+      "token": "seine",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 672,
+      "token": "Vorgänger",
+      "author_id": 47,
+      "author": "MBq"
+    },
+    {
+      "position": 673,
+      "token": ".",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 674,
+      "token": "Gideon",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 675,
+      "token": "Levy",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 676,
+      "token": ":",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 677,
+      "token": "The",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 678,
+      "token": "Zionist",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 679,
+      "token": "Left",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 680,
+      "token": "’",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 681,
+      "token": "s",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 682,
+      "token": "Latest",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 683,
+      "token": "National",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 684,
+      "token": "Redeemer",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 685,
+      "token": ":",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 686,
+      "token": "The",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 687,
+      "token": "Ousted",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 688,
+      "token": "IDF",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 689,
+      "token": "Spokesperson",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 690,
+      "token": ".",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 691,
+      "token": "In",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 692,
+      "token": ":",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 693,
+      "token": "Haaretz",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 694,
+      "token": ",",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 695,
+      "token": "9",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 696,
+      "token": ".",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 697,
+      "token": "März",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 698,
+      "token": "2025",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 699,
+      "token": ".",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 700,
+      "token": "(",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 701,
+      "token": "paywall",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 702,
+      "token": ")",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 703,
+      "token": ":",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 704,
+      "token": "Archiv",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 705,
+      "token": "-",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 706,
+      "token": "Version",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 707,
+      "token": "ohne",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 708,
+      "token": "Paywall",
+      "author_id": 38,
+      "author": "Eddy 97"
+    },
+    {
+      "position": 709,
+      "token": "Familie",
+      "author_id": 34,
+      "author": "Fiona B."
+    },
+    {
+      "position": 710,
+      "token": "Ein",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 711,
+      "token": "Großvater",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 712,
+      "token": "Hagaris",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 713,
+      "token": "kam",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 714,
+      "token": "aus",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 715,
+      "token": "Berlin",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 716,
+      "token": "-",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 717,
+      "token": "Charlottenburg",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 718,
+      "token": ".",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 719,
+      "token": "Er",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 720,
+      "token": "war",
+      "author_id": 40,
+      "author": "Lukati"
+    },
+    {
+      "position": 721,
+      "token": "vor",
+      "author_id": 39,
+      "author": "Pusepimm"
+    },
+    {
+      "position": 722,
+      "token": "dem",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 723,
+      "token": "Zweiten",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 724,
+      "token": "Weltkrieg",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 725,
+      "token": "vor",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 726,
+      "token": "den",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 727,
+      "token": "Nationalsozialisten",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 728,
+      "token": "geflohen",
+      "author_id": 39,
+      "author": "Pusepimm"
+    },
+    {
+      "position": 729,
+      "token": "und",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 730,
+      "token": "nach",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 731,
+      "token": "Palästina",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 732,
+      "token": "emigriert",
+      "author_id": 39,
+      "author": "Pusepimm"
+    },
+    {
+      "position": 733,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 734,
+      "token": "Paul",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 735,
+      "token": "Middelhoff",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 736,
+      "token": ":",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 737,
+      "token": "Daniel",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 738,
+      "token": "Hagari",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 739,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 740,
+      "token": "Das",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 741,
+      "token": "Gesicht",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 742,
+      "token": "des",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 743,
+      "token": "Krieges",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 744,
+      "token": ",",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 745,
+      "token": "Zeit",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 746,
+      "token": "Online",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 747,
+      "token": ",",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 748,
+      "token": "6",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 749,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 750,
+      "token": "April",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 751,
+      "token": "2024",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 752,
+      "token": "Hagari",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 753,
+      "token": "wuchs",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 754,
+      "token": "in",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 755,
+      "token": "Tel",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 756,
+      "token": "Aviv",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 757,
+      "token": "mit",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 758,
+      "token": "zwei",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 759,
+      "token": "Brüdern",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 760,
+      "token": "auf",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 761,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 762,
+      "token": "Hagari",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 763,
+      "token": "besucht",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 764,
+      "token": "nach",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 765,
+      "token": "einem",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 766,
+      "token": "Aufenthalt",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 767,
+      "token": "im",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 768,
+      "token": "Massaker",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 769,
+      "token": "-",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 770,
+      "token": "Kibbuz",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 771,
+      "token": "Be",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 772,
+      "token": "'",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 773,
+      "token": "eri",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 774,
+      "token": "im",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 775,
+      "token": "Oktober",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 776,
+      "token": "2023",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 777,
+      "token": "seinen",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 778,
+      "token": "Bruder",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 779,
+      "token": "Yoni",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 780,
+      "token": "im",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 781,
+      "token": "Behindertenzentrum",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 782,
+      "token": "„",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 783,
+      "token": "Adi",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 784,
+      "token": "Negev",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 785,
+      "token": "“",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 786,
+      "token": ":",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 787,
+      "token": "Er",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 788,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 789,
+      "token": "verheiratet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 790,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 791,
+      "token": "hat",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 792,
+      "token": "vier",
+      "author_id": 13,
+      "author": "2A01:CB11:64E:AA00:14E1:9552:2C3D:CD1E"
+    },
+    {
+      "position": 793,
+      "token": "Kinder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 794,
+      "token": ".",
+      "author_id": 31,
+      "author": "Nikolai Maria Jakobi"
+    },
+    {
+      "position": 795,
+      "token": "Weblinks",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 796,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 797,
+      "token": "Kategorie",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 798,
+      "token": ":",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 799,
+      "token": "Militärperson",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 800,
+      "token": "(",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 801,
+      "token": "Israel",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 802,
+      "token": ")",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 803,
+      "token": "Kategorie",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 804,
+      "token": ":",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 805,
+      "token": "Flottillenadmiral",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 806,
+      "token": "Kategorie",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 807,
+      "token": ":",
+      "author_id": 11,
+      "author": "Onkelkoeln"
+    },
+    {
+      "position": 808,
+      "token": "Absolvent",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 809,
+      "token": "der",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 810,
+      "token": "Universität",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 811,
+      "token": "Tel",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 812,
+      "token": "Aviv",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 813,
+      "token": "Kategorie",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 814,
+      "token": ":",
+      "author_id": 15,
+      "author": "GT1976"
+    },
+    {
+      "position": 815,
+      "token": "Person",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 816,
+      "token": "im",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 817,
+      "token": "Krieg",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 818,
+      "token": "in",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 819,
+      "token": "Israel",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 820,
+      "token": "und",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 821,
+      "token": "Gaza",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 822,
+      "token": "seit",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 823,
+      "token": "2023",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 824,
+      "token": "Kategorie",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 825,
+      "token": ":",
+      "author_id": 26,
+      "author": "Prüm"
+    },
+    {
+      "position": 826,
+      "token": "Israeli",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 827,
+      "token": "Kategorie",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 828,
+      "token": ":",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 829,
+      "token": "Geboren",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 830,
+      "token": "1976",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 831,
+      "token": "Kategorie",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 832,
+      "token": ":",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    },
+    {
+      "position": 833,
+      "token": "Mann",
+      "author_id": 3,
+      "author": "M2k~dewiki"
+    }
+  ]
+}

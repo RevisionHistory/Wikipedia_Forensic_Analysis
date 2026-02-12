@@ -1,0 +1,853 @@
+{
+  "total_deletions": 106,
+  "deletions": [
+    {
+      "revision_id": 238726679,
+      "deleted_by": "Innobello",
+      "deleted_by_id": 1,
+      "token": "wa",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 241475208,
+      "deleted_by": "Candkyb",
+      "deleted_by_id": 2,
+      "token": "palästinensischen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 241475208,
+      "deleted_by": "Candkyb",
+      "deleted_by_id": 2,
+      "token": "Staates",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 245690288,
+      "deleted_by": "2A02:8440:8117:170A:0:32:7F34:A101",
+      "deleted_by_id": 3,
+      "token": "stellv",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 245690288,
+      "deleted_by": "2A02:8440:8117:170A:0:32:7F34:A101",
+      "deleted_by_id": 3,
+      "token": ".",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 245690377,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "stellvertretender",
+      "original_author": "2A02:8440:8117:170A:0:32:7F34:A101",
+      "original_author_id": 3
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "Sie",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "geht",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "auf",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "die",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "Flüchtlingsfrage",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "der",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "Palästinaproblematik",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246598633,
+      "deleted_by": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "deleted_by_id": 5,
+      "token": "ein",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "Überhaupt",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "taucht",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "das",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "auf",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "die",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "Palästinenser",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "werden",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "nur",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 246600877,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "genannt",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 246608046,
+      "deleted_by": "Aka",
+      "deleted_by_id": 6,
+      "token": "im",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 251750201,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "damalige",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 251750201,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "stellvertretende",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 251750201,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "und",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 251750201,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "sagt",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 251750201,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "«",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 251750201,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "»",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 251970460,
+      "deleted_by": "Dk1909",
+      "deleted_by_id": 8,
+      "token": "“",
+      "original_author": "Menschpædia",
+      "original_author_id": 7
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": ".",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Anzumerken",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "ist",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": ",",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "dass",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "dieselbe",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Resolution",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "an",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "weiteren",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Stellen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "den",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "bestimmten",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Artikel",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "weglässt",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": ".",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "So",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "würde",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Ägypten",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "nur",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "aufgefordert",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": ",",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "nur",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "bestimmte",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "internationale",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Wasserwege",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "freizugeben",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": ",",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "während",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "andere",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "weiterhin",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "blockiert",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "werden",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "könnten",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "–",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "und",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Israel",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "hätte",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "keinen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "allgemeinen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Anspruch",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "auf",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "„",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "sichere",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Grenzen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "“",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": ",",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "sondern",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "nur",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "einen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "auf",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "gewisse",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "sichere",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 252421545,
+      "deleted_by": "Menschpædia",
+      "deleted_by_id": 7,
+      "token": "Grenzen",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "nicht",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": ".",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Das",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Wort",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Palästina",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "oder",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Palästinenser",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "wird",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "im",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Text",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "nicht",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "verwendet",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": ",",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "sondern",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Wort",
+      "original_author": "Schotterebene",
+      "original_author_id": 4
+    },
+    {
+      "revision_id": 255998900,
+      "deleted_by": "134.155.239.194",
+      "deleted_by_id": 9,
+      "token": "Flüchtlingsproblem",
+      "original_author": "2A02:1210:522B:4400:E452:AE80:3A90:9AA8",
+      "original_author_id": 5
+    },
+    {
+      "revision_id": 256002557,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "für",
+      "original_author": "134.155.239.194",
+      "original_author_id": 9
+    },
+    {
+      "revision_id": 256002557,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "Gebiet",
+      "original_author": "134.155.239.194",
+      "original_author_id": 9
+    },
+    {
+      "revision_id": 256002557,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "Westjordanienland",
+      "original_author": "134.155.239.194",
+      "original_author_id": 9
+    },
+    {
+      "revision_id": 256002557,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "Gaza",
+      "original_author": "134.155.239.194",
+      "original_author_id": 9
+    },
+    {
+      "revision_id": 256002557,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "und",
+      "original_author": "134.155.239.194",
+      "original_author_id": 9
+    },
+    {
+      "revision_id": 256002557,
+      "deleted_by": "Schotterebene",
+      "deleted_by_id": 4,
+      "token": "Ostjerusalem",
+      "original_author": "134.155.239.194",
+      "original_author_id": 9
+    }
+  ]
+}

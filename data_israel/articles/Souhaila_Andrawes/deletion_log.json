@@ -1,0 +1,37 @@
+{
+  "total_deletions": 4,
+  "deletions": [
+    {
+      "revision_id": 249213883,
+      "deleted_by": "Frank Murmann",
+      "deleted_by_id": 1,
+      "token": "moslemische",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 249213934,
+      "deleted_by": "Frank Murmann",
+      "deleted_by_id": 1,
+      "token": "Landshut",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 249214112,
+      "deleted_by": "Frank Murmann",
+      "deleted_by_id": 1,
+      "token": "war",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    },
+    {
+      "revision_id": 249214112,
+      "deleted_by": "Frank Murmann",
+      "deleted_by_id": 1,
+      "token": "er",
+      "original_author": "__BASELINE__",
+      "original_author_id": 0
+    }
+  ]
+}

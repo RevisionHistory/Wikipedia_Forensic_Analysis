@@ -1,0 +1,4475 @@
+{
+  "total_tokens": 745,
+  "tokens": [
+    {
+      "position": 0,
+      "token": "miniatur",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 1,
+      "token": "|",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 2,
+      "token": "Einheit",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 3,
+      "token": "der",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 4,
+      "token": "Izzaddin",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 5,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 6,
+      "token": "al",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 7,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 8,
+      "token": "Qassam",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 9,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 10,
+      "token": "BrigadenDie",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 11,
+      "token": "Izz",
+      "author_id": 42,
+      "author": "StTropez83"
+    },
+    {
+      "position": 12,
+      "token": "-",
+      "author_id": 42,
+      "author": "StTropez83"
+    },
+    {
+      "position": 13,
+      "token": "ad",
+      "author_id": 42,
+      "author": "StTropez83"
+    },
+    {
+      "position": 14,
+      "token": "-",
+      "author_id": 42,
+      "author": "StTropez83"
+    },
+    {
+      "position": 15,
+      "token": "Din",
+      "author_id": 42,
+      "author": "StTropez83"
+    },
+    {
+      "position": 16,
+      "token": "-",
+      "author_id": 42,
+      "author": "StTropez83"
+    },
+    {
+      "position": 17,
+      "token": "al",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 18,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 19,
+      "token": "Qassam",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 20,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 21,
+      "token": "Brigaden",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 22,
+      "token": "(",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 23,
+      "token": ",",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 24,
+      "token": "abgekürzt",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 25,
+      "token": "IQB",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 26,
+      "token": ")",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 27,
+      "token": ",",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 28,
+      "token": "kurz",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 29,
+      "token": "Qassam",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 30,
+      "token": "-",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 31,
+      "token": "Brigaden",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 32,
+      "token": ",",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 33,
+      "token": "sind",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 34,
+      "token": "der",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 35,
+      "token": "1991",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 36,
+      "token": "gegründete",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 37,
+      "token": "militärische",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 38,
+      "token": "Flügel",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 39,
+      "token": "der",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 40,
+      "token": "sunnitisch",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 41,
+      "token": "-",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 42,
+      "token": "islamistischen",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 43,
+      "token": "Hamas",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 44,
+      "token": ".",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 45,
+      "token": "Die",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 46,
+      "token": "Qassam",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 47,
+      "token": "-",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 48,
+      "token": "Brigaden",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 49,
+      "token": "wurden",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 50,
+      "token": ",",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 51,
+      "token": "bis",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 52,
+      "token": "zu",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 53,
+      "token": "seinem",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 54,
+      "token": "Tod",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 55,
+      "token": "am",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 56,
+      "token": "13",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 57,
+      "token": ".",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 58,
+      "token": "Juli",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 59,
+      "token": "2024",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 60,
+      "token": ",",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 61,
+      "token": "von",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 62,
+      "token": "Mohammed",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 63,
+      "token": "Deif",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 64,
+      "token": "geführt",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 65,
+      "token": "und",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 66,
+      "token": "sind",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 67,
+      "token": "die",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 68,
+      "token": "größte",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 69,
+      "token": "und",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 70,
+      "token": "am",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 71,
+      "token": "besten",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 72,
+      "token": "ausgerüstete",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 73,
+      "token": "Gruppe",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 74,
+      "token": ",",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 75,
+      "token": "die",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 76,
+      "token": "in",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 77,
+      "token": "den",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 78,
+      "token": "letzten",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 79,
+      "token": "Jahren",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 80,
+      "token": "im",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 81,
+      "token": "Gazastreifen",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 82,
+      "token": "operierte",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 83,
+      "token": ".",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 84,
+      "token": "Sie",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 85,
+      "token": "haben",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 86,
+      "token": "mehrere",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 87,
+      "token": "Kriege",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 88,
+      "token": "gegen",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 89,
+      "token": "Israel",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 90,
+      "token": "geführt",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 91,
+      "token": "und",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 92,
+      "token": "übernehmen",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 93,
+      "token": "die",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 94,
+      "token": "Verantwortung",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 95,
+      "token": "für",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 96,
+      "token": "zahlreiche",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 97,
+      "token": "Angriffe",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 98,
+      "token": "auf",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 99,
+      "token": "israelische",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 100,
+      "token": "Zivilisten",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 101,
+      "token": ",",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 102,
+      "token": "darunter",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 103,
+      "token": "auch",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 104,
+      "token": "Selbstmordattentate",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 105,
+      "token": ".",
+      "author_id": 30,
+      "author": "77.22.145.24"
+    },
+    {
+      "position": 106,
+      "token": "Die",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 107,
+      "token": "Europäische",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 108,
+      "token": "Union",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 109,
+      "token": "stuft",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 110,
+      "token": "die",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 111,
+      "token": "Organisation",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 112,
+      "token": ",",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 113,
+      "token": "wie",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 114,
+      "token": "die",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 115,
+      "token": "Hamas",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 116,
+      "token": "selbst",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 117,
+      "token": ",",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 118,
+      "token": "als",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 119,
+      "token": "Terrororganisation",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 120,
+      "token": "ein",
+      "author_id": 31,
+      "author": "Brodkey65"
+    },
+    {
+      "position": 121,
+      "token": ".",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 122,
+      "token": "Von",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 123,
+      "token": "den",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 124,
+      "token": "Vereinigten",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 125,
+      "token": "Staaten",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 126,
+      "token": "werden",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 127,
+      "token": "sie",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 128,
+      "token": "nicht",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 129,
+      "token": "ausdrücklich",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 130,
+      "token": "erwähnt",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 131,
+      "token": ",",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 132,
+      "token": "jedoch",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 133,
+      "token": "deren",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 134,
+      "token": "Dachorganisation",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 135,
+      "token": "Hamas",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 136,
+      "token": "als",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 137,
+      "token": "Terrororganisation",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 138,
+      "token": "eingestuft",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 139,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 140,
+      "token": "Geschichte",
+      "author_id": 5,
+      "author": "Murkus69"
+    },
+    {
+      "position": 141,
+      "token": "Gründung",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 142,
+      "token": "und",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 143,
+      "token": "Name",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 144,
+      "token": "Die",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 145,
+      "token": "Gründung",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 146,
+      "token": "der",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 147,
+      "token": "Qassam",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 148,
+      "token": "-",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 149,
+      "token": "Brigaden",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 150,
+      "token": "erfolgte",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 151,
+      "token": "1991",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 152,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 153,
+      "token": "Joseph",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 154,
+      "token": "Croitoru",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 155,
+      "token": ":",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 156,
+      "token": "Hamas",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 157,
+      "token": "–",
+      "author_id": 38,
+      "author": "Leyo"
+    },
+    {
+      "position": 158,
+      "token": "Auf",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 159,
+      "token": "dem",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 160,
+      "token": "Weg",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 161,
+      "token": "zum",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 162,
+      "token": "palästinensischen",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 163,
+      "token": "Gottesstaat",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 164,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 165,
+      "token": "C",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 166,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 167,
+      "token": "H",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 168,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 169,
+      "token": "Beck",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 170,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 171,
+      "token": "München",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 172,
+      "token": "2010",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 173,
+      "token": "[",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 174,
+      "token": "2007",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 175,
+      "token": "]",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 176,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 177,
+      "token": "S",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 178,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 179,
+      "token": "112",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 180,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 181,
+      "token": "Sie",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 182,
+      "token": "ist",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 183,
+      "token": "benannt",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 184,
+      "token": "nach",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 185,
+      "token": "Izz",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 186,
+      "token": "ad",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 187,
+      "token": "-",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 188,
+      "token": "Din",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 189,
+      "token": "al",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 190,
+      "token": "-",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 191,
+      "token": "Qassam",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 192,
+      "token": "(",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 193,
+      "token": "1882",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 194,
+      "token": "–",
+      "author_id": 3,
+      "author": "Aka"
+    },
+    {
+      "position": 195,
+      "token": "1935",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 196,
+      "token": ")",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 197,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 198,
+      "token": "dem",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 199,
+      "token": "syrischen",
+      "author_id": 43,
+      "author": "~2025-30856-05"
+    },
+    {
+      "position": 200,
+      "token": "Geistlichen",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 201,
+      "token": "und",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 202,
+      "token": "Anführer",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 203,
+      "token": "des",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 204,
+      "token": "bewaffneten",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 205,
+      "token": "Widerstandskampfes",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 206,
+      "token": "gegen",
+      "author_id": 18,
+      "author": "Marilyn.hanson"
+    },
+    {
+      "position": 207,
+      "token": "die",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 208,
+      "token": "französische",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 209,
+      "token": "Mandatsregierung",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 210,
+      "token": "des",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 211,
+      "token": "Völkerbundes",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 212,
+      "token": "in",
+      "author_id": 18,
+      "author": "Marilyn.hanson"
+    },
+    {
+      "position": 213,
+      "token": "Syrien",
+      "author_id": 18,
+      "author": "Marilyn.hanson"
+    },
+    {
+      "position": 214,
+      "token": "und",
+      "author_id": 18,
+      "author": "Marilyn.hanson"
+    },
+    {
+      "position": 215,
+      "token": "im",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 216,
+      "token": "Libanon",
+      "author_id": 18,
+      "author": "Marilyn.hanson"
+    },
+    {
+      "position": 217,
+      "token": ",",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 218,
+      "token": "die",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 219,
+      "token": "britische",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 220,
+      "token": "Mandatsregierung",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 221,
+      "token": "in",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 222,
+      "token": "Palästina",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 223,
+      "token": "und",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 224,
+      "token": "gegen",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 225,
+      "token": "die",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 226,
+      "token": "zionistische",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 227,
+      "token": "Bewegung",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 228,
+      "token": "in",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 229,
+      "token": "dieser",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 230,
+      "token": "Region",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 231,
+      "token": ".",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 232,
+      "token": "Im",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 233,
+      "token": "November",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 234,
+      "token": "des",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 235,
+      "token": "Jahres",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 236,
+      "token": "1935",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 237,
+      "token": "wurde",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 238,
+      "token": "Al",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 239,
+      "token": "-",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 240,
+      "token": "Qassam",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 241,
+      "token": "bei",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 242,
+      "token": "einer",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 243,
+      "token": "bewaffneten",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 244,
+      "token": "Auseinandersetzung",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 245,
+      "token": "mit",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 246,
+      "token": "den",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 247,
+      "token": "Briten",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 248,
+      "token": "getötet",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 249,
+      "token": "und",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 250,
+      "token": "gilt",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 251,
+      "token": "seitdem",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 252,
+      "token": "als",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 253,
+      "token": "palästinensischer",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 254,
+      "token": "Nationalheld",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 255,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 256,
+      "token": "Die",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 257,
+      "token": "Qassam",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 258,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 259,
+      "token": "Brigaden",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 260,
+      "token": "lehnen",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 261,
+      "token": "das",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 262,
+      "token": "Existenzrecht",
+      "author_id": 23,
+      "author": "Eandré"
+    },
+    {
+      "position": 263,
+      "token": "Israels",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 264,
+      "token": "kompromisslos",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 265,
+      "token": "ab",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 266,
+      "token": ".",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 267,
+      "token": "1991",
+      "author_id": 12,
+      "author": "2003:D0:740:FB00:DD6A:C776:9333:70BB"
+    },
+    {
+      "position": 268,
+      "token": "unter",
+      "author_id": 12,
+      "author": "2003:D0:740:FB00:DD6A:C776:9333:70BB"
+    },
+    {
+      "position": 269,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 270,
+      "token": "Führung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 271,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 272,
+      "token": "Yahya",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 273,
+      "token": "Ayyasch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 274,
+      "token": "(",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 275,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 276,
+      "token": "1996",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 277,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 278,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 279,
+      "token": "getötet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 280,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 281,
+      "token": ")",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 282,
+      "token": "gegründet",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 283,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 284,
+      "token": "ist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 285,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 286,
+      "token": "primäre",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 287,
+      "token": "Ziel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 288,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 289,
+      "token": "Gruppe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 290,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 291,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 292,
+      "token": "militärische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 293,
+      "token": "Organisation",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 294,
+      "token": "aufzubauen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 295,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 296,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 297,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 298,
+      "token": "Ziele",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 299,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 300,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 301,
+      "token": "unterstützt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 302,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 303,
+      "token": "Sie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 304,
+      "token": "sind",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 305,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 306,
+      "token": "Zellen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 307,
+      "token": "strukturiert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 308,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 309,
+      "token": "was",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 310,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 311,
+      "token": "rasche",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 312,
+      "token": "Regeneration",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 313,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 314,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 315,
+      "token": "Angriffen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 316,
+      "token": "erlaubt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 317,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 318,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 319,
+      "token": "Gegensatz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 320,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 321,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 322,
+      "token": "analog",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 323,
+      "token": "aufgebauten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 324,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 325,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 326,
+      "token": "Aqsa",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 327,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 328,
+      "token": "Brigaden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 329,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 330,
+      "token": "Fatah",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 331,
+      "token": "unterstehen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 332,
+      "token": "sie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 333,
+      "token": "jedoch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 334,
+      "token": "einer",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 335,
+      "token": "zentralen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 336,
+      "token": "Führung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 337,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 338,
+      "token": "Der",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 339,
+      "token": "führende",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 340,
+      "token": "Hamas",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 341,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 342,
+      "token": "Politiker",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 343,
+      "token": "Ahmed",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 344,
+      "token": "al",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 345,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 346,
+      "token": "Dschabari",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 347,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 348,
+      "token": "der",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 349,
+      "token": "Nachfolger",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 350,
+      "token": "von",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 351,
+      "token": "Mohammed",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 352,
+      "token": "Deif",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 353,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 354,
+      "token": "galt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 355,
+      "token": "als",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 356,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 357,
+      "token": "Oberbefehlshaber",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 358,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 359,
+      "token": "Qassam",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 360,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 361,
+      "token": "Brigaden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 362,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 363,
+      "token": "Führende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 364,
+      "token": "Politiker",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 365,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 366,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 367,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 368,
+      "token": "Israels",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 369,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 370,
+      "token": "In",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 371,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 372,
+      "token": "Heute",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 373,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 374,
+      "token": "de",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 375,
+      "token": "vom",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 376,
+      "token": "4",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 377,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 378,
+      "token": "Januar",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 379,
+      "token": "2009miniatur",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 380,
+      "token": "|",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 381,
+      "token": "Mögliche",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 382,
+      "token": "Ziele",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 383,
+      "token": "der",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 384,
+      "token": "Qassam",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 385,
+      "token": "-",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 386,
+      "token": "Brigaden",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 387,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 388,
+      "token": "die",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 389,
+      "token": "sich",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 390,
+      "token": "aus",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 391,
+      "token": "den",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 392,
+      "token": "Reichweiten",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 393,
+      "token": "von",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 394,
+      "token": "abgeschossenen",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 395,
+      "token": "Raketen",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 396,
+      "token": "aus",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 397,
+      "token": "dem",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 398,
+      "token": "Gazastreifen",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 399,
+      "token": "ergebenVon",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 400,
+      "token": "1994",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 401,
+      "token": "bis",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 402,
+      "token": "2000",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 403,
+      "token": "verübten",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 404,
+      "token": "die",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 405,
+      "token": "Brigaden",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 406,
+      "token": "mehrere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 407,
+      "token": "terroristische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 408,
+      "token": "Anschläge",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 409,
+      "token": "gegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 410,
+      "token": "israelische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 411,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 412,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 413,
+      "token": "Zivilisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 414,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 415,
+      "token": "gefährdeten",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 416,
+      "token": "damit",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 417,
+      "token": "den",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 418,
+      "token": "Friedensprozess",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 419,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 420,
+      "token": "Zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 421,
+      "token": "Beginn",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 422,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 423,
+      "token": "Zweiten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 424,
+      "token": "Intifada",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 425,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 426,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 427,
+      "token": "Gruppe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 428,
+      "token": "zum",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 429,
+      "token": "zentralen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 430,
+      "token": "Ziel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 431,
+      "token": "Israels",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 432,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 433,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 434,
+      "token": "Stärke",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 435,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 436,
+      "token": "Brigaden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 437,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 438,
+      "token": "ihre",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 439,
+      "token": "Fähigkeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 440,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 441,
+      "token": "komplexe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 442,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 443,
+      "token": "tödliche",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 444,
+      "token": "Anschläge",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 445,
+      "token": "zu",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 446,
+      "token": "verüben",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 447,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 448,
+      "token": "überraschten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 449,
+      "token": "viele",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 450,
+      "token": "Beobachter",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 451,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 452,
+      "token": "Die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 453,
+      "token": "Qassam",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 454,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 455,
+      "token": "Brigaden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 456,
+      "token": "unterhielten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 457,
+      "token": "mehrere",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 458,
+      "token": "Zellen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 459,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 460,
+      "token": "Westjordanland",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 461,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 462,
+      "token": "wovon",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 463,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 464,
+      "token": "meisten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 465,
+      "token": "2004",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 466,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 467,
+      "token": "den",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 468,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 469,
+      "token": "Streitkräften",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 470,
+      "token": "zerstört",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 471,
+      "token": "wurden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 472,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 473,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 474,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 475,
+      "token": "hingegen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 476,
+      "token": "zeigte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 477,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 478,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 479,
+      "token": "stets",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 480,
+      "token": "eine",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 481,
+      "token": "starke",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 482,
+      "token": "Präsenz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 483,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 484,
+      "token": "Dort",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 485,
+      "token": "schaltete",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 486,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 487,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 488,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 489,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 490,
+      "token": "2007",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 491,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 492,
+      "token": "gestützt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 493,
+      "token": "auf",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 494,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 495,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 496,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 497,
+      "token": "Miliz",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 498,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 499,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 500,
+      "token": "Qassam",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 501,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 502,
+      "token": "Brigaden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 503,
+      "token": "und",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 504,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 505,
+      "token": "sogenannte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 506,
+      "token": "Exekutiv",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 507,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 508,
+      "token": "Einheit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 509,
+      "token": "–",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 510,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 511,
+      "token": "konkurrierende",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 512,
+      "token": "Fatah",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 513,
+      "token": "nach",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 514,
+      "token": "blutigen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 515,
+      "token": "Kämpfen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 516,
+      "token": "innerhalb",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 517,
+      "token": "nur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 518,
+      "token": "weniger",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 519,
+      "token": "Tage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 520,
+      "token": "aus",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 521,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 522,
+      "token": "2003",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 523,
+      "token": "versuchte",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 524,
+      "token": "die",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 525,
+      "token": "Organisation",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 526,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 527,
+      "token": "im",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 528,
+      "token": "Gazastreifen",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 529,
+      "token": "in",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 530,
+      "token": "den",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 531,
+      "token": "Besitz",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 532,
+      "token": "einer",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 533,
+      "token": "Drohne",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 534,
+      "token": "zu",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 535,
+      "token": "kommen",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 536,
+      "token": ".",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 537,
+      "token": "Israel",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 538,
+      "token": "präparierte",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 539,
+      "token": "diese",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 540,
+      "token": "jedoch",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 541,
+      "token": "mit",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 542,
+      "token": "Sprengstoff",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 543,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 544,
+      "token": "und",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 545,
+      "token": "sie",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 546,
+      "token": "detonierte",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 547,
+      "token": "während",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 548,
+      "token": "des",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 549,
+      "token": "Zusammenbaus",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 550,
+      "token": "am",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 551,
+      "token": "16",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 552,
+      "token": ".",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 553,
+      "token": "Februar",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 554,
+      "token": "2003",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 555,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 556,
+      "token": "wobei",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 557,
+      "token": "drei",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 558,
+      "token": "ranghohe",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 559,
+      "token": "Führer",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 560,
+      "token": "getötet",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 561,
+      "token": "wurden",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 562,
+      "token": ".",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 563,
+      "token": "Zaki",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 564,
+      "token": "Chehab",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 565,
+      "token": ":",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 566,
+      "token": ".",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 567,
+      "token": "Im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 568,
+      "token": "Juni",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 569,
+      "token": "2006",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 570,
+      "token": "waren",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 571,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 572,
+      "token": "Qassam",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 573,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 574,
+      "token": "Brigaden",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 575,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 576,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 577,
+      "token": "Geiselnahme",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 578,
+      "token": "des",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 579,
+      "token": "israelischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 580,
+      "token": "Soldaten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 581,
+      "token": "Gilad",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 582,
+      "token": "Schalit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 583,
+      "token": "beteiligt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 584,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 585,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 586,
+      "token": "einen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 587,
+      "token": "militärischen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 588,
+      "token": "Konflikt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 589,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 590,
+      "token": "die",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 591,
+      "token": "Operation",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 592,
+      "token": "Sommerregen",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 593,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 594,
+      "token": "mit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 595,
+      "token": "Israel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 596,
+      "token": "auslöste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 597,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 598,
+      "token": "Ihre",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 599,
+      "token": "Mitglieder",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 600,
+      "token": "nehmen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 601,
+      "token": "regelmäßig",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 602,
+      "token": "an",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 603,
+      "token": "Demonstrationen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 604,
+      "token": "teil",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 605,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 606,
+      "token": "vorwiegend",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 607,
+      "token": "jedoch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 608,
+      "token": "maskiert",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 609,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 610,
+      "token": "sodass",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 611,
+      "token": "ihre",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 612,
+      "token": "Identität",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 613,
+      "token": "meist",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 614,
+      "token": "unbekannt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 615,
+      "token": "bleibt",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 616,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 617,
+      "token": "Ihr",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 618,
+      "token": "Eingreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 619,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 620,
+      "token": "die",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 621,
+      "token": "Tätigkeit",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 622,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 623,
+      "token": "Fatah",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 624,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 625,
+      "token": "Sicherheitsdienste",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 626,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 627,
+      "token": "Gazastreifen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 628,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 629,
+      "token": "das",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 630,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 631,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 632,
+      "token": "neuen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 633,
+      "token": "Hamas",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 634,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 635,
+      "token": "Regierung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 636,
+      "token": "im",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 637,
+      "token": "April",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 638,
+      "token": "2006",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 639,
+      "token": "veranlasst",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 640,
+      "token": "wurde",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 641,
+      "token": ",",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 642,
+      "token": "sollte",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 643,
+      "token": "zur",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 644,
+      "token": "Beruhigung",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 645,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 646,
+      "token": "Lage",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 647,
+      "token": "beitragen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 648,
+      "token": ",",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 649,
+      "token": "hat",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 650,
+      "token": "jedoch",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 651,
+      "token": "die",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 652,
+      "token": "Gefahr",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 653,
+      "token": "eines",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 654,
+      "token": "Bürgerkrieges",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 655,
+      "token": "erhöht",
+      "author_id": 1,
+      "author": "Tohma"
+    },
+    {
+      "position": 656,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 657,
+      "token": "Am",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 658,
+      "token": "9",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 659,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 660,
+      "token": "Juli",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 661,
+      "token": "2014",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 662,
+      "token": "feuerten",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 663,
+      "token": "sie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 664,
+      "token": "drei",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 665,
+      "token": "M75",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 666,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 667,
+      "token": "Raketen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 668,
+      "token": "ab",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 669,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 670,
+      "token": "Diese",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 671,
+      "token": "schlugen",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 672,
+      "token": "in",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 673,
+      "token": "der",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 674,
+      "token": "Nähe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 675,
+      "token": "von",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 676,
+      "token": "Dimona",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 677,
+      "token": "ein",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 678,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 679,
+      "token": "Ziel",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 680,
+      "token": "war",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 681,
+      "token": "das",
+      "author_id": 17,
+      "author": "Agathenon"
+    },
+    {
+      "position": 682,
+      "token": "dortige",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 683,
+      "token": "Kernforschungszentrum",
+      "author_id": 17,
+      "author": "Agathenon"
+    },
+    {
+      "position": 684,
+      "token": "Negev",
+      "author_id": 17,
+      "author": "Agathenon"
+    },
+    {
+      "position": 685,
+      "token": ".",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 686,
+      "token": "Literatur",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 687,
+      "token": "Joseph",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 688,
+      "token": "Croitoru",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 689,
+      "token": ":",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 690,
+      "token": "Hamas",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 691,
+      "token": "–",
+      "author_id": 3,
+      "author": "Aka"
+    },
+    {
+      "position": 692,
+      "token": "Auf",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 693,
+      "token": "dem",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 694,
+      "token": "Weg",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 695,
+      "token": "zum",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 696,
+      "token": "palästinensischen",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 697,
+      "token": "Gottesstaat",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 698,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 699,
+      "token": "C",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 700,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 701,
+      "token": "H",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 702,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 703,
+      "token": "Beck",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 704,
+      "token": ",",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 705,
+      "token": "München",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 706,
+      "token": "2010",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 707,
+      "token": "[",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 708,
+      "token": "2007",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 709,
+      "token": "]",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 710,
+      "token": ".",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 711,
+      "token": "Siehe",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 712,
+      "token": "auch",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 713,
+      "token": "Qassam",
+      "author_id": 6,
+      "author": "Shark1989z"
+    },
+    {
+      "position": 714,
+      "token": "-",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 715,
+      "token": "Rakete",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 716,
+      "token": "Einzelnachweise",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 717,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 718,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 719,
+      "token": "Paramilitärische",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 720,
+      "token": "Organisation",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 721,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 722,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 723,
+      "token": "Hamas",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 724,
+      "token": "Kategorie",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 725,
+      "token": ":",
+      "author_id": 0,
+      "author": "__BASELINE__"
+    },
+    {
+      "position": 726,
+      "token": "Gazastreifen",
+      "author_id": 35,
+      "author": "Deyaif"
+    },
+    {
+      "position": 727,
+      "token": "Kategorie",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 728,
+      "token": ":",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 729,
+      "token": "Untergrundorganisation",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 730,
+      "token": "(",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 731,
+      "token": "Palästinensische",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 732,
+      "token": "Autonomiegebiete",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 733,
+      "token": ")",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 734,
+      "token": "Kategorie",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 735,
+      "token": ":",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 736,
+      "token": "Islamistischer",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 737,
+      "token": "Terrorismus",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 738,
+      "token": "Kategorie",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 739,
+      "token": ":",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 740,
+      "token": "In",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 741,
+      "token": "Deutschland",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 742,
+      "token": "verbotene",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 743,
+      "token": "islamistische",
+      "author_id": 37,
+      "author": "Siesta"
+    },
+    {
+      "position": 744,
+      "token": "Organisation",
+      "author_id": 37,
+      "author": "Siesta"
+    }
+  ]
+}
